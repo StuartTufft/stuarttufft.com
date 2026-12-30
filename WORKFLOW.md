@@ -67,6 +67,9 @@ Edit the file in `posts/`, then run `npm run publish`.
 Generates `cv/stuart-tufft-cv.pdf` — a single-page PDF sized exactly to the CV content.
 Run this before attaching to job applications.
 
+CVs are private: the `cv/` folder is ignored by git and is not on the site.
+The command needs your own copy of `cv/cv-index.html` in that folder.
+
 The file is not committed to git — regenerate it any time you need a fresh copy.
 
 ---
