@@ -402,7 +402,7 @@ h1 em, h2 em, h3 em,
 
 .section-watch p,
 .section-watch .text-muted-watch {
-  color: var(--st-text-mid);
+  color: rgba(247, 245, 240, 0.72);
 }
 
 .section-watch .section-eyebrow {
