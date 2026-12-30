@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg" />
+  <title>My Girls Lofi Version: Stuart Tufft</title>
+  <meta name="description" content="How Stuart Tufft makes My Girls Lofi Version: cosy lofi videos starring a cartoon dog called Annie, drafted from blog posts, drawn by code and uploaded to YouTube automatically." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="My Girls Lofi Version: Stuart Tufft" />
+  <meta property="og:description" content="A creative automation: blog posts turned into cosy lofi videos, drawn by code. How it works, and what broke along the way." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://stuarttufft.com/builds/lofi.html" />
+  <meta property="og:image" content="https://stuarttufft.com/assets/img/builds/lofi-og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Inter:wght@300;400;500&family=Fredoka:wght@500;600&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3.8 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+
+  <!-- Bootstrap Icons 1.13.2 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" />
+
+  <!-- Site styles -->
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/builds.css" />
+</head>
+<!-- data-build gives the whole page this build's colours (see builds.css).
+     This page is always in its own theme, so it has no light/dark toggle. -->
+<body class="build-page" data-build="lofi">
+
+  <!-- Slim bar: the way back out to the main site -->
+  <div class="build-bar">
+    <a href="../builds.html"><i class="bi bi-arrow-left me-1"></i> All builds</a>
+    <a href="../index.html" class="d-flex align-items-center gap-2">
+      Stuart Tufft<span class="nav-logo-dot"></span>
+    </a>
+  </div>
+
+  <!-- Hero: the whole picture first, then the words, so nobody gets covered up -->
+  <header class="build-hero build-hero-below">
+    <img src="../assets/img/builds/lofi-hilltop.jpg" alt="Cartoon of Alisha and Annie the dog from behind, sat on a tartan blanket on a frosty hilltop. Alisha has an arm round Annie as the sun rises over misty purple hills" width="1920" height="1080" />
+    <div class="build-hero-text">
+      <div class="container">
+        <p class="build-eyebrow mb-2">Creative automation</p>
+        <h1 class="build-title">My Girls Lofi Version</h1>
+        <p class="lead fw-light mb-4" style="max-width: 38rem;">
+          Hour-long cosy lofi videos starring cartoon versions of Alisha and my dog Annie. Drafted from Annie’s blog posts, drawn by code, then uploaded to YouTube on an automated schedule.
+        </p>
+        <ul class="build-facts">
+          <li>15 episodes, one a day at 5pm</li>
+          <li>Under three days, first commit to fifteenth episode</li>
+          <li>About 10 minutes for my PC to make an hour of video</li>
+          <li>29 automated tests</li>
+          <li>No image generator: code draws every picture</li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="pb-5">
+    <div class="container">
+      <div class="reading-col">
+
+        <section class="build-step">
+          <h2>Why I made it</h2>
+          <p>
+            Honestly, to be part of the household. We have lofi on at home all the time, but the random videos I had on felt lifeless and not very personable. I wanted a bit of cuteness.
+          </p>
+          <p>
+            I also wanted to test the process, see how I could do this, and understand the limitations:
+          </p>
+          <ul>
+            <li>How other people are doing it</li>
+            <li>What the pitfalls are</li>
+            <li>What the upsides are</li>
+            <li>What the risks are in the process</li>
+          </ul>
+          <p>And just kind of learn.</p>
+        </section>
+
+        <section class="build-step">
+          <h2>I wondered</h2>
+          <p>
+            I gave Claude a five-second phone clip of our sofa and asked for a lofi background. It worked.
+          </p>
+          <p>
+            Then I had a better question: could I turn one nice video into a personable, well-animated, looped process that captures all of our memories forever, in a whimsical format?
+          </p>
+          <p>
+            So now it takes a blog post and turns it into something creative, on an automation. It’s very hands-off, and it runs things past me if it needs to. There’s a lot of orchestration in place to make this a reality and check the quality.
+          </p>
+        </section>
+
+        <section class="build-step">
+          <h2>I tried</h2>
+          <p>
+            The first version painted over real footage. I asked for a whimsical, fairy tale cartoon instead, and got a lovely reading nook that looked nothing like our house. So I sent it back to draw our actual lounge.
+          </p>
+          <p>
+            Once I liked the look, I had it saved as a kit. The style stays fixed. The season, weather, room and songs change. Each episode is a loop of 3 minutes 20 seconds, played 18 times to fill an hour.
+          </p>
+          <p>
+            That got me to 15 episodes. We leave the playlist on loop at home, which is the review I care about most.
+          </p>
+          <figure class="build-figure my-4">
+            <div class="build-places">
+              <img src="../assets/img/builds/lofi-scene-01.jpg" alt="Alisha and Annie in a café booth" width="378" height="208" loading="lazy" />
+              <img src="../assets/img/builds/lofi-scene-02.jpg" alt="Alisha and Annie on a frosty hilltop at sunrise" width="378" height="208" loading="lazy" />
+              <img src="../assets/img/builds/lofi-scene-03.jpg" alt="Alisha and Annie on the sofa in the lounge at Christmas" width="378" height="208" loading="lazy" />
+              <img src="../assets/img/builds/lofi-scene-04.jpg" alt="Annie wrapped in a towel by the fire" width="378" height="208" loading="lazy" />
+              <img src="../assets/img/builds/lofi-scene-05.jpg" alt="Alisha and Annie looking out of a parked car" width="378" height="208" loading="lazy" />
+              <img src="../assets/img/builds/lofi-scene-06.jpg" alt="Alisha reading in a bookshop, Annie asleep on the rug" width="378" height="208" loading="lazy" />
+              <img src="../assets/img/builds/lofi-scene-07.jpg" alt="Alisha and Annie in a blanket den" width="378" height="208" loading="lazy" />
+              <img src="../assets/img/builds/lofi-scene-08.jpg" alt="Annie lying under a desk while someone writes" width="378" height="208" loading="lazy" />
+              <img src="../assets/img/builds/lofi-scene-09.jpg" alt="Alisha and Annie watching snow from a train window" width="378" height="208" loading="lazy" />
+              <img src="../assets/img/builds/lofi-scene-10.jpg" alt="Alisha and Annie in a greenhouse" width="378" height="208" loading="lazy" />
+              <img src="../assets/img/builds/lofi-scene-11.jpg" alt="Annie next to a record player in an attic" width="378" height="208" loading="lazy" />
+              <img src="../assets/img/builds/lofi-scene-12.jpg" alt="Alisha and Annie on a kitchen rug while bread bakes" width="378" height="208" loading="lazy" />
+            </div>
+            <figcaption>Same style, twelve episodes.</figcaption>
+          </figure>
+        </section>
+
+        <section class="build-step">
+          <h2>What broke</h2>
+          <h3>The claw</h3>
+          <p>
+            In one episode, Alisha fed Annie crisps. It got through the AI’s own reviewers, was uploaded, and was due out at 5pm. That morning I had a look and wrote back: “The hand is like a claw.” Also, it was an hour of crisps.
+          </p>
+          <p>
+            <strong>The fix:</strong> I had it pulled with about eight hours to spare. It came back as a quiet telly night, where hands only hold a mug, stroke Annie or rest. Then it became a rule: check every hand close up, while it moves.
+          </p>
+          <figure class="build-figure my-4">
+            <div class="build-pair">
+              <div><span>Before: the claw</span><img src="../assets/img/builds/lofi-claw-before.jpg" alt="A stiff, pinched cartoon hand pushes a crisp into Annie’s mouth" width="746" height="416" loading="lazy" /></div>
+              <div><span>After: a relaxed hand</span><img src="../assets/img/builds/lofi-claw-after.jpg" alt="A relaxed hand rests on Annie’s head" width="746" height="416" loading="lazy" /></div>
+            </div>
+            <figcaption>Annie didn’t mind the claw. I did.</figcaption>
+          </figure>
+          <h3>The checker that passed its own test</h3>
+          <p>
+            Next I asked for a quality checker, “just like a head of animation”, and said it had to be tested before we relied on it. So it got an eval, which is a test against examples where you already know the right answer. It got five out of five.
+          </p>
+          <p>
+            Then I looked at a picture it had passed and said the arm “does look a bit strange”. The wrist was bent 57 degrees. Try that at your desk.
+          </p>
+          <p>
+            <strong>The fix:</strong> a new check draws a line through the shoulder, elbow, wrist and hand, and flags any wrist bent more than 45 degrees. Then it turned out it couldn’t see arms in mittens. That’s fixed too. The checker is still on trial, so its verdicts are only advice.
+          </p>
+          <figure class="build-figure my-4">
+            <img src="../assets/img/builds/lofi-arm-check.jpg" alt="Close-up of a cartoon arm resting on Annie’s head, shown twice. The second copy has a red line through the shoulder, elbow, wrist and hand, and a label reading wrist 57, elbow 70" width="1200" height="600" loading="lazy" />
+            <figcaption>The new check, looking at the arm the old one passed.</figcaption>
+          </figure>
+          <p>
+            This is the bit I’d take into the real world: the evaluations, the self-testing, and work that essentially quality-assures itself.
+          </p>
+          <h3>The upload that stopped halfway</h3>
+          <p>
+            The first real upload was a 10-second test. The clip went up, then the script fell over, because YouTube hadn’t finished making the playlist.
+          </p>
+          <p>
+            <strong>The fix:</strong> the script now waits. Running it again was safe, because it writes down each finished step and won’t upload anything twice.
+          </p>
+        </section>
+
+      </div>
+    </div>
+
+    <!-- Lessons band: mid-page, full width, like the Antiphaser page -->
+    <section class="build-lessons">
+      <div class="container">
+        <h2>What this means at work</h2>
+        <p class="build-lessons-intro">The lesson: a check that passes only proves the check passed.</p>
+        <p class="build-lessons-label">Four things I’d take into a client’s AI agent project</p>
+        <ol class="row g-4 list-unstyled">
+          <li class="col-md-6">
+            <span class="build-lesson-num" aria-hidden="true">1</span>
+            <h3>Give quality its own agent</h3>
+            <p>A quality assurance agent that stays for the whole project’s lifecycle. Test it on examples where you know the answer, and keep a person looking.</p>
+          </li>
+          <li class="col-md-6">
+            <span class="build-lesson-num" aria-hidden="true">2</span>
+            <h3>Leave a gap before anything goes public</h3>
+            <p>Uploading privately with a release time gave me a morning to catch the claw.</p>
+          </li>
+          <li class="col-md-6">
+            <span class="build-lesson-num" aria-hidden="true">3</span>
+            <h3>Turn every correction into a written rule</h3>
+            <p>The next agent starts with the lesson already learned.</p>
+          </li>
+          <li class="col-md-6">
+            <span class="build-lesson-num" aria-hidden="true">4</span>
+            <h3>Build it once, then reuse it</h3>
+            <p>Building reusable assets keeps the tokens, and the budget, down. At work, that’s FinOps.</p>
+          </li>
+        </ol>
+        <p class="build-lessons-close">AI can do the work. Somebody still has to look at the hand.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="reading-col">
+
+        <section class="build-step">
+          <h2>How it runs</h2>
+          <!-- Styled as a mixtape: a cassette, then the parts as its track list -->
+          <div class="build-tape">
+            <div class="build-cassette">
+              <p class="build-cassette-label">Idea to YouTube</p>
+              <!-- Real Annie on one reel, cartoon Annie on the other -->
+              <div class="build-cassette-window">
+                <div class="build-reel"><img src="../assets/img/builds/lofi-annie-photo.jpg" alt="A photo of Annie, a black and tan dog, on a hillside" width="320" height="320" loading="lazy" /></div>
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                <div class="build-reel"><img src="../assets/img/builds/lofi-annie-cartoon.jpg" alt="Annie as a cartoon, sat in front of the same sort of hills" width="320" height="320" loading="lazy" /></div>
+              </div>
+            </div>
+            <div class="build-tape-sides">
+              <div>
+                <h3>Side A: making it</h3>
+                <ol>
+                <li>
+                  <span class="build-tape-no" aria-hidden="true">A1</span>
+                  <h4>Ideas</h4>
+                  <p>A daily scheduled check.</p>
+                  <p class="build-tape-why">Looks for new posts on <a href="https://annie-and-claude.com" target="_blank" rel="noopener">Annie’s blog</a>, or suggests a theme.</p>
+                </li>
+                <li>
+                  <span class="build-tape-no" aria-hidden="true">A2</span>
+                  <h4>Pictures</h4>
+                  <p>Python, Chrome and a small C filter.</p>
+                  <p class="build-tape-why">Describes the shapes, draws them, then adds the paint look.</p>
+                </li>
+                <li>
+                  <span class="build-tape-no" aria-hidden="true">A3</span>
+                  <h4>Music</h4>
+                  <p>Python and sampled instruments.</p>
+                  <p class="build-tape-why">Writes and plays the tunes.</p>
+                </li>
+                <li>
+                  <span class="build-tape-no" aria-hidden="true">A4</span>
+                  <h4>Video</h4>
+                  <p>FFmpeg.</p>
+                  <p class="build-tape-why">Joins pictures and sound, then loops them.</p>
+                </li>
+                <li>
+                  <span class="build-tape-no" aria-hidden="true">A5</span>
+                  <h4>Computer</h4>
+                  <p>My Windows PC.</p>
+                  <p class="build-tape-why">Does the heavy work. Using the graphics card (GPU) to compress video would save about 15% of one step, so I left it.</p>
+                </li>
+                </ol>
+              </div>
+              <div>
+                <h3>Side B: getting it out</h3>
+                <ol>
+                <li>
+                  <span class="build-tape-no" aria-hidden="true">B1</span>
+                  <h4>Version control</h4>
+                  <p>Git and a private GitHub repo.</p>
+                  <p class="build-tape-why">Keeps every version, with a separate branch for each episode.</p>
+                </li>
+                <li>
+                  <span class="build-tape-no" aria-hidden="true">B2</span>
+                  <h4>Checks</h4>
+                  <p>Automated tests and close-up pictures.</p>
+                  <p class="build-tape-why">Catches sour notes, stretched limbs and bent wrists.</p>
+                </li>
+                <li>
+                  <span class="build-tape-no" aria-hidden="true">B3</span>
+                  <h4>Sign-in</h4>
+                  <p>Google OAuth.</p>
+                  <p class="build-tape-why">Lets the script use my channel without seeing my password.</p>
+                </li>
+                <li>
+                  <span class="build-tape-no" aria-hidden="true">B4</span>
+                  <h4>Upload</h4>
+                  <p>YouTube Data API.</p>
+                  <p class="build-tape-why">Lets code upload a video, set its release time and read both back.</p>
+                </li>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="build-step">
+          <h2>What I actually did</h2>
+          <p>
+            Claude wrote the code, drew the pictures and wrote the tunes. My part was the direction: the look, the characters and what “cosy” means. Then there was this lot.
+          </p>
+          <ul>
+            <li><strong>Decisions:</strong> it wanted me to install Linux. I asked it to “critically consider this”. It runs fine on Windows.</li>
+            <li><strong>Standards:</strong> I pinned notes on the drawings, like “what is this cloud that appears?” It was Annie’s chest fur.</li>
+            <li><strong>Approvals:</strong> I signed off the early episodes, then let it publish without asking me. The claw turned up the next morning.</li>
+            <li><strong>Ears:</strong> Claude can measure a sour note, but it can’t hear. I can.</li>
+          </ul>
+          <figure class="build-figure my-4">
+            <div class="build-pair">
+              <div><span>Before, with my notes</span><img src="../assets/img/builds/lofi-notes-before.jpg" alt="A tummy rub on the sofa with two notes pinned to it: why are the legs not connected to the paws, and what is this cloud that appears" width="746" height="414" loading="lazy" /></div>
+              <div><span>After</span><img src="../assets/img/builds/lofi-notes-after.jpg" alt="The same tummy rub redrawn: the legs join up and the chest fur lies flat" width="746" height="414" loading="lazy" /></div>
+            </div>
+            <figcaption>My notes, word for word, and the redraw.</figcaption>
+          </figure>
+          <p>
+            The bit I’m proud of is turning a one-off into a repeatable process, using what I already knew, some decent prompting and a clear idea of what I wanted.
+          </p>
+        </section>
+
+        <section class="build-step">
+          <h2>What next</h2>
+          <p>
+            More outdoor episodes, because the hills came out best. The spring, summer and autumn playlists already have names, so I’ve committed myself now.
+          </p>
+          <a href="https://www.youtube.com/@snugglewithannie" target="_blank" rel="noopener"
+            class="btn btn-build rounded-pill px-4 py-2 mt-2">
+            Watch on YouTube <i class="bi bi-youtube ms-1"></i>
+          </a>
+        </section>
+
+        <p class="build-credit">
+          Pictures, tunes and code made with Claude. Instruments: GeneralUser GS by S. Christian Collins.
+        </p>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Step back out: this strip is in the main site's colours -->
+  <div class="build-exit">
+    <div class="container d-flex justify-content-between align-items-center flex-wrap gap-3">
+      <div>
+        <div class="fw-semibold d-flex align-items-center gap-2">Stuart Tufft<span class="nav-logo-dot"></span></div>
+        <small>Curious by default.<br />Building at speed, sharing as I go.</small>
+      </div>
+      <a href="../builds.html" class="btn btn-accent rounded-pill px-4 py-2">
+        See the other builds <i class="bi bi-arrow-right ms-1"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
