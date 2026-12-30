@@ -11,8 +11,10 @@
   <path d="M88 88 L152 88 L140 146 L100 146 Z" fill="#A8E63D" stroke-width="16"/>
   <!-- Head -->
   <circle cx="120" cy="62" r="17" fill="#A8E63D" stroke="none"/>
+  <!-- Hips: one solid block so the legs meet cleanly -->
+  <path d="M96 140 L144 140 L150 158 Q120 172 90 158 Z" fill="#A8E63D" stroke-width="10"/>
   <!-- Legs in a deep squat, big quads -->
-  <path d="M106 150 L58 134 L72 184 M134 150 L182 134 L168 184" stroke-width="27"/>
+  <path d="M100 152 L58 138 L72 184 M140 152 L182 138 L168 184" stroke-width="27"/>
   <!-- Feet -->
   <path d="M74 190 L52 190 M166 190 L188 190" stroke-width="13"/>
 </svg>
