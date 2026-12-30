@@ -3,11 +3,10 @@
    Per-build themes, the home mosaic, build cards and build pages.
 
    HOW THEMES WORK
-   Every build has a slug (antiphaser, annie, dominoes...). Put
-   data-build="slug" on an element and the --b-* tokens below switch to
-   that build's colours for everything inside it.
-   - On a card or tile: only that card takes the build's colours.
-   - On <body class="build-page">: the whole page takes them (immersive).
+   The homepage and the Builds page always stay in the main site's fonts
+   and colours. A build only takes on its own branding inside its own page:
+   <body class="build-page" data-build="slug"> switches the --b-* tokens
+   below for the whole page.
    To add a build: copy one block below and change the six colours.
    ===================================================================== */
 
@@ -25,7 +24,7 @@
 }
 
 /* ── Antiphaser: sodium streetlight on wet brick ────────────────────── */
-[data-build="antiphaser"] {
+.build-page[data-build="antiphaser"] {
   --b-bg:      #120E0A;
   --b-surface: #1D160F;
   --b-text:    #F3E7D6;
@@ -37,7 +36,7 @@
 }
 
 /* ── Annie and Claude: cream paper, moss, her pink bow ──────────────── */
-[data-build="annie"] {
+.build-page[data-build="annie"] {
   --b-bg:      #F4F3E7;
   --b-surface: #FBFAF1;
   --b-text:    #3D4032;
@@ -48,7 +47,7 @@
 }
 
 /* ── Goal Dominoes: white, black, orange-red ────────────────────────── */
-[data-build="dominoes"] {
+.build-page[data-build="dominoes"] {
   --b-bg:      #FFFFFF;
   --b-surface: #F6F3F1;
   --b-text:    #151312;
@@ -59,7 +58,7 @@
 }
 
 /* ── Cosy lofi: dusk window light (placeholder until Stuart picks stills) */
-[data-build="lofi"] {
+.build-page[data-build="lofi"] {
   --b-bg:      #2A2238;
   --b-surface: #352B47;
   --b-text:    #F6EBDD;
@@ -70,7 +69,7 @@
 }
 
 /* ── Teaching Claude how I work: ink and paper ──────────────────────── */
-[data-build="skills"] {
+.build-page[data-build="skills"] {
   --b-bg:      #1A1A17;
   --b-surface: #26261F;
   --b-text:    #F0EDE6;
@@ -161,14 +160,12 @@
   color: var(--b-text);
 }
 
-/* Mosaic layout: 6 columns. Left column: a then d. Right column: b then c.
-   e and f share the bottom row. */
+/* Mosaic layout: 6 columns, big builds only.
+   Left column: a (tall) then d. Right column: b then c. */
 .tile-a { grid-column: 1 / span 3; grid-row: 1 / span 4; }
 .tile-b { grid-column: 4 / span 3; grid-row: 1 / span 3; }
 .tile-c { grid-column: 4 / span 3; grid-row: 4 / span 3; }
 .tile-d { grid-column: 1 / span 3; grid-row: 5 / span 2; }
-.tile-e { grid-column: 1 / span 3; grid-row: 7 / span 2; }
-.tile-f { grid-column: 4 / span 3; grid-row: 7 / span 2; }
 
 @media (max-width: 575.98px) {
   .mosaic { grid-auto-rows: 60px; gap: 8px; }
@@ -221,9 +218,8 @@
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 70% 30%, var(--b-accent), transparent 42%),
-    var(--b-bg);
-  opacity: 0.9;
+    radial-gradient(circle at 72% 28%, var(--st-accent-tint), transparent 55%),
+    var(--b-surface);
 }
 
 /* ── Build cards ────────────────────────────────────────────────────── */
