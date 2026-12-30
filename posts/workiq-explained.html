@@ -215,6 +215,13 @@ readtime: 8
       color: var(--st-text);
     }
 
+    /* Dark mode: keep the step numbers and labels readable */
+    [data-bs-theme="dark"] .flow-dot,
+    [data-bs-theme="dark"] .badge-new { color: #1A1A17; }
+    [data-bs-theme="dark"] .gov-number { background: var(--st-accent); color: #1A1A17; }
+    [data-bs-theme="dark"] .consider-label { color: #93C5FD; }
+    [data-bs-theme="dark"] .callout-warning-label { color: #FBBF24; }
+
     .flow-connector {
       width: 2px;
       flex: 1;
@@ -526,7 +533,7 @@ readtime: 8
           </div>
           <h1 class="h2 fw-semibold lh-sm mb-3">What is WorkIQ?</h1>
           <p class="text-body-secondary small">
-            19 March 2026 &middot; 8 min read
+            19 March 2026 &middot; Updated 30 December 2026 &middot; 8 min read
           </p>
         </header>
 
@@ -602,7 +609,7 @@ readtime: 8
 
           <p>A large M365 tenant contains an enormous volume of content. AI models have context window limits. Surface too little and the AI gives vague answers. Surface too much and the signal drowns in noise. WorkIQ uses the semantic index, relationship weighting, and the memory layer together as a single filter, deciding which 2% of your data is actually relevant to the question being asked.</p>
 
-          <p>You could build this filtering yourself using Graph API calls and custom preprocessing logic. WorkIQ is Microsoft having built it, hosted it, and maintained it on your behalf, at a per-user licensing cost.</p>
+          <p>You could build this filtering yourself using Graph API calls and custom preprocessing logic. WorkIQ is Microsoft having built it, hosted it, and maintained it on your behalf, at a cost: a Copilot licence inside Copilot itself, usage-based Copilot Credits in your own agents.</p>
         </div>
       </div>
 
@@ -739,7 +746,7 @@ readtime: 8
 
           <p>WorkIQ is the context and retrieval layer, not the reasoning layer. The AI model sitting on top of it can be changed without touching the underlying architecture.</p>
 
-          <p>I've had clients ask whether they can swap GPT-4o for Claude. The answer is yes: Copilot Cowork already uses it. Both run within Microsoft's Azure infrastructure. Currently supported models include GPT-4o from OpenAI and Claude from Anthropic, and Microsoft has indicated more providers are planned.</p>
+          <p>I've had clients ask whether they can swap GPT-4o for Claude. The answer is yes: Copilot Cowork already uses it. Microsoft now supports models from several providers, including OpenAI and Anthropic, and the list keeps changing. One to check first: Claude is provided by Anthropic as a Microsoft subprocessor, and in the UK an admin has to turn it on.</p>
 
           <p>The model is not the bottleneck. The governance layer is. Data is read as context at inference time only; it is not retained between conversations and is not used to train any underlying model.</p>
         </div>
@@ -748,7 +755,7 @@ readtime: 8
         <div class="post-body reveal">
           <h2>WorkIQ vs. connecting an external AI tool to M365</h2>
 
-          <p>A question I hear often is whether an organisation can just connect an external AI tool to Microsoft 365 instead. Technically, yes. Whether you should depends heavily on your governance requirements, particularly in healthcare legal, or financial services environments.</p>
+          <p>A question I hear often is whether an organisation can just connect an external AI tool to Microsoft 365 instead. Technically, yes. Whether you should depends heavily on your governance requirements, particularly in NHS, legal, or financial services environments.</p>
         </div>
       </div>
 
@@ -802,7 +809,7 @@ readtime: 8
                 </tr>
                 <tr>
                   <td>Additional licensing cost</td>
-                  <td class="no">Yes: per-user Copilot licence required</td>
+                  <td class="no">Yes: Copilot licence, or Copilot Credits for custom agents</td>
                   <td class="partial">Varies by provider</td>
                 </tr>
               </tbody>
@@ -823,35 +830,33 @@ readtime: 8
 
           <p>WorkIQ is not limited to the built-in M365 Copilot Chat experience. Via the WorkIQ MCP (Model Context Protocol) server, you can give your own custom Copilot Studio agents the same real-time organisational grounding.</p>
 
-          <p>This is currently in preview and not yet generally available. It is worth understanding now, because it significantly changes what a custom agent can do.</p>
+          <p>When I first wrote this in March, it was still in preview. It is now generally available, and it significantly changes what a custom agent can do.</p>
 
           <p>Without WorkIQ MCP, a custom agent only has access to the knowledge sources and connectors you explicitly wire up. With WorkIQ MCP, the agent gains on-demand access to the requesting user's email, calendar, Teams chats, files, SharePoint, and people data, all governed by the same Entra permissions and Purview policies that govern standard Copilot access.</p>
         </div>
 
         <div class="consider-box reveal">
-          <div class="consider-label">What the WorkIQ MCP toolset currently covers (preview)</div>
+          <div class="consider-label">What WorkIQ gives an agent access to</div>
           <ul>
-            <li><strong>Mail:</strong> read, draft, and send emails in the user's mailbox</li>
-            <li><strong>Calendar:</strong> create, update, and delete events; check availability</li>
-            <li><strong>Teams:</strong> create chats, post messages, manage channel operations</li>
-            <li><strong>SharePoint:</strong> upload and search files; retrieve metadata; manage lists</li>
-            <li><strong>OneDrive:</strong> manage files and folders in the user's personal drive</li>
-            <li><strong>User:</strong> look up manager, direct reports, and colleague profiles</li>
-            <li><strong>Word:</strong> create and read documents; add and reply to comments</li>
+            <li><strong>Outlook mail and Calendar:</strong> on by default</li>
+            <li><strong>Teams:</strong> on by default</li>
+            <li><strong>SharePoint and OneDrive:</strong> on by default</li>
+            <li><strong>People:</strong> on by default</li>
+            <li><strong>Business Apps:</strong> Dynamics 365 and Power Apps data, off until you select it</li>
           </ul>
         </div>
 
         <div class="post-body reveal">
-          <p>Adding a WorkIQ MCP server to an agent is done through the Tools tab in Copilot Studio. You select Model Context Protocol, search for the server you want, create a connection, and the orchestrator decides at runtime whether to call it. Users are prompted to grant permission on first use.</p>
+          <p>New agents on the Microsoft Copilot harness in Copilot Studio get WorkIQ by default. You set up the connection on the Build tab and choose which workloads the agent can use. Users are prompted to allow access when it first connects.</p>
 
           <p>The governance rules do not change. The agent can only surface data the authenticated user could already access. Sensitivity labels and DLP policies are still enforced at the Graph API layer before WorkIQ sees anything.</p>
 
-          <p>Prerequisites are the same as for standard Copilot access: a Microsoft 365 Copilot licence per user and admin consent through the M365 admin center. Your organisation's admin controls which WorkIQ MCP servers are permitted across the tenant.</p>
+          <p>Custom agents are billed on usage, through Copilot Credits, rather than needing a Microsoft 365 Copilot licence for every user. Admins manage WorkIQ from the M365 admin center.</p>
         </div>
 
         <div class="callout-warning reveal">
-          <div class="callout-warning-label">Preview caveat</div>
-          <p>WorkIQ MCP for Copilot Studio agents is in public preview as of early 2026. Features, tool names, and prerequisites may change before general availability. Do not build production-critical workflows on it yet.</p>
+          <div class="callout-warning-label">Check before you publish</div>
+          <p>Write actions are on by default, so an agent can change things as well as read them, within the permissions and policies you have set. Untick the workloads it does not need. Some individual workloads are still in preview.</p>
         </div>
 
         <!-- Closing -->
@@ -863,7 +868,7 @@ readtime: 8
         <!-- Source -->
         <p class="small text-body-secondary mt-4">
           <i class="bi bi-link-45deg"></i>
-          Source: <a href="https://techcommunity.microsoft.com/category/microsoftcopilot" target="_blank" rel="noopener" class="text-body-secondary">Microsoft Community Hub</a>, March 2026.
+          Source: <a href="https://techcommunity.microsoft.com/category/microsoftcopilot" target="_blank" rel="noopener" class="text-body-secondary">Microsoft Community Hub</a>, March 2026. Updated from <a href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/add-work-iq" target="_blank" rel="noopener" class="text-body-secondary">Microsoft Learn</a>, December 2026.
         </p>
 
       </div><!-- /reading-col -->
