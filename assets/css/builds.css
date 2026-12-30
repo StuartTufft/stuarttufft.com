@@ -1212,3 +1212,4 @@ body.build-page {
 .bench-card-ink .bench-icon { color: #A8E63D; }
 .bench-from { margin-bottom: 0.4rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.8; }
 .bench-title { margin: 0; font-size: 1.35rem; font-weight: 700; line-height: 1.2; color: inherit; }
+.bench-card-teal { background: #1B5A58; }
