@@ -1178,3 +1178,15 @@ footer .d-flex > :nth-child(odd of img, .armed-icon) { rotate: -3deg; }
 footer .d-flex > :nth-child(even of img, .armed-icon) { rotate: 3deg; }
 [data-bs-theme="dark"] footer .d-flex > img,
 [data-bs-theme="dark"] footer .d-flex > .armed-icon { background: #F0EDE6; border-color: #F0EDE6; box-shadow: 3px 3px 0 #6A6960; color: #1A1A17; }
+
+/* Header name: bold like the page titles, with the lime dot as its full stop */
+#mainNav .navbar-brand {
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--st-text);
+  gap: 0.12rem !important;
+  align-items: baseline !important;
+}
+#mainNav .navbar-brand .nav-logo-dot { width: 7px; height: 7px; }
