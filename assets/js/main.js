@@ -5,9 +5,9 @@
 
 // ── 1. Dark mode ──────────────────────────────────────────────────────
 (function () {
+  // Light is always the default. Dark only if the visitor picked it with the toggle
   var saved = localStorage.getItem('st-theme');
-  var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-  var theme = saved || 'light';
+  var theme = saved === 'dark' ? 'dark' : 'light';
   document.documentElement.setAttribute('data-bs-theme', theme);
 })();
 
