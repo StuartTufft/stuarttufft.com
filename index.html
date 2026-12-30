@@ -75,105 +75,33 @@
     </div>
   </nav>
 
-  <!-- ── Stage: "Step into a build" ───────────────────────────────────
-       Pick a build and this whole section takes on that build's colours,
-       picture and story. data-build on the section does the work (see
-       builds.css). To add a build: add a button, a panel and a picture. -->
-  <section class="stage py-5 py-lg-6" id="hero">
+  <!-- ── Hero: headline banner, full width ─────────────────────────── -->
+  <section class="pt-5 pt-lg-6 pb-4" id="hero">
     <div class="container">
-      <div class="row align-items-center g-4 g-lg-5">
-
-        <!-- Words: one panel per state, only one shown at a time -->
-        <div class="col-lg-5">
-
-          <div class="stage-panel" data-panel="home">
-            <p class="stage-eyebrow mb-4">
-              AI consultant &nbsp;·&nbsp; Vibe coder &nbsp;·&nbsp; United Kingdom
-            </p>
-            <h1 class="display-5 fw-light lh-sm mb-4 hero-title">
-              Small experiments with AI, <em>shared in public</em>.
-            </h1>
-            <div class="d-flex align-items-center gap-3">
-              <img src="assets/img/stuart.jpg" alt="Stuart Tufft" class="hero-me" />
-              <p class="lead fw-light stage-mid mb-0">
-                I'm Stuart. I build things with AI and show my working, mess and all.
-              </p>
-            </div>
-          </div>
-
-          <div class="stage-panel" data-panel="antiphaser" hidden>
-            <p class="stage-eyebrow mb-3">Art &nbsp;·&nbsp; Blender and Python</p>
-            <h2 class="stage-title mb-3">Antiphaser</h2>
-            <p class="lead fw-light stage-mid mb-4">
-              Lonely British streets at night that look like a lost PlayStation 2 game.
-              Every scene is built by code, with real recorded sound.
-            </p>
-            <a href="builds/antiphaser.html" class="btn btn-stage rounded-pill px-4 py-2">
-              Open the build <i class="bi bi-arrow-right ms-1"></i>
-            </a>
-          </div>
-
-          <div class="stage-panel" data-panel="annie" hidden>
-            <p class="stage-eyebrow mb-3">Website &nbsp;·&nbsp; Its own little world</p>
-            <h2 class="stage-title mb-3">Annie and Claude</h2>
-            <p class="lead fw-light stage-mid mb-4">
-              A puppy's journal, from voice note to website. The honest version of raising a dog.
-            </p>
-            <a href="https://annie-and-claude.com" target="_blank" rel="noopener" class="btn btn-stage rounded-pill px-4 py-2">
-              Visit the site <i class="bi bi-box-arrow-up-right ms-1"></i>
-            </a>
-          </div>
-
-          <div class="stage-panel" data-panel="dominoes" hidden>
-            <p class="stage-eyebrow mb-3">Small build</p>
-            <h2 class="stage-title mb-3">Goal Dominoes</h2>
-            <p class="lead fw-light stage-mid mb-4">
-              A weekly look-back page where one domino falls for every week I show up.
-            </p>
-            <a href="builds.html#dominoes" class="btn btn-stage rounded-pill px-4 py-2">
-              See it in the builds <i class="bi bi-arrow-right ms-1"></i>
-            </a>
-          </div>
-
-        </div>
-
-        <!-- Picker and picture -->
-        <div class="col-lg-7">
-          <p class="stage-eyebrow mb-2" id="stage-label">Step into a build</p>
-          <div class="stage-picker mb-3" role="group" aria-labelledby="stage-label">
-            <button type="button" class="stage-chip" data-pick="antiphaser" aria-pressed="false">Antiphaser</button>
-            <button type="button" class="stage-chip" data-pick="annie" aria-pressed="false">Annie and Claude</button>
-            <button type="button" class="stage-chip" data-pick="dominoes" aria-pressed="false">Goal Dominoes</button>
-            <button type="button" class="stage-chip stage-chip-out" data-pick="home" hidden><i class="bi bi-arrow-left me-1"></i>Step back out</button>
-          </div>
-          <div class="stage-frame">
-            <div class="stage-shot stage-shot-home is-on" data-shot="home">
-              <img src="assets/img/builds/antiphaser-canal.jpg" alt="" />
-              <img src="assets/img/builds/annie-peak.jpg" alt="" />
-              <span class="stage-hint"><i class="bi bi-hand-index-thumb me-2"></i>Pick one above</span>
-            </div>
-            <div class="stage-shot" data-shot="antiphaser">
-              <img src="assets/img/builds/antiphaser-canal.jpg" alt="A dark canal under a brick bridge, lit orange, in a PlayStation 2 style" />
-            </div>
-            <div class="stage-shot" data-shot="annie">
-              <img src="assets/img/builds/annie-peak.jpg" alt="Annie, a black and tan puppy, sitting on a hillside" />
-            </div>
-            <div class="stage-shot stage-shot-art" data-shot="dominoes">
-              <span class="domino-art" aria-hidden="true"><i class="down"></i><i class="down"></i><i class="down"></i><i></i><i></i><i></i><i></i></span>
-            </div>
-          </div>
-        </div>
-
+      <p class="section-eyebrow mb-4 reveal">
+        AI consultant &nbsp;·&nbsp; Vibe coder &nbsp;·&nbsp; United Kingdom
+      </p>
+      <h1 class="display-3 fw-light lh-sm mb-4 hero-title reveal d1">
+        Small experiments with AI, <em>shared in public</em>.
+      </h1>
+      <div class="d-flex align-items-center gap-3 reveal d2">
+        <img src="assets/img/stuart.jpg" alt="Stuart Tufft" class="hero-me" />
+        <p class="lead fw-light text-body-secondary mb-0">
+          I'm Stuart. I build things with AI and show my working, mess and all.
+        </p>
       </div>
     </div>
   </section>
 
   <!-- ── Three doors ───────────────────────────────────────────────── -->
-  <section class="py-5">
+  <section class="pt-4 pb-5">
     <div class="container">
       <div class="row g-3 g-lg-4">
         <div class="col-md-4">
           <div class="door position-relative reveal">
+            <div class="door-art">
+              <img src="assets/img/builds/antiphaser-canal.jpg" alt="" />
+            </div>
             <div class="door-body">
               <p class="section-eyebrow mb-2">For the curious</p>
               <h2 class="h4 mb-2">
@@ -185,6 +113,9 @@
         </div>
         <div class="col-md-4">
           <div class="door position-relative reveal d1">
+            <div class="door-art door-art-work">
+              <img src="assets/img/badges/Copilot-Studio.svg" alt="" />
+            </div>
             <div class="door-body">
               <p class="section-eyebrow mb-2">For work</p>
               <h2 class="h4 mb-2">
@@ -196,6 +127,9 @@
         </div>
         <div class="col-md-4">
           <div class="door position-relative reveal d2">
+            <div class="door-art">
+              <img src="assets/img/builds/annie-peak.jpg" alt="" class="door-art-face" />
+            </div>
             <div class="door-body">
               <p class="section-eyebrow mb-2">For the nosy</p>
               <h2 class="h4 mb-2">
@@ -358,6 +292,8 @@
         <img src="assets/img/badges/Copilot-Studio.svg" alt="Microsoft Copilot Studio" height="36" />
         <img src="assets/img/badges/microsoft-copilot.svg" alt="Microsoft Copilot" height="36" />
         <img src="assets/img/badges/microsoft-certified-expert-badge.svg" alt="Microsoft Certified Expert" height="48" />
+        <i class="bi bi-claude armed-icon armed-icon-claude" role="img" aria-label="Claude"></i>
+        <i class="bi bi-openai armed-icon" role="img" aria-label="ChatGPT"></i>
       </div>
 
       <div class="d-flex justify-content-between align-items-center
@@ -404,35 +340,6 @@
           '<span class="small" style="color:rgba(255,255,255,0.55);">Watch on YouTube</span>' +
         '</a>';
     }
-
-    // ── Step into a build ─────────────────────────────────────────────
-    (function () {
-      var stage = document.getElementById('hero');
-      if (!stage) return;
-      var chips = stage.querySelectorAll('[data-pick]');
-      var out = stage.querySelector('.stage-chip-out');
-      function pick(name) {
-        if (name === 'home') { stage.removeAttribute('data-build'); }
-        else { stage.setAttribute('data-build', name); }
-        stage.querySelectorAll('[data-panel]').forEach(function (p) {
-          p.hidden = p.getAttribute('data-panel') !== name;
-        });
-        stage.querySelectorAll('[data-shot]').forEach(function (sh) {
-          sh.classList.toggle('is-on', sh.getAttribute('data-shot') === name);
-        });
-        chips.forEach(function (c) {
-          c.setAttribute('aria-pressed', c.getAttribute('data-pick') === name ? 'true' : 'false');
-        });
-        out.hidden = name === 'home';
-      }
-      chips.forEach(function (c) {
-        c.addEventListener('click', function () {
-          var name = c.getAttribute('data-pick');
-          // Tapping the build you're already in steps back out
-          pick(stage.getAttribute('data-build') === name ? 'home' : name);
-        });
-      });
-    })();
   </script>
 </body>
 </html>

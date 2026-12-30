@@ -558,3 +558,12 @@ h1 em, h2 em, h3 em,
   color: var(--st-text);
   border-color: var(--st-accent);
 }
+
+/* Brand marks (Claude, ChatGPT) in the "Armed with" row and the footer */
+.armed-icon {
+  font-size: 1.9rem;
+  line-height: 1;
+  color: var(--st-text);
+}
+
+.armed-icon-claude { color: #D97757; }
