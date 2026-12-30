@@ -1199,3 +1199,13 @@ footer .d-flex > :nth-child(even of img, .armed-icon) { rotate: 3deg; }
 .hero-prompt-bar span:nth-child(2).on { background: #2FB5A0; box-shadow: 0 0 0 4px rgba(47, 181, 160, 0.25); }
 .hero-prompt-bar span:nth-child(3).on { background: #7C5CD6; box-shadow: 0 0 0 4px rgba(124, 92, 214, 0.25); }
 .hero-intro-name { font-weight: 600; color: var(--st-text); }
+
+/* Phone footer: label, then all six logos on one row, then the tagline in its own block */
+@media (max-width: 767.98px) {
+  footer .d-flex.mb-4 { gap: 0.5rem !important; }
+  footer .d-flex.mb-4 > small { flex: 0 0 100%; }
+  footer .d-flex.mb-4 > small:last-child { margin-top: 0.75rem; }
+  footer .d-flex.mb-4 > img,
+  footer .d-flex.mb-4 > .armed-icon { width: 2.6rem; height: 2.6rem; padding: 0.3rem; border-radius: 10px; }
+  footer .d-flex.mb-4 > .armed-icon { font-size: 1.35rem; }
+}
