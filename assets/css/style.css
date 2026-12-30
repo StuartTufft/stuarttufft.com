@@ -642,15 +642,7 @@ h1 em, h2 em, h3 em,
 
 .connect-mark-li { background-color: #0A66C2; }
 
-.connect-art-yt {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 24px;
-  background-color: #FF0000;
-  color: #fff;
-  font-size: 3.5rem;
-}
+.connect-mark-yt { background-color: #FF0000; }
 
 .connect-body { min-width: 0; }
 
@@ -702,7 +694,6 @@ h1 em, h2 em, h3 em,
 @media (max-width: 575.98px) {
   .connect-card { flex-direction: column; align-items: flex-start; padding: 1.5rem; }
   .connect-art { width: 88px; height: 88px; }
-  .connect-art-yt { font-size: 2.75rem; border-radius: 20px; }
 }
 
 /* ── Scroll-down indicator ───────────────────────────────────────────── */
