@@ -846,7 +846,7 @@ h1 em, h2 em, h3 em,
   border: 1px solid var(--st-border);
   border-radius: 14px;
   /* "rotate", not "transform": the scroll reveal resets transform */
-  rotate: -3deg;
+  rotate: 2.5deg;
   box-shadow:
     0 1px 2px rgba(26, 26, 23, 0.06),
     0 18px 40px -12px rgba(26, 26, 23, 0.22),
@@ -956,6 +956,11 @@ h1 em, h2 em, h3 em,
 .stat-card-teal   { --stat-bg: radial-gradient(circle at 85% 10%, rgba(94,214,190,.45), transparent 55%), linear-gradient(150deg, #0F2B3A, #1B5A58); }
 .stat-card-red    { --stat-bg: linear-gradient(140deg, #FF8A5B, #E0322B 60%, #B81F3C); }
 .stat-card-violet { --stat-bg: linear-gradient(140deg, #A891F0, #7C5CD6 55%, #4B35A8); }
+
+@media (min-width: 992px) {
+  /* sit the photo up against the text, not out at the page edge */
+  .about-intro .about-photo { margin-left: auto; margin-right: 0.5rem; }
+}
 
 .about-section { padding: 0 0 4rem; }
 
