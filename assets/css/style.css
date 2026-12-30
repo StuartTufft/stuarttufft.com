@@ -475,7 +475,9 @@ h1 em, h2 em, h3 em,
   font-weight: 300;
   line-height: 1.08;
   letter-spacing: -0.02em;
-  max-width: 17ch;
+  /* Large light type sits a touch right of small text: pull it back so the
+     headline lines up with the label above it */
+  margin-left: -0.02em;
   margin-bottom: 2.5rem;
   text-wrap: balance;
 }
@@ -510,6 +512,7 @@ h1 em, h2 em, h3 em,
   font-weight: 300;
   line-height: 1.1;
   letter-spacing: -0.01em;
+  margin-left: -0.045em;
   margin-bottom: 2.5rem;
 }
 
