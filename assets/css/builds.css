@@ -776,3 +776,5 @@ body.build-page {
 .case-top-lime::before { background-image: radial-gradient(rgba(26, 26, 23, 0.25) 1.6px, transparent 1.7px); }
 .case-icon, .case-top-ink .case-icon { opacity: 1; font-size: 4.2rem; top: 1.2rem; right: 1.4rem; rotate: -8deg; }
 [data-bs-theme="dark"] .case-card { border-color: #F0EDE6; box-shadow: 6px 6px 0 #F0EDE6; }
+
+.builds-lede-wide { max-width: 46rem; }
