@@ -157,36 +157,53 @@
         <h2 class="builds-title builds-title-sm mb-2 reveal">Little wins<em>.</em></h2>
         <p class="builds-lede mb-4 reveal d1">Tiny apps I built for myself, to save a bit of money or a bit of time.</p>
 
-        <div class="row g-3 g-lg-4">
+        <div class="row g-3 g-lg-4 align-items-start">
 
           <div class="col-md-4" id="dominoes">
             <article class="mini-build mini-build-lime reveal">
               <span class="domino-art" aria-hidden="true"><i class="down"></i><i class="down"></i><i class="down"></i><i class="down"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
               <h3 class="mini-build-title">Goal Dominoes</h3>
-              <p class="mini-build-text">Thirteen dominoes for a quarter. One falls for every week I show up.</p>
+              <p class="mini-build-text">One small push a week.</p>
+              <details class="mini-more">
+                <summary>The story<i class="bi bi-chevron-down"></i></summary>
+                <p><strong>The problem:</strong> I'm great at building systems and terrible at using them. I had a year of notes about what matters to me, and I kept forgetting what was in them.</p>
+                <p><strong>What I made:</strong> A page with 13 dominoes, one for each week of the quarter. Every Sunday I get a nudge, tap which of my seven directions I actually lived that week, and a domino falls. It takes about two minutes, with no scores or streaks. If I miss a week, I just pick up the next one.</p>
+                <p><strong>How:</strong> I gave Claude my notes and it pulled out seven themes that kept coming back, like protecting my attention, seeing people and making time to play. Then we built the page around them. Why dominoes? Because you only have to push the first one.</p>
+              </details>
             </article>
           </div>
 
-          <!-- TODO: Stuart to send a line or two on each of these two apps -->
-          <div class="col-md-4" id="warmup">
+          <div class="col-md-4" id="wod-timer">
             <article class="mini-build mini-build-ink reveal d1">
               <!-- Made-up demo art, not a screenshot of the real app -->
-              <img src="assets/img/builds/lifter.svg" alt="" class="mini-lifter" aria-hidden="true" />
-              <span class="mini-time" aria-hidden="true">0:45</span>
-              <h3 class="mini-build-title">Warm-up timer</h3>
-              <p class="mini-build-text">Follow-along warm-ups with beeps and big numbers. It replaced an app I paid a subscription for.</p>
+              <span class="mini-ring" aria-hidden="true"><span>0:45</span></span>
+              <h3 class="mini-build-title">WOD timer</h3>
+              <p class="mini-build-text">Four workout timers in one, with no subscription.</p>
+              <details class="mini-more">
+                <summary>The story<i class="bi bi-chevron-down"></i></summary>
+                <p><strong>The problem:</strong> I was paying for an app that does one job: count.</p>
+                <p><strong>What I made:</strong> AMRAP, For Time, EMOM and intervals, with big buttons, beeps, a voice and a workout log.</p>
+                <p><strong>How:</strong> I described how I train in plain English and Claude built it. Then AI test agents tried to break it. They found that a sweaty double tap could wipe a workout, so now it asks before it stops.</p>
+              </details>
             </article>
           </div>
 
           <div class="col-md-4" id="physio">
             <article class="mini-build mini-build-teal reveal d2">
+              <!-- Made-up demo art, not a screenshot of the real app -->
               <ul class="mini-list" aria-hidden="true">
                 <li class="done"><i class="bi bi-check-lg"></i>Warm-up</li>
                 <li class="done"><i class="bi bi-check-lg"></i>Calf raises</li>
                 <li><i class="bi bi-circle"></i>Balance work</li>
               </ul>
               <h3 class="mini-build-title">Rehab at home</h3>
-              <p class="mini-build-text">My own physio plan as an app: full or quick sessions, with the warm-up built in.</p>
+              <p class="mini-build-text">Press start, follow the beeps.</p>
+              <details class="mini-more">
+                <summary>The story<i class="bi bi-chevron-down"></i></summary>
+                <p><strong>The problem:</strong> My rehab was scattered across videos, notes and an old PDF. On a rest day, working out what to do was harder than doing it.</p>
+                <p><strong>What I made:</strong> A follow-along session for days off, 23 minutes or a quick 8, using kit I already own. Matching warm-ups cover training days: lifting, gymnastics or a mix.</p>
+                <p><strong>How:</strong> I gave Claude my exercises, my kit and the movements that cause me trouble. It turned them into timed sessions, and I steered it from there.</p>
+              </details>
             </article>
           </div>
 
