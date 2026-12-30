@@ -7,6 +7,8 @@
    and colours. A build only takes on its own branding inside its own page:
    <body class="build-page" data-build="slug"> switches the --b-* tokens
    below for the whole page.
+   The one exception is the homepage "Step into a build" stage (.stage),
+   which borrows a build's tokens while the visitor has that build picked.
    To add a build: copy one block below and change the six colours.
    ===================================================================== */
 
@@ -24,7 +26,8 @@
 }
 
 /* ── Antiphaser: sodium streetlight on wet brick ────────────────────── */
-.build-page[data-build="antiphaser"] {
+.build-page[data-build="antiphaser"],
+.stage[data-build="antiphaser"] {
   --b-bg:      #120E0A;
   --b-surface: #1D160F;
   --b-text:    #F3E7D6;
@@ -36,7 +39,8 @@
 }
 
 /* ── Annie and Claude: cream paper, moss, her pink bow ──────────────── */
-.build-page[data-build="annie"] {
+.build-page[data-build="annie"],
+.stage[data-build="annie"] {
   --b-bg:      #F4F3E7;
   --b-surface: #FBFAF1;
   --b-text:    #3D4032;
@@ -47,7 +51,8 @@
 }
 
 /* ── Goal Dominoes: white, black, orange-red ────────────────────────── */
-.build-page[data-build="dominoes"] {
+.build-page[data-build="dominoes"],
+.stage[data-build="dominoes"] {
   --b-bg:      #FFFFFF;
   --b-surface: #F6F3F1;
   --b-text:    #151312;
@@ -100,6 +105,132 @@
 }
 
 .armed-icon-claude { color: #D97757; }
+
+/* ── Home stage: "Step into a build" ────────────────────────────── */
+.stage {
+  --b-bg: var(--st-bg);
+  background: var(--b-bg);
+  color: var(--b-text);
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.stage-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--b-mid);
+}
+
+.stage[data-build] .stage-eyebrow { color: var(--b-accent); }
+.stage[data-build="annie"] .stage-eyebrow { color: var(--b-accent); }
+
+.stage-mid { color: var(--b-mid); }
+
+.stage-title {
+  font-family: var(--b-display);
+  font-size: clamp(2.5rem, 6vw, 4.25rem);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.stage[data-build="antiphaser"] .stage-title { text-transform: uppercase; }
+
+.stage-panel:not([hidden]) { animation: stage-in 0.45s ease both; }
+
+@keyframes stage-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.stage-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.stage-chip {
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--b-border);
+  background: transparent;
+  color: var(--b-text);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.stage-chip:hover { border-color: var(--b-text); }
+
+.stage-chip[aria-pressed="true"] {
+  background: var(--b-accent);
+  border-color: var(--b-accent);
+  color: var(--b-on-accent);
+}
+
+.stage-chip-out { border-style: dashed; margin-left: auto; }
+
+.stage-frame {
+  position: relative;
+  height: clamp(240px, 38vw, 420px);
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--b-border);
+  background: var(--b-surface);
+}
+
+.stage-shot {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  opacity: 0;
+  transform: scale(1.03);
+  transition: opacity 0.5s ease, transform 0.7s ease;
+  pointer-events: none;
+}
+
+.stage-shot.is-on { opacity: 1; transform: none; }
+
+.stage-shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.stage-shot-home img { width: 50%; filter: saturate(0.7) brightness(0.8); }
+
+.stage-hint {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  padding: 0.5rem 1.1rem;
+  border-radius: 999px;
+  background: rgba(26, 26, 23, 0.78);
+  color: #F7F5F0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.stage-shot-art { align-items: center; justify-content: center; }
+.stage-shot-art .domino-art { position: static; width: 60%; padding: 0; transform: scale(2.4); }
+
+.btn-stage {
+  background: var(--b-accent);
+  color: var(--b-on-accent);
+  border: 0;
+  font-weight: 500;
+}
+
+.btn-stage:hover,
+.btn-stage:focus { background: var(--b-accent); color: var(--b-on-accent); filter: brightness(1.08); }
+
+@media (prefers-reduced-motion: reduce) {
+  .stage, .stage-shot, .stage-panel:not([hidden]) { transition: none; animation: none; }
+}
 
 /* ── Home doors: the two ways into the site ─────────────────────── */
 .door {
