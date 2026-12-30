@@ -240,18 +240,54 @@
           <p>
             The pictures are the fun bit. This is what gets them made and posted.
           </p>
-          <table class="build-table">
-            <thead><tr><th scope="col">Part</th><th scope="col">What I use</th><th scope="col">What it does</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Build</th><td>Claude Code, on my own PC and in the cloud, running Blender headless (no window, just scripts) from Python</td><td>Every scene is a script, so it can be rebuilt, changed or filmed from a new angle</td></tr>
-              <tr><th scope="row">Render</th><td>The RTX 3070 in my PC, rendering on the GPU</td><td>A still takes under a minute, and a ten-second clip about three to five</td></tr>
-              <tr><th scope="row">Version control</th><td>Git and a private GitHub repo</td><td>More than 200 commits in three days, with approved pictures tagged so I can always go back</td></tr>
-              <tr><th scope="row">Agents</th><td>Claude threads working in parallel, with shared memory and a reusable skill</td><td>One builds a street while another makes the sound</td></tr>
-              <tr><th scope="row">Instagram</th><td>Buffer, connected to Claude through MCP</td><td>Claude loads the posts, and I approve the words and the time</td></tr>
-              <tr><th scope="row">YouTube</th><td>The YouTube Data API, with a Google OAuth sign-in and our own Python uploader</td><td>Each Short goes up private with its own publish time, then gets read back to check it’s right</td></tr>
-              <tr><th scope="row">Checks</th><td>Scheduled agent runs</td><td>Claude looks each evening to see that the post went live</td></tr>
-            </tbody>
-          </table>
+          <!-- Styled as a night bus route: a destination blind, then one lit stop per step -->
+          <div class="build-route">
+            <p class="build-route-blind"><span>N27</span> Idea to upload</p>
+            <ol>
+              <li>
+                <i class="bi bi-box" aria-hidden="true"></i>
+                <h3>Build</h3>
+                <p>Claude Code, on my own PC and in the cloud, running Blender headless (no window, just scripts) from Python.</p>
+                <p class="build-route-why">Every scene is a script, so it can be rebuilt, changed or filmed from a new angle.</p>
+              </li>
+              <li>
+                <i class="bi bi-people" aria-hidden="true"></i>
+                <h3>Agents</h3>
+                <p>Claude threads working in parallel, with shared memory and a reusable skill.</p>
+                <p class="build-route-why">One builds a street while another makes the sound.</p>
+              </li>
+              <li>
+                <i class="bi bi-gpu-card" aria-hidden="true"></i>
+                <h3>Render</h3>
+                <p>The RTX 3070 in my PC, rendering on the GPU.</p>
+                <p class="build-route-why">A still takes under a minute, and a ten-second clip about three to five.</p>
+              </li>
+              <li>
+                <i class="bi bi-git" aria-hidden="true"></i>
+                <h3>Version control</h3>
+                <p>Git and a private GitHub repo.</p>
+                <p class="build-route-why">More than 200 commits in three days, with approved pictures tagged so I can always go back.</p>
+              </li>
+              <li>
+                <i class="bi bi-instagram" aria-hidden="true"></i>
+                <h3>Instagram</h3>
+                <p>Buffer, connected to Claude through MCP.</p>
+                <p class="build-route-why">Claude loads the posts, and I approve the words and the time.</p>
+              </li>
+              <li>
+                <i class="bi bi-youtube" aria-hidden="true"></i>
+                <h3>YouTube</h3>
+                <p>The YouTube Data API, with a Google OAuth sign-in and our own Python uploader.</p>
+                <p class="build-route-why">Each Short goes up private with its own publish time, then gets read back to check it’s right.</p>
+              </li>
+              <li>
+                <i class="bi bi-moon-stars" aria-hidden="true"></i>
+                <h3>Checks</h3>
+                <p>Scheduled agent runs.</p>
+                <p class="build-route-why">Claude looks each evening to see that the post went live.</p>
+              </li>
+            </ol>
+          </div>
           <p>
             Nothing goes out without a yes from me. The YouTube uploader looks for that yes, and stops if it isn’t there.
           </p>
