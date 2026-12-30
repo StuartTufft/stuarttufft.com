@@ -609,7 +609,8 @@ body.build-page {
 .build-lessons {
   margin: 1.5rem 0 3rem;
   padding: 4rem 0;
-  background-color: var(--b-accent);
+  /* A shade darker than the accent: full strength is too loud at this size */
+  background-color: color-mix(in srgb, var(--b-accent) 84%, #000);
   color: var(--b-on-accent);
 }
 
