@@ -520,3 +520,141 @@ body.build-page {
 @media (prefers-reduced-motion: reduce) {
   .tile, .tile img, .build-card { transition: none; }
 }
+
+
+/* ── Builds page, second pass: alive, not a tidy grid ───────────────── */
+.builds-intro { padding: 3.5rem 0 3rem; }
+@media (min-width: 992px) { .builds-intro { padding: 6rem 0 4rem; } }
+.builds-lede { max-width: 36rem; font-size: 1.1rem; line-height: 1.6; color: var(--st-text-mid); }
+
+/* The feature: big picture, text beside it */
+.build-feature {
+  position: relative;
+  display: grid;
+  gap: 0;
+  overflow: visible;
+  border-radius: 22px;
+  background: var(--st-surface);
+  border: 1px solid var(--st-border);
+  box-shadow: 0 24px 50px -28px rgba(26, 26, 23, 0.45);
+  transition: translate 0.25s ease, box-shadow 0.25s ease;
+}
+.build-feature:hover { translate: 0 -4px; box-shadow: 0 0 0 2px var(--st-accent), 0 28px 54px -26px rgba(26, 26, 23, 0.5); }
+.build-feature-media { position: relative; }
+.build-feature-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 15rem;
+  object-fit: cover;
+  border-radius: 21px 21px 0 0;
+}
+.build-feature-body { padding: 1.75rem 1.5rem 2rem; }
+.build-feature-title {
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+}
+.build-feature-text { font-size: 1.1rem; line-height: 1.55; color: var(--st-text-mid); margin-bottom: 1.5rem; }
+.build-feature .btn { position: static; }
+@media (min-width: 992px) {
+  .build-feature { grid-template-columns: 1.45fr 1fr; align-items: center; }
+  .build-feature-media { height: 27rem; }
+  .build-feature-media img { height: 27rem; min-height: 0; border-radius: 21px 0 0 21px; }
+  .build-feature-body { padding: 3rem; }
+}
+
+/* Stickers that hang off the corner of a picture */
+.build-sticker {
+  position: absolute;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4.25rem;
+  height: 4.25rem;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  font-size: 1.8rem;
+  box-shadow: 0 8px 18px rgba(26, 26, 23, 0.22);
+}
+.build-feature .build-sticker { top: -1.4rem; left: 1.5rem; rotate: -10deg; }
+.build-card .build-sticker { top: -1.4rem; right: 1.25rem; rotate: 9deg; }
+.build-card-tilt-l .build-sticker { border-radius: 1.15rem; rotate: -8deg; }
+.build-sticker-ink   { background: #1A1A17; color: #FF9A3D; }
+.build-sticker-lime  { background: #A8E63D; color: #1A1A17; }
+.build-sticker-amber { background: #F5B731; color: #1A1A17; }
+[data-bs-theme="dark"] .build-sticker { border-color: var(--st-surface); }
+
+/* Cards that sit a touch wonky, and straighten when you hover */
+.build-card-tilt-l, .build-card-tilt-r { overflow: visible; border-radius: 18px; }
+.build-card-tilt-l .build-card-media, .build-card-tilt-r .build-card-media { border-radius: 17px 17px 0 0; }
+@media (min-width: 768px) {
+  .build-card-tilt-l { rotate: -1.2deg; }
+  .build-card-tilt-r { rotate: 1.2deg; }
+  .build-card-tilt-l:hover, .build-card-tilt-r:hover { rotate: 0deg; }
+}
+.build-card-tilt-l, .build-card-tilt-r { transition: rotate 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease; }
+
+/* Small builds: gradient tiles, all the same size */
+.mini-build {
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  min-height: 15rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.5rem;
+  border-radius: 18px;
+  color: #fff;
+  box-shadow: 0 14px 30px -16px rgba(26, 26, 23, 0.45);
+}
+.mini-build-lime { background: linear-gradient(140deg, #C6F56B, #A8E63D 55%, #7CB82C); color: #1A1A17; }
+.mini-build-red  { background: linear-gradient(140deg, #FF8A5B, #E0322B 60%, #B81F3C); }
+.mini-build-plum { background: radial-gradient(circle at 85% 10%, rgba(232,140,200,.4), transparent 55%), linear-gradient(150deg, #2B1035, #6B2A6E); }
+.mini-build-red { background: linear-gradient(140deg, #1E7A46, #2FA85F 55%, #7BD98A); }
+.mini-build-icon {
+  position: absolute;
+  top: 0.4rem;
+  right: 0.2rem;
+  font-size: 7rem;
+  line-height: 1;
+  opacity: 0.24;
+  rotate: -12deg;
+}
+.mini-build-title { position: relative; font-size: 1.5rem; font-weight: 700; margin-bottom: 0.35rem; color: inherit; }
+.mini-build-text { position: relative; margin: 0; font-size: 0.95rem; line-height: 1.45; opacity: 0.92; }
+.mini-build .domino-art {
+  inset: 0 0 auto 0;
+  height: 58%;
+  padding: 0 14% 0;
+  --b-text: #1A1A17;
+  --b-accent: #1A1A17;
+  --b-on-accent: #A8E63D;
+}
+
+.mini-build { min-height: 17rem; }
+.mini-clock {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding: 0.7rem 1rem 0.6rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  rotate: 4deg;
+}
+.mini-build-plum .mini-clock { rotate: -4deg; }
+.mini-clock-cue { font-size: 0.65rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.85; }
+.mini-clock-time { font-family: 'Roboto', sans-serif; font-size: 3.4rem; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+.mini-build .domino-art { gap: 3%; padding: 0 8%; height: 52%; }
+.mini-build .domino-art i { max-width: 16px; border-width: 2px; border-radius: 3px; }
+.mini-build .domino-art i::after { height: 2px; margin-top: -1px; }
+
+@media (max-width: 991.98px) { .build-feature-media img { aspect-ratio: 4 / 3; min-height: 0; height: auto; } }
