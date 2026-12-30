@@ -6,7 +6,7 @@ Guidance for Claude Code working on stuarttufft.com.
 
 ## Who this is for
 
-**Stuart Tufft** — M365 and Power Platform consultant at Bytes Software Services,
+**Stuart Tufft** — M365 and Power Platform consultant,
 specialising in Copilot Studio agent delivery and agentic AI.
 
 - Domain: stuarttufft.com
@@ -190,7 +190,7 @@ Add a TODO comment on each page noting this.
 Above the fold only. Hero section, nothing below.
 
 - H1: "The tech is easy to sell. Making it <em>stick for people</em> isn't."
-- Eyebrow above H1: "Copilot Studio · Agentic AI · Bytes Software Services · United Kingdom"
+- Eyebrow above H1: "Copilot Studio · Agentic AI · United Kingdom"
 - Sub: "I design and deploy AI agents and help organisations embrace Copilot
   sustainably — from C-suite strategy to hands-on delivery. No shortcuts. No hype."
 - Primary CTA: "Read the writing" → writing.html (btn-dark rounded-pill)
@@ -201,7 +201,7 @@ Above the fold only. Hero section, nothing below.
 
 - Circular headshot: assets/img/stuart.jpg, 120px
 - Bio: two short paragraphs (see BUILD.md for exact text)
-- Meta row: location, employer
+- Meta row: location, Microsoft Learn profile
 - Stat cards 2x2: 10+, 1000+, 6+, Zero shortcuts
 - Certifications section: grouped by tier, exact list below
 - Footer with newsletter

@@ -254,7 +254,7 @@ Use this footer on every page. Include the newsletter form here.
       <div class="col-md-4">
         <div class="fw-semibold mb-2">Stuart Tufft</div>
         <p class="small text-body-secondary">
-          AI and Copilot consultant at Bytes Software Services.
+          AI and Copilot consultant.
           Writing about what actually works.
         </p>
         <div class="d-flex gap-2 mt-3">
@@ -348,7 +348,7 @@ Hero section only — nothing else below it. Use Bootstrap container and row.
       <div class="col-lg-8">
         <p class="section-eyebrow mb-4 reveal" data-hero="1">
           Copilot Studio &nbsp;·&nbsp; Agentic AI &nbsp;·&nbsp;
-          Bytes Software Services &nbsp;·&nbsp; United Kingdom
+          United Kingdom
         </p>
         <h1 class="display-4 fw-light lh-sm mb-4 reveal" data-hero="2">
           The tech is easy to sell.<br />
@@ -395,13 +395,13 @@ Page title: "About — Stuart Tufft"
 Sections in order:
 1. Hero row: headshot (assets/img/stuart.jpg, 120px circular) + eyebrow + H1
 2. Bio: two paragraphs (text below)
-3. Meta row: location icon + "United Kingdom", briefcase icon + "Bytes Software Services"
+3. Meta row: location icon + "United Kingdom"
 4. Stat cards: Bootstrap card grid 2x2
 5. Divider
 6. Certifications section: H2 "Microsoft Certified", cert card grid grouped by tier
 
 Bio paragraph 1:
-"I'm a Lead AI Consultant at Bytes Software Services with 10+ years in the Microsoft
+"I'm an AI and Copilot consultant with 10+ years in the Microsoft
 ecosystem. My focus is Copilot Studio, agentic AI, and data security — but the thing
 that makes it work is people. I've helped over a thousand users — from NHS teams to
 global enterprises — move from curious to genuinely confident with Copilot."
