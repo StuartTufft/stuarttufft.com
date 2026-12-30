@@ -1156,3 +1156,25 @@ h1 em, h2 em, h3 em,
 
 /* About: the photo row sits straight under the page title */
 .about-intro.about-intro-after-title { padding-top: 0; }
+
+/* Footer logos as small stickers: ink outline and hard shadow, like the rest of the site */
+footer .d-flex > img,
+footer .d-flex > .armed-icon {
+  box-sizing: border-box;
+  width: 3.25rem;
+  height: 3.25rem;
+  padding: 0.4rem;
+  object-fit: contain;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--st-surface);
+  border: 2px solid #1A1A17;
+  border-radius: 12px;
+  box-shadow: 3px 3px 0 #1A1A17;
+}
+footer .d-flex > .armed-icon { font-size: 1.7rem; }
+footer .d-flex > :nth-child(odd of img, .armed-icon) { rotate: -3deg; }
+footer .d-flex > :nth-child(even of img, .armed-icon) { rotate: 3deg; }
+[data-bs-theme="dark"] footer .d-flex > img,
+[data-bs-theme="dark"] footer .d-flex > .armed-icon { background: #F0EDE6; border-color: #F0EDE6; box-shadow: 3px 3px 0 #6A6960; color: #1A1A17; }
