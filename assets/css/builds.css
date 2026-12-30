@@ -859,3 +859,5 @@ body.build-page {
 .mini-more strong { font-weight: 600; }
 /* Open story: keep the text clear of the picture at the top of the tile */
 .mini-build:has(.mini-more[open]) { padding-top: 10.5rem; }
+/* Closed tiles are all exactly the same size. An open one grows with its story */
+.mini-build { min-height: 21.5rem; }
