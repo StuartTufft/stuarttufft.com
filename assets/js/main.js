@@ -1,29 +1,14 @@
 /* =====================================================================
    stuarttufft.com — main.js
-   Dark mode · Nav scroll state · Scroll reveal · Active nav link
+   Nav scroll state · Scroll reveal · Active nav link
    ===================================================================== */
 
-// ── 1. Dark mode ──────────────────────────────────────────────────────
-(function () {
-  // Light is always the default. Dark only if the visitor picked it with the toggle
-  var saved = localStorage.getItem('st-theme');
-  var theme = saved === 'dark' ? 'dark' : 'light';
-  document.documentElement.setAttribute('data-bs-theme', theme);
-})();
-
-function toggleTheme() {
-  var current = document.documentElement.getAttribute('data-bs-theme');
-  var next = current === 'dark' ? 'light' : 'dark';
-  document.documentElement.setAttribute('data-bs-theme', next);
-  localStorage.setItem('st-theme', next);
-}
+// ── 1. Theme ─────────────────────────────────────────────────────────
+// The site is light only. Clear any old dark choice a visitor saved before the toggle was removed
+document.documentElement.setAttribute('data-bs-theme', 'light');
+try { localStorage.removeItem('st-theme'); } catch (e) {}
 
 document.addEventListener('DOMContentLoaded', function () {
-  ['themeToggle', 'themeToggleMobile'].forEach(function (id) {
-    var el = document.getElementById(id);
-    if (el) el.addEventListener('click', toggleTheme);
-  });
-
   // ── 2. Nav scroll state ─────────────────────────────────────────────
   var nav = document.getElementById('mainNav');
   if (nav) {
