@@ -92,6 +92,15 @@
   flex-shrink: 0;
 }
 
+/* Brand marks in the "Armed with" row */
+.armed-icon {
+  font-size: 1.9rem;
+  line-height: 1;
+  color: var(--st-text);
+}
+
+.armed-icon-claude { color: #D97757; }
+
 /* ── Home mosaic ────────────────────────────────────────────────────── */
 .mosaic {
   display: grid;
@@ -160,12 +169,9 @@
   color: var(--b-text);
 }
 
-/* Mosaic layout: 6 columns, big builds only.
-   Left column: a (tall) then d. Right column: b then c. */
-.tile-a { grid-column: 1 / span 3; grid-row: 1 / span 4; }
-.tile-b { grid-column: 4 / span 3; grid-row: 1 / span 3; }
-.tile-c { grid-column: 4 / span 3; grid-row: 4 / span 3; }
-.tile-d { grid-column: 1 / span 3; grid-row: 5 / span 2; }
+/* Mosaic layout: two tall tiles side by side */
+.tile-a { grid-column: 1 / span 3; grid-row: 1 / span 5; }
+.tile-b { grid-column: 4 / span 3; grid-row: 1 / span 5; }
 
 @media (max-width: 575.98px) {
   .mosaic { grid-auto-rows: 60px; gap: 8px; }
