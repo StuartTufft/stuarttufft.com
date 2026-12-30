@@ -1137,17 +1137,22 @@ h1 em, h2 em, h3 em,
 /* ── Nav: a shade darker than the page, red Watch and blue Connect ──── */
 #mainNav,
 [data-bs-theme="dark"] #mainNav { background-color: var(--st-surface-alt); border-bottom-color: var(--st-border); }
-/* Calmer buttons: the red and blue live in the icons. Connect is the one solid button,
-   because LinkedIn is the main ask. Watch is a plain word with a red icon */
+/* Menu buttons as outlined stickers (Stuart's pick): the red and blue live in the icons */
 #mainNav .nav-link.btn-nav-watch,
-#mainNav .nav-link.btn-nav-connect { font-weight: 500; border: none; transition: filter 0.15s, transform 0.15s; }
-#mainNav .nav-link.btn-nav-watch { background: transparent; color: var(--st-text); padding-left: 0.5rem !important; padding-right: 0.5rem !important; }
+#mainNav .nav-link.btn-nav-connect {
+  background: var(--st-surface);
+  color: #1A1A17;
+  font-weight: 500;
+  border: 2px solid #1A1A17;
+  box-shadow: 3px 3px 0 #1A1A17;
+  transition: translate 0.15s, box-shadow 0.15s;
+}
+#mainNav .nav-link.btn-nav-watch:hover,
+#mainNav .nav-link.btn-nav-connect:hover { translate: -1px -1px; box-shadow: 4px 4px 0 #1A1A17; }
 #mainNav .btn-nav-watch i { color: #FF0000; }
-#mainNav .nav-link.btn-nav-connect { background-color: #1A1A17; color: #F7F5F0; }
-#mainNav .btn-nav-connect i { color: #6FB1F0; }
-[data-bs-theme="dark"] #mainNav .nav-link.btn-nav-connect { background-color: #F0EDE6; color: #1A1A17; }
-[data-bs-theme="dark"] #mainNav .btn-nav-connect i { color: #0A66C2; }
-#mainNav .nav-link.btn-nav-connect:hover { transform: translateY(-1px); }
+#mainNav .btn-nav-connect i { color: #0A66C2; }
+[data-bs-theme="dark"] #mainNav .nav-link.btn-nav-watch,
+[data-bs-theme="dark"] #mainNav .nav-link.btn-nav-connect { background: #F0EDE6; border-color: #F0EDE6; box-shadow: 3px 3px 0 #6A6960; }
 
 /* About: the photo row sits straight under the page title */
 .about-intro.about-intro-after-title { padding-top: 0; }
