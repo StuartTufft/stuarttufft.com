@@ -471,6 +471,103 @@ readtime: 8
     .post-close p strong {
       font-weight: 600;
     }
+
+    /* ── Site print look: flat colour, ink outline, hard shadow ── */
+    .reading-col, .post-wide { --ink: #1A1A17; --shadow: #1A1A17; }
+    [data-bs-theme="dark"] .reading-col, [data-bs-theme="dark"] .post-wide { --ink: #4A4939; --shadow: #0E0E0B; }
+
+    .post-title {
+      font-family: 'Roboto', sans-serif;
+      font-weight: 700;
+      font-size: clamp(2.6rem, 7vw, 4.5rem);
+      line-height: 1;
+      letter-spacing: -0.03em;
+      color: var(--st-text);
+    }
+    .post-title em { font-style: normal; color: var(--st-accent); }
+
+    .post-tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.25rem 0.7rem;
+      border-radius: 100px;
+      border: 2px solid var(--ink);
+      background: var(--st-surface);
+      color: var(--st-text);
+    }
+    .post-tag:nth-child(odd) { rotate: -1.5deg; }
+    .post-tag:nth-child(even) { rotate: 1.5deg; }
+
+    .post-body h2 { font-family: 'Roboto', sans-serif; font-weight: 700; font-size: 1.7rem; letter-spacing: -0.02em; margin-top: 3rem; }
+
+    .post-img { border: 2px solid var(--ink); border-radius: 14px; box-shadow: 6px 6px 0 var(--shadow); }
+
+    .honest-box, .callout-warning, .consider-box, .analogy-box {
+      border: 2px solid var(--ink);
+      border-radius: 14px;
+      box-shadow: 5px 5px 0 var(--shadow);
+      padding: 1.25rem 1.4rem;
+      margin: 2.25rem 0;
+    }
+    .honest-box { background: var(--st-surface); }
+    .callout-warning { background: #FFE7A3; }
+    .consider-box { background: #CFE3FF; }
+    [data-bs-theme="dark"] .callout-warning { background: #3A2E12; }
+    [data-bs-theme="dark"] .consider-box { background: #17283F; }
+    .callout-warning p, .consider-box li { color: #1A1A17; }
+    [data-bs-theme="dark"] .callout-warning p, [data-bs-theme="dark"] .consider-box li { color: var(--st-text); }
+    .consider-box li::before { color: inherit; }
+
+    .honest-box-label, .callout-warning-label, .consider-label {
+      display: inline-block;
+      padding: 0.2rem 0.65rem;
+      border-radius: 100px;
+      border: 2px solid #1A1A17;
+      color: #1A1A17;
+      margin-bottom: 0.8rem;
+    }
+    .honest-box-label { background: var(--st-accent); }
+    .callout-warning-label { background: #FFB020; }
+    .consider-label { background: #6FA8FF; }
+    [data-bs-theme="dark"] .consider-label, [data-bs-theme="dark"] .callout-warning-label { color: #1A1A17; }
+
+    .analogy-box, [data-bs-theme="dark"] .analogy-box { background: #1A1A17; box-shadow: 6px 6px 0 var(--st-accent); }
+
+    .comp-card { border: 2px solid var(--ink); border-top: 2px solid var(--ink); border-radius: 14px; box-shadow: 4px 4px 0 var(--shadow); }
+    .comp-card.c-existing, .comp-card.c-new { border-top-color: var(--ink); }
+    .comp-card.c-new { background: var(--st-accent); }
+    .comp-card.c-new h3, .comp-card.c-new p { color: #1A1A17; }
+    .badge-new { background: #1A1A17; color: var(--st-accent); }
+    [data-bs-theme="dark"] .badge-new { color: var(--st-accent); }
+    .badge-existing { border: 2px solid var(--ink); color: var(--st-text); }
+    .component-grid { gap: 1.25rem; margin: 2.25rem 0; }
+
+    .flow-diagram { background: var(--st-surface); border: 2px solid var(--ink); border-radius: 14px; box-shadow: 6px 6px 0 var(--shadow); margin: 2.25rem 0; }
+    .flow-dot { width: 24px; height: 24px; border: 2px solid #1A1A17; }
+    .flow-line { width: 24px; }
+    .flow-connector { background: var(--ink); }
+
+    .governance-stack { gap: 0.8rem; margin: 2.25rem 0; }
+    .gov-layer { border: 2px solid var(--ink); border-radius: 12px; box-shadow: 3px 3px 0 var(--shadow); }
+    .gov-layer:hover { border-color: var(--ink); }
+
+    .compare-wrap { border: 2px solid var(--ink); border-radius: 14px; box-shadow: 6px 6px 0 var(--shadow); margin: 2.25rem 0; background: var(--st-surface); }
+    .compare-table thead tr, [data-bs-theme="dark"] .compare-table thead tr { background: #1A1A17; color: #F0EDE6; }
+    .compare-table thead th:first-child { color: var(--st-accent); }
+
+    .post-close {
+      border: 2px solid #1A1A17;
+      background: #1A1A17;
+      border-radius: 14px;
+      box-shadow: 6px 6px 0 var(--st-accent);
+      padding: 1.6rem 1.6rem 0.8rem;
+      margin: 3rem 0 1rem;
+    }
+    .post-close p { color: #F0EDE6; font-weight: 400; }
+    .post-close p strong { color: var(--st-accent); }
   </style>
 
 </head>
@@ -525,13 +622,13 @@ readtime: 8
 
         <!-- Post header -->
         <header class="mb-4 reveal d1">
-          <div class="d-flex gap-2 flex-wrap mb-3">
-            <span class="badge rounded-pill bg-secondary">WorkIQ</span>
-            <span class="badge rounded-pill bg-secondary">Microsoft 365</span>
-            <span class="badge rounded-pill bg-secondary">Copilot Studio</span>
-            <span class="badge rounded-pill bg-secondary">Governance</span>
+          <div class="d-flex gap-2 flex-wrap mb-4">
+            <span class="post-tag">WorkIQ</span>
+            <span class="post-tag">Microsoft 365</span>
+            <span class="post-tag">Copilot Studio</span>
+            <span class="post-tag">Governance</span>
           </div>
-          <h1 class="h2 fw-semibold lh-sm mb-3">What is WorkIQ?</h1>
+          <h1 class="post-title mb-3">What is WorkIQ<em>?</em></h1>
           <p class="text-body-secondary small">
             19 March 2026 &middot; Updated 30 December 2026 &middot; 8 min read
           </p>
