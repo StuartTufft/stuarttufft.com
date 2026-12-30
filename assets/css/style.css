@@ -817,18 +817,30 @@ h1 em, h2 em, h3 em,
 .armed-icon-claude { color: #D97757; }
 
 /* ── About page ─────────────────────────────────────────────────────── */
-.about-lede {
-  max-width: 40rem;
-  font-size: 1.2rem;
+.about-intro { padding: 3.5rem 0 4rem; }
+
+@media (min-width: 992px) {
+  .about-intro { padding: 6rem 0 7rem; }
+}
+
+.about-sub {
+  font-size: 1.35rem;
   font-weight: 300;
-  line-height: 1.55;
+  color: var(--st-accent-dark);
+  margin-bottom: 1.5rem;
+}
+
+.about-intro p:not(.about-sub) {
+  max-width: 36rem;
+  font-size: 1.1rem;
+  line-height: 1.6;
   color: var(--st-text-mid);
 }
 
 /* Photo as a tilted print */
 .about-photo {
-  width: 11rem;
-  margin: 0 0 2rem;
+  width: 12rem;
+  margin: 0 0 1rem;
   padding: 0.6rem 0.6rem 0;
   background: var(--st-surface);
   border: 1px solid var(--st-border);
@@ -857,16 +869,70 @@ h1 em, h2 em, h3 em,
   color: var(--st-text-light);
 }
 
-@media (min-width: 1200px) {
-  .about-photo {
-    position: absolute;
-    right: 0.75rem;
-    top: 50%;
-    width: 19rem;
-    margin: 0;
-    transform: translateY(-50%) rotate(3deg);
-  }
+@media (min-width: 992px) {
+  .about-photo { width: 100%; max-width: 21rem; margin: 0; }
 }
+
+/* What I do: six lines with icons */
+.does-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.1rem;
+}
+
+.does-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.does-list i {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 12px;
+  background: var(--st-accent);
+  color: #1A1A17;
+  font-size: 1.15rem;
+}
+
+.does-list strong {
+  display: block;
+  font-weight: 500;
+  color: var(--st-text);
+}
+
+.does-list span {
+  display: block;
+  font-size: 0.95rem;
+  color: var(--st-text-mid);
+}
+
+/* Stats with a colour each */
+.stat-card .stat-icon {
+  display: block;
+  font-size: 1.4rem;
+  margin-bottom: 0.9rem;
+}
+
+.stat-card-lime   { --stat: #6FA81F; }
+.stat-card-teal   { --stat: #1B8A7A; }
+.stat-card-red    { --stat: #E0322B; }
+.stat-card-violet { --stat: #7C5CD6; }
+
+.stat-card[class*="stat-card-"] { border-top: 3px solid var(--stat); }
+.stat-card[class*="stat-card-"] .stat-icon,
+.stat-card[class*="stat-card-"] .stat-value { color: var(--stat); }
+
+[data-bs-theme="dark"] .stat-card-lime   { --stat: #A8E63D; }
+[data-bs-theme="dark"] .stat-card-teal   { --stat: #5ED6BE; }
+[data-bs-theme="dark"] .stat-card-red    { --stat: #FF6B63; }
+[data-bs-theme="dark"] .stat-card-violet { --stat: #A891F0; }
 
 .about-section { padding: 0 0 4rem; }
 
