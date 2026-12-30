@@ -778,3 +778,20 @@ body.build-page {
 [data-bs-theme="dark"] .case-card { border-color: #F0EDE6; box-shadow: 6px 6px 0 #F0EDE6; }
 
 .builds-lede-wide { max-width: 46rem; }
+
+/* Little wins, print look: flat colour, halftone dots, ink outline, hard shadow. No gradients */
+.mini-build { border: 2px solid #1A1A17; border-radius: 14px; box-shadow: 6px 6px 0 #1A1A17; }
+.mini-build-lime { background: #A8E63D; }
+.mini-build-ink  { background: #1A1A17; }
+.mini-build-teal { background: #1B5A58; }
+.mini-build::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.2) 1.6px, transparent 1.7px);
+  background-size: 12px 12px;
+  -webkit-mask-image: linear-gradient(200deg, #000, transparent 55%);
+  mask-image: linear-gradient(200deg, #000, transparent 55%);
+}
+.mini-build-lime::before { background-image: radial-gradient(rgba(26, 26, 23, 0.22) 1.6px, transparent 1.7px); }
+[data-bs-theme="dark"] .mini-build { border-color: #F0EDE6; box-shadow: 6px 6px 0 #F0EDE6; }
