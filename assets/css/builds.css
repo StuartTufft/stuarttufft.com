@@ -128,9 +128,11 @@
 .door-art-work {
   align-items: center;
   justify-content: center;
+  /* Lime panel with a soft highlight, so the middle door stands apart from
+     the two photo doors either side */
   background:
-    radial-gradient(circle at 70% 30%, var(--st-accent-tint), transparent 60%),
-    var(--st-surface-alt);
+    radial-gradient(circle at 20% 0%, rgba(255, 255, 255, 0.45), transparent 50%),
+    linear-gradient(160deg, #C2F25E, var(--st-accent) 55%, #8FCF28);
 }
 
 .door-art-work { gap: 0; }
