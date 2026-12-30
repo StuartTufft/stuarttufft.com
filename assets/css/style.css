@@ -482,34 +482,82 @@ h1 em, h2 em, h3 em,
   text-wrap: balance;
 }
 
-/* Tick badge: a soft, raised lime tile, drawn with gradients and shadows */
-.hero-tick {
+/* Prompt box: a small raised card that types out the asks behind the builds */
+.hero-prompt {
   position: absolute;
-  right: 2.5rem;
-  top: 50%;
-  width: 13rem;
-  height: 13rem;
-  align-items: center;
-  justify-content: center;
-  border-radius: 30%;
-  transform: translateY(-50%) rotate(8deg);
-  background:
-    radial-gradient(120% 90% at 28% 12%, rgba(255, 255, 255, 0.55), transparent 55%),
-    linear-gradient(160deg, #C2F25E 0%, var(--st-accent) 45%, #86C51F 100%);
+  right: 0;
+  top: 58%;
+  width: 21rem;
+  padding: 1rem 1.25rem 1.25rem;
+  border-radius: 18px;
+  background: var(--st-surface);
+  border: 1px solid var(--st-border);
+  transform: rotate(2deg);
   box-shadow:
-    inset 0 2px 0 rgba(255, 255, 255, 0.6),
-    inset 0 -14px 24px rgba(90, 140, 10, 0.35),
-    0 2px 4px rgba(60, 90, 10, 0.18),
-    0 24px 48px -12px rgba(100, 150, 20, 0.45),
-    0 60px 80px -30px rgba(100, 150, 20, 0.3);
+    0 1px 2px rgba(26, 26, 23, 0.06),
+    0 18px 40px -12px rgba(26, 26, 23, 0.22),
+    0 0 0 6px var(--st-accent-tint);
   pointer-events: none;
 }
 
-.hero-tick i {
-  font-size: 8.5rem;
-  line-height: 1;
+.hero-prompt-bar {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 0.9rem;
+}
+
+.hero-prompt-bar span {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--st-border);
+}
+
+.hero-prompt-bar span:first-child { background: var(--st-accent); }
+
+.hero-prompt-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--st-text-light);
+  margin-bottom: 0.5rem;
+}
+
+.hero-prompt-line {
+  min-height: 3.4rem;
+  padding-right: 2.75rem;
+  font-size: 1.1rem;
+  line-height: 1.45;
+  color: var(--st-text);
+  margin-bottom: 0;
+}
+
+.hero-prompt-caret {
+  display: inline-block;
+  width: 2px;
+  height: 1.15em;
+  margin-left: 2px;
+  vertical-align: text-bottom;
+  background: var(--st-accent-dark);
+  animation: hero-caret 1s steps(1) infinite;
+}
+
+@keyframes hero-caret { 50% { opacity: 0; } }
+
+.hero-prompt-send {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  width: 2.1rem;
+  height: 2.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--st-accent);
   color: #1A1A17;
-  filter: drop-shadow(0 2px 0 rgba(255, 255, 255, 0.35));
+  font-size: 1.05rem;
 }
 
 .hero-intro {

@@ -76,8 +76,13 @@
   <!-- ── Hero: headline banner, full width, with room to breathe ──── -->
   <section class="hero-banner" id="hero">
     <div class="container position-relative">
-      <!-- Test: big tick in the open space on the right (desktop only) -->
-      <span class="hero-tick d-none d-lg-flex" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+      <!-- Test: a little prompt box that types out the one-line asks behind each build (desktop only) -->
+      <div class="hero-prompt d-none d-lg-block" aria-hidden="true">
+        <div class="hero-prompt-bar"><span></span><span></span><span></span></div>
+        <p class="hero-prompt-label">Every build starts as one sentence</p>
+        <p class="hero-prompt-line"><span id="hero-prompt-text">Make a street that feels lonely at night</span><span class="hero-prompt-caret"></span></p>
+        <span class="hero-prompt-send"><i class="bi bi-arrow-up"></i></span>
+      </div>
       <p class="section-eyebrow hero-eyebrow reveal">
         AI consultant &nbsp;·&nbsp; Vibe coder &nbsp;·&nbsp; United Kingdom
       </p>
@@ -278,6 +283,28 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    // Hero prompt box: types out the one-line asks behind the builds
+    (function () {
+      var el = document.getElementById('hero-prompt-text');
+      if (!el || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var lines = [
+        'Make a street that feels lonely at night',
+        'Turn my voice notes into a puppy journal',
+        'Knock a domino over for every week I show up',
+        'Teach an AI how my brain likes to work'
+      ];
+      var i = 0, n = lines[0].length, dir = -1, wait = 28;
+      setInterval(function () {
+        if (wait > 0) { wait--; return; }
+        n += dir;
+        el.textContent = lines[i].slice(0, n);
+        if (n === 0) { i = (i + 1) % lines.length; dir = 1; wait = 6; }
+        else if (n === lines[i].length) { dir = -1; wait = 34; }
+      }, 55);
+    })();
+  </script>
 
   <!-- Bootstrap JS bundle -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
