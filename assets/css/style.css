@@ -1091,3 +1091,22 @@ h1 em, h2 em, h3 em,
   .record-sticker-2 { height: 240px; }
   .record-body { flex: 1 1 auto; }
 }
+
+/* Stat tiles, print look: flat colour, halftone dots, ink outline, hard shadow. No gradients */
+.stat-card[class*="stat-card-"] { border: 2px solid #1A1A17; border-radius: 14px; box-shadow: 6px 6px 0 #1A1A17; }
+.stat-card-lime   { --stat-bg: #A8E63D; }
+.stat-card-teal   { --stat-bg: #1B5A58; }
+.stat-card-red    { --stat-bg: #E0322B; }
+.stat-card-violet { --stat-bg: #7C5CD6; }
+.stat-card[class*="stat-card-"]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.22) 1.6px, transparent 1.7px);
+  background-size: 12px 12px;
+  -webkit-mask-image: linear-gradient(200deg, #000, transparent 55%);
+  mask-image: linear-gradient(200deg, #000, transparent 55%);
+}
+.stat-card-lime::before { background-image: radial-gradient(rgba(26, 26, 23, 0.22) 1.6px, transparent 1.7px) !important; }
+.stat-card[class*="stat-card-"] .stat-icon { opacity: 1; font-size: 3.4rem; top: 1.1rem; right: 1.2rem; rotate: -8deg; }
+[data-bs-theme="dark"] .stat-card[class*="stat-card-"] { border-color: #F0EDE6; box-shadow: 6px 6px 0 #F0EDE6; }
