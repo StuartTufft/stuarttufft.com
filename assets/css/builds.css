@@ -1029,3 +1029,4 @@ body.build-page {
 .mini-build { min-height: 21.5rem; }
 /* Dominoes keep their place at the top when the story opens */
 .mini-build .domino-art { height: 11.2rem; }
+.mini-build:has(.mini-more[open]) .domino-art { height: 9rem; }
