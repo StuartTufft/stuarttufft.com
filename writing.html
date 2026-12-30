@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" type="image/svg+xml" href="assets/img/badges/Copilot-Studio.svg" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
   <title>Writing: Stuart Tufft</title>
+
+  <meta name="description" content="Stuart Tufft thinking out loud about AI, building things and learning in public." />
 
   <!-- Open Graph -->
   <meta property="og:title" content="Writing: Stuart Tufft" />
@@ -23,14 +25,12 @@
   <!-- Bootstrap 5.3.8 CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
 
-  <!-- Bootstrap Icons 1.11.3 -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- Bootstrap Icons 1.13.2 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" />
 
   <!-- Site styles -->
   <link rel="stylesheet" href="assets/css/style.css" />
 
-  <!-- beehiiv embed -->
-  <script async src="https://subscribe-forms.beehiiv.com/embed.js"></script>
 </head>
 <body>
 
@@ -50,8 +50,8 @@
           <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link" href="writing.html">Writing</a></li>
-          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="now.html">Now</a></li>
+          <li class="nav-item"><a class="nav-link" href="builds.html">Builds</a></li>
+          <li class="nav-item"><a class="nav-link" href="work.html">Work</a></li>
           <li class="nav-item">
             <a class="nav-link" href="https://www.youtube.com/@StuartTufft"
               target="_blank" rel="noopener">
@@ -60,7 +60,7 @@
           </li>
           <li class="nav-item ms-lg-2">
             <a class="nav-link btn btn-accent px-3 py-1 rounded-pill"
-              href="writing.html#newsletter">Follow</a>
+              href="https://www.linkedin.com/in/stuart-tufft/" target="_blank" rel="noopener">Follow</a>
           </li>
           <li class="nav-item ms-1">
             <button class="btn btn-sm border rounded" id="themeToggle"
@@ -102,26 +102,6 @@
         </div>
       </div>
 
-      <!-- Inline newsletter -->
-      <div class="row mt-5" id="newsletter">
-        <div class="col-lg-8">
-          <div class="newsletter-card reveal">
-            <p class="section-eyebrow mb-2">Stay in the loop</p>
-            <h2 class="h4 mb-2">Worth your inbox.</h2>
-            <p class="mb-4">
-              Join my newsletter where I share what's working, what isn't, and what I'm learning as a Consultant.
-            </p>
-            <iframe
-              src="https://subscribe-forms.beehiiv.com/2f583995-5d62-4840-92ea-6232dabb354f"
-              class="beehiiv-embed"
-              data-test-id="beehiiv-embed"
-              frameborder="0"
-              scrolling="no"
-              style="width:100%; height:434px; margin:0; border-radius:10px !important; background-color:transparent; box-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); max-width:100%;"></iframe>
-          </div>
-        </div>
-      </div>
-
     </div>
   </main>
 
@@ -133,8 +113,8 @@
         <div class="col-md-4">
           <div class="fw-semibold mb-2">Stuart Tufft</div>
           <p class="small text-body-secondary">
-            AI and Copilot consultant.<br />
-            Writing about what actually works.
+            Curious by default.<br />
+            Building at speed, sharing as I go.
           </p>
           <div class="d-flex gap-2 mt-3">
             <a href="https://www.linkedin.com/in/stuart-tufft/"
@@ -155,7 +135,8 @@
           <div class="section-eyebrow mb-3">Content</div>
           <ul class="list-unstyled small">
             <li class="mb-2"><a href="writing.html" class="text-body-secondary text-decoration-none">Writing</a></li>
-            <li class="mb-2"><a href="projects.html" class="text-body-secondary text-decoration-none">Projects</a></li>
+            <li class="mb-2"><a href="builds.html" class="text-body-secondary text-decoration-none">Builds</a></li>
+            <li class="mb-2"><a href="work.html" class="text-body-secondary text-decoration-none">Work</a></li>
             <li class="mb-2">
               <a href="https://www.youtube.com/@StuartTufft"
                 target="_blank" rel="noopener"
@@ -182,19 +163,18 @@
                 target="_blank" rel="noopener"
                 class="text-body-secondary text-decoration-none">LinkedIn</a>
             </li>
-            <li class="mb-2">
-              <a href="writing.html#newsletter"
-                class="text-body-secondary text-decoration-none">Newsletter</a>
-            </li>
           </ul>
         </div>
       </div>
 
       <!-- Tech badge strip -->
       <div class="d-flex flex-wrap gap-3 align-items-center mb-4 pt-2 border-top">
+        <small class="text-body-secondary">Cooked with</small>
         <img src="assets/img/badges/Copilot-Studio.svg" alt="Microsoft Copilot Studio" height="36" />
         <img src="assets/img/badges/microsoft-copilot.svg" alt="Microsoft Copilot" height="36" />
         <img src="assets/img/badges/microsoft-certified-expert-badge.svg" alt="Microsoft Certified Expert" height="48" />
+        <i class="bi bi-claude armed-icon armed-icon-claude" role="img" aria-label="Claude"></i>
+        <i class="bi bi-openai armed-icon" role="img" aria-label="ChatGPT"></i>
       </div>
 
       <div class="d-flex justify-content-between align-items-center
