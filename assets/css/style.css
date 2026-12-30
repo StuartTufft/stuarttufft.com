@@ -915,25 +915,47 @@ h1 em, h2 em, h3 em,
 }
 
 /* Stats with a colour each */
-.stat-card .stat-icon {
-  display: block;
-  font-size: 1.4rem;
-  margin-bottom: 0.9rem;
+/* Stat tiles: filled gradients, all the same size, big icon bleeding off the corner */
+.stat-card[class*="stat-card-"] {
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  min-height: 11rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.5rem;
+  border: 0;
+  border-radius: 18px;
+  color: #fff;
+  background: var(--stat-bg);
+  box-shadow: 0 14px 30px -16px rgba(26, 26, 23, 0.45);
 }
-
-.stat-card-lime   { --stat: #6FA81F; }
-.stat-card-teal   { --stat: #1B8A7A; }
-.stat-card-red    { --stat: #E0322B; }
-.stat-card-violet { --stat: #7C5CD6; }
-
-.stat-card[class*="stat-card-"] { border-top: 3px solid var(--stat); }
-.stat-card[class*="stat-card-"] .stat-icon,
-.stat-card[class*="stat-card-"] .stat-value { color: var(--stat); }
-
-[data-bs-theme="dark"] .stat-card-lime   { --stat: #A8E63D; }
-[data-bs-theme="dark"] .stat-card-teal   { --stat: #5ED6BE; }
-[data-bs-theme="dark"] .stat-card-red    { --stat: #FF6B63; }
-[data-bs-theme="dark"] .stat-card-violet { --stat: #A891F0; }
+.stat-card[class*="stat-card-"] .stat-icon {
+  position: absolute;
+  top: -0.6rem;
+  right: -0.4rem;
+  font-size: 6.5rem;
+  line-height: 1;
+  opacity: 0.22;
+  rotate: -12deg;
+  color: inherit;
+}
+.stat-card[class*="stat-card-"] .stat-value {
+  position: relative;
+  font-size: clamp(1.9rem, 6.5vw, 3rem);
+  color: inherit;
+}
+.stat-card[class*="stat-card-"] .stat-label {
+  position: relative;
+  color: inherit;
+  opacity: 0.9;
+  font-weight: 500;
+}
+.stat-card-lime   { --stat-bg: linear-gradient(140deg, #C6F56B, #A8E63D 55%, #7CB82C); color: #1A1A17 !important; }
+.stat-card-teal   { --stat-bg: radial-gradient(circle at 85% 10%, rgba(94,214,190,.45), transparent 55%), linear-gradient(150deg, #0F2B3A, #1B5A58); }
+.stat-card-red    { --stat-bg: linear-gradient(140deg, #FF8A5B, #E0322B 60%, #B81F3C); }
+.stat-card-violet { --stat-bg: linear-gradient(140deg, #A891F0, #7C5CD6 55%, #4B35A8); }
 
 .about-section { padding: 0 0 4rem; }
 
