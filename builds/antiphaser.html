@@ -50,71 +50,334 @@
         <p class="build-eyebrow mb-2">An experiment in mood</p>
         <h1 class="build-title">Antiphaser</h1>
         <p class="lead fw-light mb-4" style="max-width: 34rem;">
-          Lonely British streets at night that look like a lost PlayStation 2 game.
+          An expression of emotions, liminal spaces and despondence, based on real architecture and feelings.
         </p>
         <ul class="build-facts">
           <li>Started 27 December 2026</li>
+          <li>Eight places in three days</li>
           <li>Blender, driven by Python</li>
-          <li>Built with Claude</li>
+          <li>Built with Claude Code</li>
           <li>Real recorded sound</li>
         </ul>
       </div>
     </div>
   </header>
 
-  <!-- TODO: this write-up is a first draft from the project notes. Stuart to put it in his own words. -->
   <main class="pb-5">
     <div class="container">
       <div class="reading-col">
 
         <section class="build-step">
-          <h2>I wondered</h2>
+          <h2>Why I made it</h2>
           <p>
-            Could I make a place feel lonely? Not scary, just empty in that way an old game
-            level feels when you stop moving and listen.
+            Lonely British streets at night that look like a lost PlayStation 2 game. I direct.
+            AI writes the code.
           </p>
           <p>
-            The real question was whether I could direct it instead of modelling it by hand:
-            describe a street, have AI write the code that builds it, and steer by eye.
+            This is a creative expression. I have a bit of a passion for creative things, like
+            music, videography and photography, and I have various projects on the go. This is a
+            way to do that and combine it with another skill set.
+          </p>
+        </section>
+
+        <section class="build-step">
+          <h2>I wondered</h2>
+          <p>
+            Can I express creativity using AI and bring an idea to life, and then have other people relate to it?
+          </p>
+          <p>
+            And could I direct it instead of modelling it by hand? Describe a street, have AI write the code that builds it, and steer by eye.
           </p>
         </section>
 
         <section class="build-step">
           <h2>I tried</h2>
           <p>
-            Every scene is built by script. I describe the place, Claude writes the Python,
-            Blender builds it, and I say what feels wrong. Then we go again.
+            I describe a place: the feeling it expresses to a human, the potential in between, the
+            interpretation of it, and my lived experience. Then I bring that into a virtual reality.
           </p>
           <p>
-            Seven places so far, including two Birmingham streets, an underpass, a canal and a tower block.
-            The sound under each one is a real recording.
+            Claude writes the Python, Blender builds it, and I say what feels wrong. Then we go again.
           </p>
-          <figure class="build-figure mt-4">
-            <img src="../assets/img/builds/antiphaser-window.jpg" alt="A lit window on a red narrowboat at night" />
+          <p>
+            My first message went in at 18:32 on a Sunday. By 19:45 we had this underpass, and every new place still gets compared with it.
+          </p>
+          <figure class="build-figure my-4">
+            <img src="../assets/img/builds/antiphaser-underpass.jpg" alt="A car waiting outside an underpass at night, in a PlayStation 2 style" width="900" height="1125" loading="lazy" />
+            <figcaption>The underpass. An hour and a bit in.</figcaption>
+          </figure>
+          <p>
+            Three days later there are eight places, nine short films and more than 12,000 lines of Python. I didn’t type the Python. My job was to look at the picture and know what was wrong with it.
+          </p>
+          <!-- TODO: add the bridge from 3 January 2027 and the country lane from 11 January 2027, once Instagram has shown them. Then change the caption to "The eight so far." -->
+          <figure class="build-figure my-4">
+            <div class="build-places">
+              <img src="../assets/img/builds/antiphaser-place-hotel.jpg" alt="A curved street with a hotel sign and a lit bus stop" width="342" height="428" loading="lazy" />
+              <img src="../assets/img/builds/antiphaser-place-taxis.jpg" alt="A car waiting outside an underpass" width="342" height="428" loading="lazy" />
+              <img src="../assets/img/builds/antiphaser-place-tunnel.jpg" alt="A wet street leading to a railway tunnel" width="342" height="428" loading="lazy" />
+              <img src="../assets/img/builds/antiphaser-place-seafront.jpg" alt="A tram marked Depot on an empty seafront" width="342" height="428" loading="lazy" />
+              <img src="../assets/img/builds/antiphaser-place-narrowboat.jpg" alt="A narrowboat moored in a dark canal" width="342" height="428" loading="lazy" />
+              <img src="../assets/img/builds/antiphaser-place-tower.jpg" alt="A tower block seen from under the flats" width="342" height="428" loading="lazy" />
+            </div>
+            <figcaption>Six of the eight so far.</figcaption>
           </figure>
         </section>
 
         <section class="build-step">
-          <h2>What happened</h2>
+          <h2>What broke</h2>
+          <h3>It looked too good</h3>
           <p>
-            The first renders were too clean. The light was almost perfect, and it looked like
-            an unfinished modern game, not an old one. I had to make it rougher on purpose.
+            The first renders were too clean. The light was almost perfect, and it looked like an unfinished modern game, not an old one.
           </p>
           <p>
-            Then the camera. Every shot moved the same way and it got boring fast. Saying
-            "make it better" got me nowhere.
+            So we copied the old limits as well as the old look:
+          </p>
+          <ul>
+            <li>Light is worked out at the corners of each shape and blended across, so it comes out blotchy.</li>
+            <li>Every frame is rendered small, 576 pixels wide, then blown up.</li>
+            <li>Colour is cut to 32 shades a channel, with a dither pattern to hide the joins.</li>
+            <li>A worn-tape pass goes over the top: grain, faded colour, soft glow.</li>
+          </ul>
+          <p>
+            I picked the final look from four versions side by side. Every place now starts from that one settings file.
+          </p>
+          <figure class="build-figure my-4">
+            <img src="../assets/img/builds/antiphaser-before-after.jpg" alt="The same street twice: bright, sharp and neon on the left, faded and foggy on the right" width="1408" height="872" loading="lazy" />
+            <figcaption>The first render, and where it ended up.</figcaption>
+          </figure>
+          <h3>The sound had to be old too</h3>
+          <p>
+            Sound is the underrated part. It had to be on theme, and eerie.
           </p>
           <p>
-            So I measured about 15 minutes of footage from Silent Hill 2, The Getaway and
-            GTA III, and wrote rules from what those cameras really do. "Back away, then hold"
-            is one of them. The shots improved straight away.
+            There are 40 real recordings in the library, all free to use. They go through a rebuild of the PS2’s own sound compression, get echoed off wet concrete, then play back off a worn tape. When a sign flickers, its buzz cuts out with it.
           </p>
+          <p>
+            Claude can’t hear any of this. It measures, and I listen.
+          </p>
+          <p>
+            We’re looking to build up a repertoire, using what’s available online and real-life
+            recordings made on a phone.
+          </p>
+          <h3>The phone floated</h3>
+          <p>
+            One scene has a phone on the ledge of a bridge, and it hovered. I sent it back twice. The fix was to stop placing it and start dropping it: a physics simulation lets it fall, and gravity decides where it lands.
+          </p>
+          <p>
+            Same story with a car cover left on the ground. The hand-made one looked like a body in the road, so now it’s simulated cloth.
+          </p>
+          <p>
+            This is the human in the loop: hitting an issue, then directing, understanding and
+            orchestrating a way past it.
+          </p>
+          <!-- TODO: the phone close-up belongs to the bridge scene, so add it from 3 January 2027. Caption with both: "The phone and the cover, both dropped, not placed." -->
+          <figure class="build-figure my-4">
+            <img src="../assets/img/builds/antiphaser-cover.jpg" alt="A car cover lying on an empty path at night" width="696" height="522" loading="lazy" />
+            <figcaption>The cover, dropped, not placed.</figcaption>
+          </figure>
+        </section>
+
+        <section class="build-step">
+          <h2>Teaching it taste</h2>
+          <p>
+            Taste is difficult to teach. It’s a feel thing for a human, and it’s hard to turn that
+            into an algorithm and put it into a language model.
+          </p>
+          <p>
+            Take the camera. Every shot moved the same way and it got boring fast. Saying “make it better” got me nowhere.
+          </p>
+          <p>
+            So we measured it. I’d already judged 11 of our own reels, and Claude worked out how fast the camera moved in each. The ones I loved were quick for about a third of the time at most. The one I’d called too dramatic was quick for 69% of it.
+          </p>
+          <p>
+            That became a rule, and the rule became a script. Every reel now gets checked for speed, repeated views and predictable endings before I see it.
+          </p>
+          <p>
+            We also measured about 15 minutes of cutscenes from Silent Hill 2, The Getaway and GTA III. “Back away, then hold” came from there.
+          </p>
+          <p>
+            It didn’t fix everything. The very next reel still got sent back. By the eighth place, the first cut went straight through.
+          </p>
+          <p>
+            The script catches the usual mistakes. It can’t tell me if a reel is any good. That’s still my job.
+          </p>
+          <p>
+            It’s not perfect. But through back-and-forth prompting and engineering, we got to a
+            good place.
+          </p>
+          <figure class="build-figure my-4">
+            <img src="../assets/img/builds/antiphaser-storyboard.jpg" alt="A storyboard of eight camera angles on a tower block estate" width="1348" height="911" loading="lazy" />
+            <figcaption>Eight angles on one place. I say yes to these before anything moves.</figcaption>
+          </figure>
+        </section>
+
+      </div>
+    </div>
+
+    <!-- Full-width band, mid-page: how the build applies to working life -->
+    <section class="build-lessons">
+      <div class="container">
+        <h2>What this means at work</h2>
+        <p class="build-lessons-intro">
+          “Make it better” is not an instruction. The camera only improved once I’d defined what
+          good looks like, with examples.
+        </p>
+        <p class="build-lessons-label">Four things I’d take into any agent project</p>
+        <ol class="row g-4 list-unstyled">
+              <li class="col-md-6">
+                <span class="build-lesson-num" aria-hidden="true">1</span>
+                <h3>Turn your examples into a test</h3>
+                <p>Mine was 11 reels I’d already judged. In agent-speak, that’s an eval.</p>
+              </li>
+              <li class="col-md-6">
+                <span class="build-lesson-num" aria-hidden="true">2</span>
+                <h3>Approve the cheap version first</h3>
+                <p>A still renders in under a minute. The films, the sound and the posts all hang off it.</p>
+              </li>
+              <li class="col-md-6">
+                <span class="build-lesson-num" aria-hidden="true">3</span>
+                <h3>Put the hard limits in code</h3>
+                <p>A prompt can only ask nicely. My uploader won’t run without approval.</p>
+              </li>
+              <li class="col-md-6">
+                <span class="build-lesson-num" aria-hidden="true">4</span>
+                <h3>Keep a human in the loop</h3>
+                <p>The phone floated until I stepped in. Directing, understanding and orchestrating was my job as the human, and that’s the real learning.</p>
+              </li>
+        </ol>
+        <p class="build-lessons-label">And the skills that carry straight over</p>
+        <ul class="row g-4 list-unstyled">
+              <li class="col-md-6">
+                <h3>Token management</h3>
+                <p>And understanding timings.</p>
+              </li>
+              <li class="col-md-6">
+                <h3>Workflows</h3>
+                <p>And how to optimise them.</p>
+              </li>
+              <li class="col-md-6">
+                <h3>Judgement</h3>
+                <p>Where to push, and where to pull back.</p>
+              </li>
+              <li class="col-md-6">
+                <h3>Persistence</h3>
+                <p>Pushing for answers on questions you have experience with, and not just taking no for an answer. We said scheduled YouTube uploads would have to be manual. Then we investigated the API, and it was possible.</p>
+              </li>
+        </ul>
+        <p class="build-lessons-close">
+          An AI agent at work is the same. If you can’t show it what good looks like, it can’t get
+          there, and neither can the person building it.
+        </p>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="reading-col">
+
+        <section class="build-step">
+          <h2>Building a kit</h2>
+          <p>
+            Prebuilt assets were the easy option, but not necessarily the way to go. We were able to
+            take photos and build our own things instead.
+          </p>
+          <p>
+            I didn’t want eight one-offs, so everything goes into a shared kit:
+          </p>
+          <ul>
+            <li>More than 30 background people, and a check that stops the same one being used twice.</li>
+            <li>70 ordinary British signs.</li>
+            <li>Six skies, plus cars, shopfronts, corridors and a working men’s club.</li>
+            <li>A log, worked out from the code, of what each place has used and what’s still free.</li>
+          </ul>
+          <p>
+            Most of it hasn’t been used yet. I may have got carried away.
+          </p>
+          <figure class="build-figure my-4">
+            <img src="../assets/img/builds/antiphaser-cast.jpg" alt="Eighteen background people seen from behind on a wet street" width="1283" height="957" loading="lazy" />
+            <figcaption>Some of the cast.</figcaption>
+          </figure>
+          <figure class="build-figure my-4">
+            <img src="../assets/img/builds/antiphaser-rooms.jpg" alt="Twenty worn interiors: corridors, living rooms, a chippy and a club" width="1106" height="1111" loading="lazy" />
+            <figcaption>Rooms waiting for a scene.</figcaption>
+          </figure>
+        </section>
+
+        <section class="build-step">
+          <h2>How it runs</h2>
+          <p>
+            The pictures are the fun bit. This is what gets them made and posted.
+          </p>
+          <!-- Styled as a night bus route: a destination blind, then one lit stop per step -->
+          <div class="build-route">
+            <p class="build-route-blind"><span>N27</span> Idea to upload</p>
+            <ol>
+              <li>
+                <i class="bi bi-box" aria-hidden="true"></i>
+                <h3>Build</h3>
+                <p>Claude Code, on my own PC and in the cloud, running Blender headless (no window, just scripts) from Python.</p>
+                <p class="build-route-why">Every scene is a script, so it can be rebuilt, changed or filmed from a new angle.</p>
+              </li>
+              <li>
+                <i class="bi bi-people" aria-hidden="true"></i>
+                <h3>Agents</h3>
+                <p>Claude threads working in parallel, with shared memory and a reusable skill.</p>
+                <p class="build-route-why">One builds a street while another makes the sound.</p>
+              </li>
+              <li>
+                <i class="bi bi-gpu-card" aria-hidden="true"></i>
+                <h3>Render</h3>
+                <p>The RTX 3070 in my PC, rendering on the GPU.</p>
+                <p class="build-route-why">A still takes under a minute, and a ten-second clip about three to five.</p>
+              </li>
+              <li>
+                <i class="bi bi-git" aria-hidden="true"></i>
+                <h3>Version control</h3>
+                <p>Git and a private GitHub repo.</p>
+                <p class="build-route-why">More than 200 commits in three days, with approved pictures tagged so I can always go back.</p>
+              </li>
+              <li>
+                <i class="bi bi-instagram" aria-hidden="true"></i>
+                <h3>Instagram</h3>
+                <p>Buffer, connected to Claude through MCP.</p>
+                <p class="build-route-why">Claude loads the posts, and I approve the words and the time.</p>
+              </li>
+              <li>
+                <i class="bi bi-youtube" aria-hidden="true"></i>
+                <h3>YouTube</h3>
+                <p>The YouTube Data API, with a Google OAuth sign-in and our own Python uploader.</p>
+                <p class="build-route-why">Each Short goes up private with its own publish time, then gets read back to check it’s right.</p>
+              </li>
+              <li>
+                <i class="bi bi-moon-stars" aria-hidden="true"></i>
+                <h3>Checks</h3>
+                <p>Scheduled agent runs.</p>
+                <p class="build-route-why">Claude looks each evening to see that the post went live.</p>
+              </li>
+            </ol>
+          </div>
+          <p>
+            Nothing goes out without a yes from me. The YouTube uploader looks for that yes, and stops if it isn’t there.
+          </p>
+        </section>
+
+        <section class="build-step">
+          <h2>What I actually did</h2>
+          <p>
+            Claude wrote the code. I did the producing.
+          </p>
+          <ul>
+            <li><strong>Set the brief.</strong> Every odd detail has to pass one test: something that invites a question but is painfully normal.</li>
+            <li><strong>Said no.</strong> Too clean. Too cosy. Too dramatic. Too safe.</li>
+            <li><strong>Put the gates in.</strong> No filming until the still is right. No posting until I’ve said yes.</li>
+            <li><strong>Ran the crew.</strong> Nearly 40 Claude threads so far, each with its own job, all working from the same notes.</li>
+            <li><strong>Wrote it down.</strong> The style is now a skill I can point at any new place.</li>
+          </ul>
         </section>
 
         <section class="build-step">
           <h2>What next</h2>
           <p>
-            Keep going. A new place most days on Instagram, and short videos as an experiment.
+            One post a day for now, then I’ll see what people make of it. After that, more places.
           </p>
           <a href="https://www.instagram.com/antiphaser/" target="_blank" rel="noopener"
             class="btn btn-build rounded-pill px-4 py-2 mt-2">
@@ -122,19 +385,13 @@
           </a>
         </section>
 
-        <section class="build-step">
-          <div class="build-work">
-            <h2>What this means at work</h2>
-            <p>
-              "Make it better" is not an instruction. The camera only improved once I'd
-              defined what good looks like, with examples.
-            </p>
-            <p class="build-note">
-              An AI agent at work is the same. If you can't show it what good looks like,
-              it can't get there, and neither can the person building it.
-            </p>
-          </div>
-        </section>
+        <p class="build-credit">
+          Some textures adapted from photos by Richard Symonds
+          (<a href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="noopener">CC BY 3.0</a>)
+          and Elliott Brown
+          (<a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a>),
+          via Wikimedia Commons.
+        </p>
 
       </div>
     </div>
@@ -145,7 +402,7 @@
     <div class="container d-flex justify-content-between align-items-center flex-wrap gap-3">
       <div>
         <div class="fw-semibold d-flex align-items-center gap-2">Stuart Tufft<span class="nav-logo-dot"></span></div>
-        <small>Small experiments with AI, shared in public.</small>
+        <small>Curious by default.<br />Building at speed, sharing as I go.</small>
       </div>
       <a href="../builds.html" class="btn btn-accent rounded-pill px-4 py-2">
         See the other builds <i class="bi bi-arrow-right ms-1"></i>
