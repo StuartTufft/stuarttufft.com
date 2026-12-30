@@ -1135,3 +1135,81 @@ body.build-page {
 /* Dominoes keep their place at the top when the story opens */
 .mini-build .domino-art { height: 11.2rem; }
 .mini-build:has(.mini-more[open]) .domino-art { height: 9rem; }
+
+/* ── Writing page: big post tiles and the "On the bench" ideas ─────── */
+.post-search { max-width: 30rem; }
+.post-search .form-control { border: 2px solid #1A1A17; border-radius: 999px; padding-top: 0.65rem; padding-bottom: 0.65rem; }
+.post-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.75rem;
+  overflow: hidden;
+  background: var(--st-surface);
+  border: 2px solid #1A1A17;
+  border-radius: 14px;
+  box-shadow: 6px 6px 0 #1A1A17;
+  transition: translate 0.15s, box-shadow 0.15s;
+}
+.post-tile:hover { translate: -2px -2px; box-shadow: 8px 8px 0 #1A1A17; }
+.post-tile-side {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.25rem 1.5rem;
+  color: #fff;
+  background: var(--tile-bg);
+}
+.post-tile-side::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.22) 1.6px, transparent 1.7px);
+  background-size: 12px 12px;
+  -webkit-mask-image: linear-gradient(200deg, #000, transparent 60%);
+  mask-image: linear-gradient(200deg, #000, transparent 60%);
+}
+.post-tile-teal   { --tile-bg: #1B5A58; }
+.post-tile-violet { --tile-bg: #7C5CD6; }
+.post-tile-ink    { --tile-bg: #1A1A17; }
+.post-tile-lime   { --tile-bg: #A8E63D; }
+.post-tile-lime .post-tile-side { color: #1A1A17; }
+.post-tile-day { position: relative; font-family: 'Roboto', sans-serif; font-size: 4.5rem; font-weight: 700; line-height: 0.9; }
+.post-tile-month { position: relative; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+.post-tile-body { padding: 1.5rem; }
+.post-tile-meta { margin-bottom: 0.5rem; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--st-text-light); }
+.post-tile-title { font-size: clamp(1.75rem, 4vw, 2.75rem); font-weight: 700; line-height: 1.08; letter-spacing: -0.01em; margin-bottom: 0.75rem; }
+.post-tile-title a { color: var(--st-text); text-decoration: none; }
+.post-tile-text { max-width: 40rem; font-size: 1.1rem; line-height: 1.55; color: var(--st-text-mid); margin-bottom: 1rem; }
+.post-tile-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.post-tile-tag { padding: 0.2rem 0.7rem; border: 2px solid #1A1A17; border-radius: 999px; font-size: 0.78rem; font-weight: 600; color: var(--st-text); }
+@media (min-width: 768px) {
+  .post-tile { flex-direction: row; }
+  .post-tile-side { flex: 0 0 13rem; }
+  .post-tile-body { padding: 2.25rem 2.5rem; }
+}
+[data-bs-theme="dark"] .post-tile { border-color: #F0EDE6; box-shadow: 6px 6px 0 #F0EDE6; }
+[data-bs-theme="dark"] .post-tile-tag, [data-bs-theme="dark"] .post-search .form-control { border-color: #F0EDE6; }
+
+.bench-card {
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  min-height: 13rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.5rem;
+  color: #fff;
+  border: 2px dashed #1A1A17;
+  border-radius: 14px;
+}
+.bench-card-ink    { background: #1A1A17; border-color: #A8E63D; }
+.bench-card-lime   { background: #A8E63D; color: #1A1A17; }
+.bench-card-violet { background: #7C5CD6; }
+.bench-icon { position: absolute; top: 1.1rem; right: 1.2rem; font-size: 2.6rem; line-height: 1; rotate: -8deg; }
+.bench-card-ink .bench-icon { color: #A8E63D; }
+.bench-from { margin-bottom: 0.4rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.8; }
+.bench-title { margin: 0; font-size: 1.35rem; font-weight: 700; line-height: 1.2; color: inherit; }
+.bench-card-teal { background: #1B5A58; }

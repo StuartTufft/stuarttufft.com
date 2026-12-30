@@ -10,7 +10,7 @@
 
   <!-- Open Graph -->
   <meta property="og:title" content="Writing: Stuart Tufft" />
-  <meta property="og:description" content="Field notes on Copilot Studio, agentic AI, and real-world delivery." />
+  <meta property="og:description" content="Stuart Tufft thinking out loud about AI, building things and learning in public." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://stuarttufft.com/writing.html" />
   <meta property="og:image" content="https://stuarttufft.com/assets/img/og-default.jpg" />
@@ -30,6 +30,7 @@
 
   <!-- Site styles -->
   <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/builds.css" />
 
 </head>
 <body>
@@ -48,19 +49,17 @@
       <div class="collapse navbar-collapse" id="navMenu">
         <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
           <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="writing.html">Writing</a></li>
           <li class="nav-item"><a class="nav-link" href="builds.html">Builds</a></li>
-          <li class="nav-item"><a class="nav-link" href="work.html">Work</a></li>
-          <li class="nav-item">
-            <a class="nav-link" href="https://www.youtube.com/@StuartTufft"
-              target="_blank" rel="noopener">
-              Watch <i class="bi bi-box-arrow-up-right small"></i>
-            </a>
-          </li>
+          <li class="nav-item"><a class="nav-link" href="writing.html">Writing</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="work.html">Career</a></li>
           <li class="nav-item ms-lg-2">
-            <a class="nav-link btn btn-accent px-3 py-1 rounded-pill"
-              href="https://www.linkedin.com/in/stuart-tufft/" target="_blank" rel="noopener">Connect</a>
+            <a class="nav-link btn btn-nav-watch px-3 py-1 rounded-pill"
+              href="https://www.youtube.com/@StuartTufft" target="_blank" rel="noopener"><i class="bi bi-youtube me-1"></i>Watch</a>
+          </li>
+          <li class="nav-item ms-lg-1 mt-2 mt-lg-0">
+            <a class="nav-link btn btn-nav-connect px-3 py-1 rounded-pill"
+              href="https://www.linkedin.com/in/stuart-tufft/" target="_blank" rel="noopener"><i class="bi bi-linkedin me-1"></i>Connect</a>
           </li>
           <li class="nav-item ms-1">
             <button class="btn btn-sm border rounded" id="themeToggle"
@@ -74,106 +73,83 @@
     </div>
   </nav>
 
-  <main class="py-5 py-lg-6">
-    <div class="container">
+  <main>
 
-      <!-- Page header -->
-      <div class="row mb-4">
-        <div class="col-lg-8">
-          <p class="section-eyebrow mb-2 reveal">From the field</p>
-          <h1 class="h2 mb-4 reveal d1">Latest writing</h1>
+    <section class="builds-intro">
+      <div class="container">
+        <h1 class="builds-title reveal">Writing<em>.</em></h1>
+        <p class="builds-lede builds-lede-wide reveal d1">Thinking out loud about whatever I'm building: what I tried, what broke and what I'd do differently.</p>
+      </div>
+    </section>
 
-          <!-- Search -->
-          <div class="search-wrap mb-4 reveal d2">
-            <i class="bi bi-search"></i>
-            <input type="text" id="post-search" class="form-control"
-              placeholder="Search by title or topic..." aria-label="Search posts" />
+    <section class="about-section">
+      <div class="container">
+
+        <!-- Search: hidden until there are about eight posts. With one post it is just clutter.
+             TODO: remove d-none when the list is long enough to need it -->
+        <div class="search-wrap post-search mb-4 d-none">
+          <i class="bi bi-search"></i>
+          <input type="text" id="post-search" class="form-control"
+            placeholder="Search by title or topic..." aria-label="Search posts" />
+        </div>
+
+        <!-- Post list -->
+        <div id="post-list">
+          <!-- Posts injected by JS below -->
+        </div>
+        <p class="text-body-secondary" id="post-empty" style="display:none;">
+          No posts match your search.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- TODO: draft ideas only. Stuart to pick, rename or bin these, then write them in his own words -->
+    <section class="about-section">
+      <div class="container">
+        <h2 class="builds-title builds-title-sm mb-2 reveal">On the bench<em>.</em></h2>
+        <p class="builds-lede mb-4 reveal d1">Not written yet. These are the ones I keep meaning to get out of my head.</p>
+
+        <div class="row g-3 g-lg-4">
+          <div class="col-md-6 col-lg-3">
+            <article class="bench-card bench-card-ink reveal">
+              <i class="bi bi-camera-reels-fill bench-icon" aria-hidden="true"></i>
+              <p class="bench-from">From Antiphaser</p>
+              <h3 class="bench-title">"Make it better" is not an instruction</h3>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="bench-card bench-card-lime reveal d1">
+              <i class="bi bi-lightning-charge-fill bench-icon" aria-hidden="true"></i>
+              <p class="bench-from">From Little wins</p>
+              <h3 class="bench-title">Great at building systems, terrible at using them</h3>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="bench-card bench-card-violet reveal d2">
+              <i class="bi bi-mic-fill bench-icon" aria-hidden="true"></i>
+              <p class="bench-from">From Annie and Claude</p>
+              <h3 class="bench-title">A puppy's journal, from voice note to website</h3>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="bench-card bench-card-teal reveal d3">
+              <i class="bi bi-claude bench-icon" aria-hidden="true"></i>
+              <p class="bench-from">From the day to day</p>
+              <h3 class="bench-title">How I've been using Claude lately</h3>
+            </article>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- Post list -->
-      <div class="row">
-        <div class="col-lg-8" id="post-list">
-          <!-- Posts injected by JS below -->
-          <p class="text-body-secondary" id="post-empty" style="display:none;">
-            No posts match your search.
-          </p>
-        </div>
-      </div>
-
-    </div>
   </main>
 
   <!-- Footer -->
   <footer class="pt-5 pb-4 mt-5 border-top">
     <div class="container">
-      <!-- Footer grid -->
-      <div class="row g-4 mb-4">
-        <div class="col-md-4">
-          <div class="fw-semibold mb-2">Stuart Tufft</div>
-          <p class="small text-body-secondary">
-            Curious by default.<br />
-            Building at speed, sharing as I go.
-          </p>
-          <div class="d-flex gap-2 mt-3">
-            <a href="https://www.linkedin.com/in/stuart-tufft/"
-              target="_blank" rel="noopener"
-              class="btn btn-sm btn-outline-secondary rounded"
-              aria-label="LinkedIn">
-              <i class="bi bi-linkedin"></i>
-            </a>
-            <a href="https://www.youtube.com/@StuartTufft"
-              target="_blank" rel="noopener"
-              class="btn btn-sm btn-outline-secondary rounded"
-              aria-label="YouTube">
-              <i class="bi bi-youtube"></i>
-            </a>
-          </div>
-        </div>
-        <div class="col-6 col-md-2 offset-md-2">
-          <div class="section-eyebrow mb-3">Content</div>
-          <ul class="list-unstyled small">
-            <li class="mb-2"><a href="writing.html" class="text-body-secondary text-decoration-none">Writing</a></li>
-            <li class="mb-2"><a href="builds.html" class="text-body-secondary text-decoration-none">Builds</a></li>
-            <li class="mb-2"><a href="work.html" class="text-body-secondary text-decoration-none">Work</a></li>
-            <li class="mb-2">
-              <a href="https://www.youtube.com/@StuartTufft"
-                target="_blank" rel="noopener"
-                class="text-body-secondary text-decoration-none">Watch</a>
-            </li>
-          </ul>
-        </div>
-        <div class="col-6 col-md-2">
-          <div class="section-eyebrow mb-3">Credentials</div>
-          <ul class="list-unstyled small">
-            <li class="mb-2"><a href="about.html#certs" class="text-body-secondary text-decoration-none">Certifications</a></li>
-            <li class="mb-2">
-              <a href="https://learn.microsoft.com/en-gb/users/stuarttufft/"
-                target="_blank" rel="noopener"
-                class="text-body-secondary text-decoration-none">Microsoft Learn</a>
-            </li>
-          </ul>
-        </div>
-        <div class="col-6 col-md-2">
-          <div class="section-eyebrow mb-3">Connect</div>
-          <ul class="list-unstyled small">
-            <li class="mb-2">
-              <a href="https://www.linkedin.com/in/stuart-tufft/"
-                target="_blank" rel="noopener"
-                class="text-body-secondary text-decoration-none">LinkedIn</a>
-            </li>
-            <li class="mb-2">
-              <a href="https://www.youtube.com/@StuartTufft"
-                target="_blank" rel="noopener"
-                class="text-body-secondary text-decoration-none">YouTube</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-
       <!-- Tech badge strip -->
-      <div class="d-flex flex-wrap gap-3 align-items-center mb-4 pt-2 border-top">
+      <div class="d-flex flex-wrap gap-3 align-items-center mb-4">
         <small class="text-body-secondary">Cooked with</small>
         <img src="assets/img/badges/Copilot-Studio.svg" alt="Microsoft Copilot Studio" height="36" />
         <img src="assets/img/badges/microsoft-copilot.svg" alt="Microsoft Copilot" height="36" />
@@ -181,6 +157,7 @@
         <img src="assets/img/badges/frontier-transformation-engineer-titan.png" alt="Microsoft Frontier Transformation Engineer, Titan" height="52" />
         <i class="bi bi-claude armed-icon armed-icon-claude" role="img" aria-label="Claude"></i>
         <i class="bi bi-openai armed-icon" role="img" aria-label="ChatGPT"></i>
+        <small class="text-body-secondary ms-md-auto">Curious by default. Building at speed, sharing as I go.</small>
       </div>
 
       <div class="d-flex justify-content-between align-items-center
@@ -206,21 +183,24 @@
       return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
     }
 
-    function renderCard(post) {
+    var postColours = ['teal', 'violet', 'lime', 'ink'];
+
+    function renderCard(post, i) {
       var tags = (post.tags || []).map(function (t) {
-        return '<span class="badge rounded-pill bg-secondary me-1">' + t + '</span>';
+        return '<span class="post-tile-tag">' + t + '</span>';
       }).join('');
-      return '<article class="post-card card border-0 mb-3 reveal">' +
-        '<div class="card-body p-4">' +
-          '<div class="d-flex justify-content-between align-items-start mb-2">' +
-            '<div class="d-flex gap-2 flex-wrap">' + tags + '</div>' +
-            '<small class="text-body-secondary text-nowrap ms-2">' +
-              formatDate(post.date) + ' &middot; ' + post.readtime + ' min read' +
-            '</small>' +
-          '</div>' +
-          '<h3 class="h5 mb-2"><a href="writing/' + post.slug + '.html" ' +
-            'class="text-body text-decoration-none stretched-link">' + post.title + '</a></h3>' +
-          '<p class="text-body-secondary small mb-0">' + post.excerpt + '</p>' +
+      var d = new Date(post.date);
+      return '<article class="post-tile post-tile-' + postColours[i % postColours.length] + ' reveal">' +
+        '<div class="post-tile-side" aria-hidden="true">' +
+          '<span class="post-tile-day">' + d.toLocaleDateString('en-GB', { day: '2-digit' }) + '</span>' +
+          '<span class="post-tile-month">' + d.toLocaleDateString('en-GB', { month: 'short', year: 'numeric' }) + '</span>' +
+        '</div>' +
+        '<div class="post-tile-body">' +
+          '<p class="post-tile-meta">' + formatDate(post.date) + ' &middot; ' + post.readtime + ' min read</p>' +
+          '<h2 class="post-tile-title"><a href="writing/' + post.slug + '.html" ' +
+            'class="stretched-link">' + post.title + '</a></h2>' +
+          '<p class="post-tile-text">' + post.excerpt + '</p>' +
+          '<div class="post-tile-tags">' + tags + '</div>' +
         '</div>' +
       '</article>';
     }
