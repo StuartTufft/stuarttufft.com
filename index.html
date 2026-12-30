@@ -3,22 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" type="image/svg+xml" href="assets/img/badges/Copilot-Studio.svg" />
-  <title>Stuart Tufft: No Nonsense AI.</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <title>Stuart Tufft: small experiments with AI, shared in public</title>
+  <meta name="description" content="Stuart Tufft makes things with AI and shows how: what worked, what broke and what he would do differently." />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Stuart Tufft: No Nonsense AI." />
-  <meta property="og:description" content="Copilot Studio and agentic AI consultant. Learning in public." />
+  <meta property="og:title" content="Stuart Tufft: small experiments with AI, shared in public" />
+  <meta property="og:description" content="I make things with AI and show how: what worked, what broke and what I would do differently." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://stuarttufft.com/" />
-  <meta property="og:image" content="https://stuarttufft.com/assets/img/og-default.jpg" />
+  <meta property="og:image" content="https://stuarttufft.com/assets/img/builds/antiphaser-og.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <!-- TODO: replace og-default.jpg with a real 1200x630 OG image -->
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Inter:wght@300;400;500&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet" />
 
   <!-- Bootstrap 5.3.8 CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
@@ -28,6 +28,7 @@
 
   <!-- Site styles -->
   <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/builds.css" />
 
   <!-- beehiiv embed -->
   <script async src="https://subscribe-forms.beehiiv.com/embed.js"></script>
@@ -50,8 +51,7 @@
           <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link" href="writing.html">Writing</a></li>
-          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="now.html">Now</a></li>
+          <li class="nav-item"><a class="nav-link" href="builds.html">Builds</a></li>
           <li class="nav-item">
             <a class="nav-link" href="https://www.youtube.com/@StuartTufft"
               target="_blank" rel="noopener">
@@ -75,32 +75,28 @@
   </nav>
 
   <!-- ── Hero ─────────────────────────────────────────────────────── -->
-  <section class="py-5 py-lg-6 min-vh-100 d-flex align-items-center position-relative">
+  <section class="py-5 py-lg-6" id="hero">
     <div class="container">
-      <div class="row align-items-center g-5">
+      <div class="row align-items-center g-4 g-lg-5">
 
         <!-- Text -->
-        <div class="col-lg-6">
+        <div class="col-lg-5">
           <p class="section-eyebrow mb-4 reveal">
-            Copilot Studio &nbsp;·&nbsp; Agentic AI &nbsp;·&nbsp;
-            United Kingdom
+            Learning in public &nbsp;·&nbsp; Built with AI &nbsp;·&nbsp; United Kingdom
           </p>
           <h1 class="display-4 fw-light lh-sm mb-4 reveal d1">
-            Navigating AI is overwhelming.<br />
-            My findings <em>will help</em>.
+            Small experiments with AI, <em>shared in public</em>.
           </h1>
-          <div class="d-flex align-items-center gap-3 flex-wrap mb-4 reveal d1">
-            <img src="assets/img/badges/Copilot-Studio.svg" alt="Microsoft Copilot Studio" height="32" />
-            <img src="assets/img/badges/microsoft-copilot.svg" alt="Microsoft Copilot" height="32" />
-            <img src="assets/img/badges/microsoft-certified-expert-badge.svg" alt="Microsoft Certified Expert" height="40" />
+          <div class="d-flex align-items-center gap-3 mb-5 reveal d2">
+            <img src="assets/img/stuart.jpg" alt="Stuart Tufft" class="hero-me" />
+            <p class="lead fw-light text-body-secondary mb-0">
+              I'm Stuart. I make things with AI, then show what worked,
+              what broke and what I'd do differently.
+            </p>
           </div>
-          <p class="lead fw-light text-body-secondary mb-5 reveal d2">
-            I work with Copilot Studio and agentic AI in real organisations.
-            I post when I find something worth sharing.
-          </p>
           <div class="d-flex align-items-center gap-3 flex-wrap reveal d3">
-            <a href="writing.html" class="btn btn-accent rounded-pill px-4 py-2">
-              Read the writing <i class="bi bi-arrow-right ms-1"></i>
+            <a href="builds.html" class="btn btn-accent rounded-pill px-4 py-2">
+              See the builds <i class="bi bi-arrow-right ms-1"></i>
             </a>
             <a href="about.html" class="btn btn-link text-body-secondary px-0">
               About Stuart <i class="bi bi-arrow-right ms-1"></i>
@@ -121,20 +117,37 @@
           </div>
         </div>
 
-        <!-- Headshot -->
-        <div class="col-lg-5 offset-lg-1 d-none d-lg-flex justify-content-center reveal d2">
-          <div class="hero-img-wrap">
-            <img src="assets/img/stuart.jpg" alt="Stuart Tufft" />
-            <div class="hero-img-accent"></div>
+        <!-- Mosaic of stills. Each tile carries its build's colours (see builds.css) -->
+        <div class="col-lg-7 reveal d2">
+          <div class="mosaic">
+            <a class="tile tile-a" data-build="antiphaser" href="builds/antiphaser.html">
+              <img src="assets/img/builds/antiphaser-canal.jpg" alt="A dark canal under a brick bridge, lit orange, in a PlayStation 2 style" />
+              <span class="tile-label"><span class="tile-dot"></span>Antiphaser</span>
+            </a>
+            <a class="tile tile-b" data-build="annie" href="builds.html#annie">
+              <img src="assets/img/builds/annie-peak.jpg" alt="Annie, a black and tan puppy, sitting on a hillside" />
+              <span class="tile-label"><span class="tile-dot"></span>Annie and Claude</span>
+            </a>
+            <a class="tile tile-c" data-build="antiphaser" href="builds/antiphaser.html">
+              <img src="assets/img/builds/antiphaser-window.jpg" alt="A lit window on a red narrowboat at night" />
+              <span class="tile-label"><span class="tile-dot"></span>Antiphaser</span>
+            </a>
+            <a class="tile tile-plain tile-d" data-build="dominoes" href="builds.html#dominoes">
+              <span class="domino-art" aria-hidden="true"><i class="down"></i><i class="down"></i><i></i><i></i><i></i></span>
+              <span class="tile-label"><span class="tile-dot"></span>Goal Dominoes</span>
+            </a>
+            <a class="tile tile-plain tile-e" data-build="lofi" href="builds.html#lofi">
+              <span class="glow-art" aria-hidden="true"></span>
+              <span class="tile-label"><span class="tile-dot"></span>Cosy lofi</span>
+            </a>
+            <a class="tile tile-plain tile-f" data-build="skills" href="builds.html#skills">
+              <span class="glow-art" aria-hidden="true"></span>
+              <span class="tile-label"><span class="tile-dot"></span>Teaching Claude</span>
+            </a>
           </div>
         </div>
 
       </div>
-    </div>
-
-    <!-- Scroll hint -->
-    <div class="scroll-hint d-none d-md-block" aria-hidden="true">
-      <i class="bi bi-chevron-down fs-5"></i>
     </div>
   </section>
 
@@ -143,7 +156,7 @@
     <div class="container">
       <div class="d-flex justify-content-between align-items-end mb-4">
         <div>
-          <p class="section-eyebrow mb-1 reveal">From the field</p>
+          <p class="section-eyebrow mb-1 reveal">Thinking out loud</p>
           <h2 class="h3 mb-0 reveal d1">Latest writing</h2>
         </div>
         <a href="writing.html" class="text-body-secondary text-decoration-none small reveal d1">
@@ -178,15 +191,14 @@
   <!-- ── Watch ─────────────────────────────────────────────────────── -->
   <section class="py-5 py-lg-6 section-watch">
     <div class="container">
-      <div class="row align-items-center g-5">
+      <div class="row align-items-center g-4 g-lg-5">
 
         <!-- Text -->
         <div class="col-lg-5">
           <p class="section-eyebrow mb-3 reveal">YouTube</p>
           <h2 class="h2 fw-light mb-3 reveal d1">Watch the work.</h2>
-          <p class="reveal d2" style="color:var(--st-text-mid);">
-            Copilot Studio walkthroughs, agent build gotchas, and real-world delivery
-            breakdowns.
+          <p class="reveal d2 text-muted-watch">
+            Short videos of the builds as they happen, mess included.
           </p>
           <a href="https://www.youtube.com/@StuartTufft"
             target="_blank" rel="noopener"
@@ -259,7 +271,7 @@
           <div class="section-eyebrow mb-3">Content</div>
           <ul class="list-unstyled small">
             <li class="mb-2"><a href="writing.html" class="text-body-secondary text-decoration-none">Writing</a></li>
-            <li class="mb-2"><a href="projects.html" class="text-body-secondary text-decoration-none">Projects</a></li>
+            <li class="mb-2"><a href="builds.html" class="text-body-secondary text-decoration-none">Builds</a></li>
             <li class="mb-2">
               <a href="https://www.youtube.com/@StuartTufft"
                 target="_blank" rel="noopener"
