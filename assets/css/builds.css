@@ -133,13 +133,15 @@
     var(--st-surface-alt);
 }
 
-.door-art-work { gap: 1.25rem; }
+.door-art-work { gap: 1rem; }
 
 .door-art-work > img { width: auto; height: 84px; object-fit: contain; }
 
-.door-art-work > img.door-badge { height: 128px; }
+.door-art-work > img.door-badge { height: 104px; }
 
-.door-art-work > img.door-badge-lg { height: 172px; }
+.door-art-work > img.door-badge-lg { height: 136px; }
+
+.door-art-work > img.door-badge-sm { height: 72px; }
 
 .door:hover .door-art-work > img { transform: none; }
 
@@ -147,8 +149,9 @@
 
 @media (max-width: 575.98px) {
   .door-art { height: 150px; }
-  .door-art-work > img.door-badge { height: 96px; }
-  .door-art-work > img.door-badge-lg { height: 128px; }
+  .door-art-work > img.door-badge { height: 88px; }
+  .door-art-work > img.door-badge-lg { height: 112px; }
+  .door-art-work > img.door-badge-sm { height: 60px; }
 }
 
 /* ── Home mosaic ────────────────────────────────────────────────────── */
