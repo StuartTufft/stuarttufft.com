@@ -489,7 +489,8 @@ h1 em, h2 em, h3 em,
      line up (one of three columns with 1.5rem gaps, inside 0.75rem padding) */
   right: 0.75rem;
   top: 58%;
-  width: calc((100% - 1.5rem - 3rem) / 3);
+  width: calc((100% - 1.5rem - 3rem) / 3 + 1.5rem);
+  transform: rotate(2deg);
   padding: 1rem 1.25rem 1.25rem;
   border-radius: 18px;
   background: var(--st-surface);
@@ -676,7 +677,7 @@ h1 em, h2 em, h3 em,
 }
 
 .section-watch .connect-text {
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   line-height: 1.5;
   color: rgba(247, 245, 240, 0.72);
   margin-bottom: 1.1rem;
