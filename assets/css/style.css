@@ -482,6 +482,17 @@ h1 em, h2 em, h3 em,
   text-wrap: balance;
 }
 
+.hero-tick {
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-46%) rotate(-6deg);
+  font-size: clamp(11rem, 22vw, 17rem);
+  line-height: 1;
+  color: var(--st-accent);
+  pointer-events: none;
+}
+
 .hero-intro {
   display: flex;
   align-items: center;
