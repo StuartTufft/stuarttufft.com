@@ -485,14 +485,15 @@ h1 em, h2 em, h3 em,
 /* Prompt box: a small raised card that types out the asks behind the builds */
 .hero-prompt {
   position: absolute;
-  right: 0;
+  /* Same width and position as the third door below it, so their edges
+     line up (one of three columns with 1.5rem gaps, inside 0.75rem padding) */
+  right: 0.75rem;
   top: 58%;
-  width: 21rem;
+  width: calc((100% - 1.5rem - 3rem) / 3);
   padding: 1rem 1.25rem 1.25rem;
   border-radius: 18px;
   background: var(--st-surface);
   border: 1px solid var(--st-border);
-  transform: rotate(2deg);
   box-shadow:
     0 1px 2px rgba(26, 26, 23, 0.06),
     0 18px 40px -12px rgba(26, 26, 23, 0.22),
