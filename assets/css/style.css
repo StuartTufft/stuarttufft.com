@@ -457,6 +457,63 @@ h1 em, h2 em, h3 em,
   background-color: #cc0000;
 }
 
+/* ── Home: Connect on LinkedIn card (pairs with .yt-placeholder) ────── */
+.li-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  background-color: #1A1A17;
+  border: 1px solid var(--st-border);
+  text-decoration: none;
+}
+
+.li-card-photo {
+  position: relative;
+  width: clamp(88px, 24vw, 132px);
+  margin-bottom: 1rem;
+  transition: transform 0.15s;
+}
+
+.li-card:hover .li-card-photo {
+  transform: scale(1.05);
+}
+
+.li-card-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--st-accent);
+}
+
+.li-card-mark {
+  position: absolute;
+  right: -4px;
+  bottom: -2px;
+  display: flex;
+  padding: 7px;
+  border-radius: 9px;
+  background-color: #0A66C2;
+  color: #fff;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.li-card-name {
+  color: #F7F5F0;
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+
+.li-card-role {
+  color: rgba(247, 245, 240, 0.72);
+  font-size: 0.875rem;
+}
+
 /* ── Scroll-down indicator ───────────────────────────────────────────── */
 .scroll-hint {
   position: absolute;
