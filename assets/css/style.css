@@ -457,61 +457,169 @@ h1 em, h2 em, h3 em,
   background-color: #cc0000;
 }
 
-/* ── Home: Connect on LinkedIn card (pairs with .yt-placeholder) ────── */
-.li-card {
+/* ── Home: hero banner ───────────────────────────────────────────────
+   Type scale for the homepage: eyebrow 0.8rem, body 1.25rem, headline up
+   to 5rem. Spacing steps: 1.5rem, 2.5rem, then section gaps of 4 to 7rem. */
+.hero-banner {
+  padding: 4rem 0 3.5rem;
+}
+
+.hero-eyebrow {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  margin-bottom: 1.5rem;
+}
+
+.hero-banner .hero-title {
+  font-size: clamp(2.5rem, 6.4vw, 5rem);
+  font-weight: 300;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  max-width: 17ch;
+  margin-bottom: 2.5rem;
+  text-wrap: balance;
+}
+
+.hero-intro {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  aspect-ratio: 16 / 9;
-  border-radius: 12px;
-  background-color: #1A1A17;
-  border: 1px solid var(--st-border);
-  text-decoration: none;
+  gap: 1rem;
+  max-width: 38rem;
+  font-size: 1.25rem;
+  font-weight: 300;
+  line-height: 1.5;
+  color: var(--st-text-mid);
 }
 
-.li-card-photo {
+.doors-section {
+  padding: 0 0 4rem;
+}
+
+@media (min-width: 992px) {
+  .hero-banner { padding: 7rem 0 6rem; }
+  .doors-section { padding-bottom: 7rem; }
+}
+
+/* ── Home: connect band (LinkedIn and YouTube, two equal cards) ─────── */
+.connect-band {
+  padding: 4rem 0;
+}
+
+.connect-heading {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 300;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  margin-bottom: 2.5rem;
+}
+
+.connect-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  height: 100%;
+  padding: 1.75rem;
+  border-radius: 16px;
+  background-color: rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: border-color 0.2s ease, transform 0.25s ease;
+}
+
+.connect-card:hover {
+  border-color: rgba(255, 255, 255, 0.24);
+  transform: translateY(-3px);
+}
+
+.connect-art {
   position: relative;
-  width: clamp(88px, 24vw, 132px);
-  margin-bottom: 1rem;
-  transition: transform 0.15s;
+  flex: 0 0 auto;
+  width: 112px;
+  height: 112px;
 }
 
-.li-card:hover .li-card-photo {
-  transform: scale(1.05);
-}
-
-.li-card-photo img {
-  display: block;
+.connect-art img {
   width: 100%;
-  aspect-ratio: 1;
+  height: 100%;
   object-fit: cover;
   border-radius: 50%;
   border: 3px solid var(--st-accent);
 }
 
-.li-card-mark {
+.connect-mark {
   position: absolute;
   right: -4px;
   bottom: -2px;
   display: flex;
   padding: 7px;
   border-radius: 9px;
-  background-color: #0A66C2;
   color: #fff;
-  font-size: 1.25rem;
+  font-size: 1.15rem;
   line-height: 1;
 }
 
-.li-card-name {
-  color: #F7F5F0;
-  font-weight: 500;
-  font-size: 1.1rem;
+.connect-mark-li { background-color: #0A66C2; }
+
+.connect-art-yt {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 24px;
+  background-color: #FF0000;
+  color: #fff;
+  font-size: 3.5rem;
 }
 
-.li-card-role {
+.connect-body { min-width: 0; }
+
+.section-watch .connect-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--st-accent);
+  margin-bottom: 0.35rem;
+}
+
+.connect-name {
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: #F7F5F0;
+  margin-bottom: 0.15rem;
+}
+
+.section-watch .connect-role {
+  font-size: 0.9rem;
   color: rgba(247, 245, 240, 0.72);
-  font-size: 0.875rem;
+  margin-bottom: 0.75rem;
+}
+
+.section-watch .connect-text {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: rgba(247, 245, 240, 0.72);
+  margin-bottom: 1.1rem;
+}
+
+.btn-connect-ghost {
+  border: 1px solid rgba(247, 245, 240, 0.4);
+  color: #F7F5F0;
+  font-weight: 500;
+}
+
+.btn-connect-ghost:hover,
+.btn-connect-ghost:focus {
+  border-color: #F7F5F0;
+  color: #F7F5F0;
+}
+
+@media (min-width: 992px) {
+  .connect-band { padding: 7rem 0; }
+}
+
+@media (max-width: 575.98px) {
+  .connect-card { flex-direction: column; align-items: flex-start; padding: 1.5rem; }
+  .connect-art { width: 88px; height: 88px; }
+  .connect-art-yt { font-size: 2.75rem; border-radius: 20px; }
 }
 
 /* ── Scroll-down indicator ───────────────────────────────────────────── */
