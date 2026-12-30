@@ -59,7 +59,7 @@
           </li>
           <li class="nav-item ms-lg-2">
             <a class="nav-link btn btn-accent px-3 py-1 rounded-pill"
-              href="https://www.linkedin.com/in/stuart-tufft/" target="_blank" rel="noopener">Follow</a>
+              href="https://www.linkedin.com/in/stuart-tufft/" target="_blank" rel="noopener">Connect</a>
           </li>
           <li class="nav-item ms-1">
             <button class="btn btn-sm border rounded" id="themeToggle"
@@ -73,108 +73,127 @@
     </div>
   </nav>
 
-  <main class="py-5 py-lg-6">
-    <div class="container">
+  <main>
 
-      <!-- Page header -->
-      <div class="row mb-5">
-        <div class="col-lg-8">
-          <p class="section-eyebrow mb-2 reveal">Builds</p>
-          <h1 class="h2 mb-3 reveal d1">Things I've made, and how.</h1>
-          <p class="text-body-secondary reveal d2">
-            Each one starts as a small experiment. Some work, some flop, and all of them
-            teach me something. Step inside one and it takes on a look of its own.
-          </p>
+    <!-- ── Intro: quiet heading, same shape as About ─────────────────── -->
+    <section class="builds-intro">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8">
+            <h1 class="builds-title reveal">Builds<em>.</em></h1>
+            <p class="builds-lede reveal d1">
+              Exploring ideas with AI, one small experiment at a time. Some worked, some flopped,
+              and all of them taught me something.
+            </p>
+          </div>
         </div>
       </div>
+    </section>
 
-      <!-- Build cards stay in the site's own style. A build only gets its own branding on its own page -->
-      <div class="row g-4 mb-5">
-
-        <div class="col-md-6" id="antiphaser">
-          <article class="build-card reveal" data-build="antiphaser">
-            <div class="build-card-media">
-              <img src="assets/img/builds/antiphaser-canal.jpg" alt="A dark canal under a brick bridge, lit orange, in a PlayStation 2 style" />
-            </div>
-            <div class="build-card-body">
-              <p class="build-kicker mb-2"><span class="build-dot"></span>Art &nbsp;·&nbsp; Blender and Python</p>
-              <h2 class="h3 mb-2">
-                <a href="builds/antiphaser.html" class="stretched-link">Antiphaser</a>
-              </h2>
-              <p class="mb-0">Lonely British streets at night that look like a lost PlayStation 2 game.</p>
-            </div>
-          </article>
-        </div>
-
-        <div class="col-md-6" id="annie">
-          <article class="build-card reveal d1" data-build="annie">
-            <div class="build-card-media">
-              <img src="assets/img/builds/annie-mist.jpg" alt="Annie looking out over a misty town from a hilltop" />
-            </div>
-            <div class="build-card-body">
-              <p class="build-kicker mb-2"><span class="build-dot"></span>Website &nbsp;·&nbsp; Its own little world</p>
-              <h2 class="h3 mb-2">
-                <a href="https://annie-and-claude.com" target="_blank" rel="noopener" class="stretched-link">Annie and Claude <i class="bi bi-box-arrow-up-right fs-6"></i></a>
-              </h2>
-              <p class="mb-0">A puppy's journal, from voice note to website. The honest version of raising a dog.</p>
-            </div>
-          </article>
-        </div>
-
-        <!-- TODO: stills for Cosy lofi once Stuart has picked which are fine to show -->
-        <div class="col-md-6" id="lofi">
-          <article class="build-card reveal" data-build="lofi">
-            <div class="build-card-media"><span class="glow-art" aria-hidden="true"></span></div>
-            <div class="build-card-body">
-              <p class="build-kicker mb-2"><span class="build-dot"></span>Video and music</p>
-              <h2 class="h4 mb-2">Cosy lofi</h2>
-              <p class="mb-3">Hand-drawn-looking loops with original music, all made by code.</p>
-              <span class="build-soon">Write-up coming</span>
-            </div>
-          </article>
-        </div>
-
-        <div class="col-md-6" id="skills">
-          <article class="build-card reveal d1" data-build="skills">
-            <div class="build-card-media"><span class="glow-art" aria-hidden="true"></span></div>
-            <div class="build-card-body">
-              <p class="build-kicker mb-2"><span class="build-dot"></span>How I work</p>
-              <h2 class="h4 mb-2">Teaching Claude how I work</h2>
-              <p class="mb-3">Small skills that shape how an AI works with an ADHD brain like mine.</p>
-              <span class="build-soon">Write-up coming</span>
-            </div>
-          </article>
-        </div>
-
+    <!-- ── The big one: Antiphaser ───────────────────────────────────── -->
+    <section class="about-section">
+      <div class="container">
+        <article class="build-feature reveal" id="antiphaser">
+          <div class="build-feature-media">
+            <img src="assets/img/builds/antiphaser-canal.jpg" alt="A dark canal under a brick bridge, lit orange, in a PlayStation 2 style" />
+          </div>
+          <div class="build-feature-body">
+            <p class="build-kicker mb-3"><span class="build-dot"></span>Blender and Python</p>
+            <h2 class="build-feature-title">Antiphaser</h2>
+            <p class="build-feature-text">
+              Lonely British streets at night that look like a lost PlayStation 2 game. Every scene
+              is built in code, from one line of description.
+            </p>
+            <a href="builds/antiphaser.html" class="btn btn-dark rounded-pill px-4 stretched-link">
+              Step inside <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </article>
       </div>
+    </section>
 
-      <!-- Small builds: one picture and a paragraph each -->
-      <div class="row mb-4">
-        <div class="col-lg-8">
-          <p class="section-eyebrow mb-2 reveal">Small builds</p>
-          <h2 class="h3 mb-0 reveal d1">Little things made for daily life.</h2>
+    <!-- ── Two more worlds ───────────────────────────────────────────── -->
+    <section class="about-section">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+
+          <div class="col-md-6" id="annie">
+            <article class="build-card build-card-tilt-l reveal">
+              <div class="build-card-media">
+                <img src="assets/img/builds/annie-mist.jpg" alt="Annie looking out over a misty town from a hilltop" />
+              </div>
+              <div class="build-card-body">
+                <p class="build-kicker mb-2"><span class="build-dot"></span>Website</p>
+                <h2 class="h3 mb-2">
+                  <a href="https://annie-and-claude.com" target="_blank" rel="noopener" class="stretched-link">Annie and Claude <i class="bi bi-box-arrow-up-right fs-6"></i></a>
+                </h2>
+                <p class="mb-0">A puppy's journal, from voice note to website. The honest version of raising a dog.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- TODO: Stuart to confirm this still is fine to show, and send the deep dive for a write-up -->
+          <div class="col-md-6" id="lofi">
+            <article class="build-card build-card-tilt-r reveal d1">
+              <div class="build-card-media">
+                <img src="assets/img/builds/cosy-lofi-autumn.jpg" alt="A drawn dog asleep on a sofa by a rainy autumn window, fairy lights above" />
+              </div>
+              <div class="build-card-body">
+                <p class="build-kicker mb-2"><span class="build-dot"></span>Video and music</p>
+                <h2 class="h3 mb-2">Cosy lofi</h2>
+                <p class="mb-3">Hour-long, hand-drawn-looking loops with original music, every frame made by code.</p>
+                <span class="build-soon">Write-up coming</span>
+              </div>
+            </article>
+          </div>
+
         </div>
       </div>
+    </section>
 
-      <div class="row g-4 mb-5">
+    <!-- ── Small builds: little apps for daily life ──────────────────── -->
+    <section class="about-section">
+      <div class="container">
+        <h2 class="builds-title builds-title-sm mb-2 reveal">Little wins<em>.</em></h2>
+        <p class="builds-lede mb-4 reveal d1">Tiny apps I built for myself, to save a bit of money or a bit of time.</p>
 
-        <div class="col-md-6 col-lg-4" id="dominoes">
-          <article class="build-card reveal" data-build="dominoes">
-            <div class="build-card-media">
-              <span class="domino-art" aria-hidden="true"><i class="down"></i><i class="down"></i><i class="down"></i><i></i><i></i><i></i><i></i></span>
-            </div>
-            <div class="build-card-body">
-              <p class="build-kicker mb-2"><span class="build-dot"></span>Small build</p>
-              <h3 class="h4 mb-2">Goal Dominoes</h3>
-              <p class="mb-3">A weekly look-back page where one domino falls for every week I show up.</p>
-              <span class="build-soon">Write-up coming</span>
-            </div>
-          </article>
+        <div class="row g-3 g-lg-4">
+
+          <div class="col-md-4" id="dominoes">
+            <article class="mini-build mini-build-lime reveal">
+              <span class="domino-art" aria-hidden="true"><i class="down"></i><i class="down"></i><i class="down"></i><i class="down"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <h3 class="mini-build-title">Goal Dominoes</h3>
+              <p class="mini-build-text">Thirteen dominoes for a quarter. One falls for every week I show up.</p>
+            </article>
+          </div>
+
+          <!-- TODO: Stuart to send a line or two on each of these two apps -->
+          <div class="col-md-4" id="warmup">
+            <article class="mini-build mini-build-ink reveal d1">
+              <!-- Made-up demo art, not a screenshot of the real app -->
+              <img src="assets/img/builds/lifter.svg" alt="" class="mini-lifter" aria-hidden="true" />
+              <span class="mini-time" aria-hidden="true">0:45</span>
+              <h3 class="mini-build-title">Warm-up timer</h3>
+              <p class="mini-build-text">Follow-along warm-ups with beeps and big numbers. It replaced an app I paid a subscription for.</p>
+            </article>
+          </div>
+
+          <div class="col-md-4" id="physio">
+            <article class="mini-build mini-build-teal reveal d2">
+              <ul class="mini-list" aria-hidden="true">
+                <li class="done"><i class="bi bi-check-lg"></i>Warm-up</li>
+                <li class="done"><i class="bi bi-check-lg"></i>Calf raises</li>
+                <li><i class="bi bi-circle"></i>Balance work</li>
+              </ul>
+              <h3 class="mini-build-title">Rehab at home</h3>
+              <p class="mini-build-text">My own physio plan as an app: full or quick sessions, with the warm-up built in.</p>
+            </article>
+          </div>
+
         </div>
-
       </div>
+    </section>
 
-    </div>
   </main>
 
   <!-- Footer -->
@@ -235,6 +254,11 @@
               <a href="https://www.linkedin.com/in/stuart-tufft/"
                 target="_blank" rel="noopener"
                 class="text-body-secondary text-decoration-none">LinkedIn</a>
+            </li>
+            <li class="mb-2">
+              <a href="https://www.youtube.com/@StuartTufft"
+                target="_blank" rel="noopener"
+                class="text-body-secondary text-decoration-none">YouTube</a>
             </li>
           </ul>
         </div>
