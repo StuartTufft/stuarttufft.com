@@ -1148,3 +1148,6 @@ h1 em, h2 em, h3 em,
 [data-bs-theme="dark"] #mainNav .nav-link.btn-nav-connect { background-color: #F0EDE6; color: #1A1A17; }
 [data-bs-theme="dark"] #mainNav .btn-nav-connect i { color: #0A66C2; }
 #mainNav .nav-link.btn-nav-connect:hover { transform: translateY(-1px); }
+
+/* About: the photo row sits straight under the page title */
+.about-intro.about-intro-after-title { padding-top: 0; }
