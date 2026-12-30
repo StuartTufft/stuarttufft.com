@@ -74,235 +74,209 @@
     </div>
   </nav>
 
-  <main class="py-5 py-lg-6">
-    <div class="container">
+  <main>
 
-      <!-- Hero row: headshot + intro -->
-      <div class="row mb-5">
-        <div class="col-lg-8 mx-auto text-center text-lg-start">
-          <div class="d-flex flex-column flex-lg-row align-items-center align-items-lg-start gap-4 mb-4">
-            <!-- TODO: add assets/img/stuart.jpg (min 400px wide) -->
-            <img src="assets/img/stuart.jpg" alt="Stuart Tufft"
-              class="headshot reveal flex-shrink-0"
-              onerror="this.style.display='none'" />
-            <div>
-              <p class="section-eyebrow mb-2 reveal d1">Lead AI Business Solutions Consultant</p>
-              <h1 class="h2 fw-semibold mb-0 reveal d1">Stuart Tufft</h1>
+    <!-- ── Hero: who I am, big and first ─────────────────────────────── -->
+    <section class="hero-banner about-hero">
+      <div class="container position-relative">
+        <!-- Photo as a tilted print (sits right on desktop, above the text on phones) -->
+        <figure class="about-photo reveal d2">
+          <img src="assets/img/stuart.jpg" alt="Stuart Tufft" />
+          <figcaption>Stuart, United Kingdom</figcaption>
+        </figure>
+        <p class="section-eyebrow hero-eyebrow reveal">About me</p>
+        <h1 class="hero-title reveal d1">
+          <span class="d-block">I pull threads.</span>
+          <em class="d-block">Until things make sense.</em>
+        </h1>
+        <!-- TODO: Stuart is drafting this in his own words. This is his existing bio, person first -->
+        <div class="about-lede reveal d2">
+          <p>
+            I'm Stuart. I'm curious by nature, which in practice means I keep pulling threads until I
+            understand how something actually works.
+          </p>
+          <p class="mb-0">
+            I train CrossFit, read a lot about psychology (how people make decisions, how they change),
+            and pick up new things that interest me. That curiosity is probably why I like talking to
+            people. Everyone has a story.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── What matters to me ─────────────────────────────────────────── -->
+    <section class="about-section">
+      <div class="container">
+        <p class="section-eyebrow mb-3 reveal">What matters to me</p>
+        <!-- TODO: placeholders built from Stuart's existing bio. He is writing these in his own words -->
+        <div class="row g-3 g-lg-4">
+          <div class="col-md-4">
+            <div class="value-card reveal">
+              <span class="value-num">01</span>
+              <h2 class="h4 mb-2">Curiosity</h2>
+              <p class="text-body-secondary mb-0">Follow the interesting thing, even when it has nothing to do with the day job. It usually ends up mattering.</p>
             </div>
           </div>
+          <div class="col-md-4">
+            <div class="value-card reveal d1">
+              <span class="value-num">02</span>
+              <h2 class="h4 mb-2">People</h2>
+              <p class="text-body-secondary mb-0">Everyone has a story. The best tech in the world doesn't matter if people don't trust it or use it.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="value-card reveal d2">
+              <span class="value-num">03</span>
+              <h2 class="h4 mb-2">Enoughness</h2>
+              <p class="text-body-secondary mb-0">Self-improvement, balanced with knowing when what you have is already enough.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-          <!-- Bio -->
-          <p class="mb-3 reveal d2">
-            I'm a Lead AI Business Solutions Consultant.
-            My work is Copilot Studio and agentic AI: designing agents that actually get used, not ones
-            that sit in a demo and gather dust. I'm curious by nature, which in practice means I keep
-            pulling threads until I understand how something actually works, not just how to sell it.
-          </p>
-          <p class="mb-3 reveal d2">
-            I've spent 10+ years in the Microsoft ecosystem, the last few focused entirely on practical
-            AI delivery. I care as much about adoption as architecture, because the best agent in the 
-            world doesn't matter if people don't trust it or use it.
-          </p>
-          <p class="mb-4 reveal d2">
-            Outside of work I train CrossFit, read a lot about psychology (how people make decisions,
-            how they change), and pick up new things that interest me. That curiosity is probably
-            why I like talking to people... everyone has a story. Self-improvement balanced with enoughness.
-          </p>
+    <!-- ── The day job ────────────────────────────────────────────────── -->
+    <section class="about-section">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-lg-6">
+            <p class="section-eyebrow mb-3 reveal">And for a living</p>
+            <h2 class="about-heading reveal d1">Lead AI Business Solutions Consultant.</h2>
+            <p class="text-body-secondary reveal d2">
+              My work is Copilot Studio and agentic AI: designing agents that actually get used, not
+              ones that sit in a demo and gather dust.
+            </p>
+            <p class="text-body-secondary reveal d2">
+              I've spent 10+ years in the Microsoft ecosystem, the last few focused entirely on
+              practical AI delivery. I care as much about adoption as architecture.
+            </p>
+            <a href="work.html" class="btn btn-link text-body px-0 reveal d3">
+              See the work <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+          </div>
+          <div class="col-lg-6">
+            <div class="row g-3">
+              <div class="col-6">
+                <div class="stat-card reveal">
+                  <div class="stat-value">10+</div>
+                  <div class="stat-label">Years in the Microsoft ecosystem</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-card reveal d1">
+                  <div class="stat-value">3,200+</div>
+                  <div class="stat-label">Users helped successfully adopt AI</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-card reveal d2">
+                  <div class="stat-value">1.25m+</div>
+                  <div class="stat-label">Lifetime YouTube views</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-card reveal d3">
+                  <div class="stat-value">999,999,999</div>
+                  <div class="stat-label">Vibes, laughs and good times</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-          <!-- Meta row -->
-          <div class="d-flex gap-4 flex-wrap text-body-secondary small mb-2 reveal d3">
-            <span><i class="bi bi-geo-alt me-1"></i>United Kingdom</span>
-            <a href="https://learn.microsoft.com/en-gb/users/stuarttufft/"
-              target="_blank" rel="noopener"
-              class="text-body-secondary text-decoration-none">
-              <i class="bi bi-patch-check me-1"></i>Microsoft Learn profile
+    <!-- ── On the record: the credentials that matter, not the full wall ─ -->
+    <section class="about-section" id="certs">
+      <div class="container">
+        <div class="record reveal">
+          <div class="record-stickers" aria-hidden="true">
+            <img src="assets/img/badges/microsoft-certified-expert-badge.svg" alt="" class="record-sticker record-sticker-1" />
+            <img src="assets/img/badges/frontier-transformation-engineer-titan.png" alt="" class="record-sticker record-sticker-2" />
+          </div>
+          <div class="record-body">
+            <p class="record-eyebrow">On the record</p>
+            <h2 class="record-heading">The paperwork, for those who ask.</h2>
+            <dl class="record-list">
+              <div>
+                <dt>Microsoft programme</dt>
+                <dd>Frontier Transformation Engineer, Titan</dd>
+              </div>
+              <div>
+                <dt>Expert</dt>
+                <dd>Agentic AI Business Solutions Architect <span>AB-100</span></dd>
+                <dd>Cybersecurity Architect <span>SC-100</span></dd>
+                <dd>Microsoft 365 Administrator <span>MS-102</span></dd>
+              </div>
+              <div>
+                <dt>AI</dt>
+                <dd>AI Agent Builder Associate <span>AB-620</span></dd>
+                <dd>Azure AI App and Agent Developer Associate <span>AI-103</span></dd>
+                <dd>Microsoft / GitHub Copilot <span>GH-300</span></dd>
+                <dd>AI Business Professional <span>MB-901</span></dd>
+                <dd>Azure AI Fundamentals <span>AI-900</span></dd>
+              </div>
+            </dl>
+            <a href="https://learn.microsoft.com/en-gb/users/stuarttufft/" target="_blank" rel="noopener"
+              class="btn btn-accent rounded-pill px-4">
+              Seven more on Microsoft Learn <i class="bi bi-box-arrow-up-right ms-1"></i>
             </a>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- Stat cards 2x2 -->
-      <div class="row g-3 mb-5">
-        <div class="col-sm-6 col-lg-3">
-          <div class="stat-card reveal">
-            <div class="stat-value">10+</div>
-            <div class="stat-label">Years in the Microsoft ecosystem</div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-lg-3">
-          <div class="stat-card reveal d1">
-            <div class="stat-value">3,200+</div>
-            <div class="stat-label">Users helped successfully adopt AI</div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-lg-3">
-          <div class="stat-card reveal d2">
-            <div class="stat-value">1,250,000+</div>
-            <div class="stat-label">Lifetime YouTube views</div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-lg-3">
-          <div class="stat-card reveal d3">
-            <div class="stat-value">999,999,999</div>
-            <div class="stat-label">Vibes, laughs and good times</div>
-          </div>
-        </div>
-      </div>
+    <!-- ── Connect: LinkedIn first, YouTube second, two equal cards ──── -->
+    <section class="section-watch connect-band" id="connect">
+      <div class="container">
+        <p class="section-eyebrow mb-3 reveal">Get in touch</p>
+        <h2 class="connect-heading reveal d1">Come and say hello.</h2>
 
-      <hr class="my-5" />
+        <div class="row g-3 g-lg-4">
 
-      <!-- Certifications -->
-      <div id="certs">
-        <p class="section-eyebrow mb-2 reveal">Credentials</p>
-        <h2 class="h3 mb-4 reveal d1">Microsoft Certified</h2>
+          <!-- LinkedIn -->
+          <div class="col-lg-6">
+            <div class="connect-card position-relative reveal d1">
+              <span class="connect-art">
+                <img src="assets/img/stuart.jpg" alt="" />
+                <i class="bi bi-linkedin connect-mark connect-mark-li" aria-hidden="true"></i>
+              </span>
+              <div class="connect-body">
+                <p class="connect-label">LinkedIn</p>
+                <h3 class="connect-name">Stuart Tufft</h3>
+                <p class="connect-role">Lead AI Business Solutions Consultant</p>
+                <p class="connect-text">Copilot Studio Agents, Apps and Automations across the Microsoft stack with specialist governance.</p>
+                <a href="https://www.linkedin.com/in/stuart-tufft/" target="_blank" rel="noopener"
+                  class="btn btn-accent rounded-pill px-4 stretched-link">
+                  Connect with me <i class="bi bi-arrow-right ms-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
 
-        <!-- Expert -->
-        <h3 class="h6 text-body-secondary text-uppercase mb-3 mt-4 reveal">Expert</h3>
-        <div class="row g-3 mb-4">
-          <div class="col-sm-6 col-lg-4">
-            <div class="cert-card cert-agentic reveal">
-              <div class="section-eyebrow mb-1">AB-100</div>
-              <div class="fw-semibold mb-2">Agentic AI Business Solutions Architect</div>
-              <span class="badge rounded-pill" style="background-color:#F57C00;">Agentic AI</span>
+          <!-- YouTube. TODO: swap the play tile for a real video once the first one is public -->
+          <div class="col-lg-6">
+            <div class="connect-card position-relative reveal d2">
+              <span class="connect-art connect-art-yt">
+                <i class="bi bi-play-fill" aria-hidden="true"></i>
+              </span>
+              <div class="connect-body">
+                <p class="connect-label">YouTube</p>
+                <h3 class="connect-name">Watch my experiments</h3>
+                <p class="connect-role">@StuartTufft</p>
+                <p class="connect-text">Follow my curiosity with me: short videos of each build as it happens.</p>
+                <a href="https://www.youtube.com/@StuartTufft" target="_blank" rel="noopener"
+                  class="btn btn-connect-ghost rounded-pill px-4 stretched-link">
+                  Open the channel <i class="bi bi-arrow-right ms-1"></i>
+                </a>
+              </div>
             </div>
           </div>
-          <div class="col-sm-6 col-lg-4">
-            <div class="cert-card cert-security reveal d1">
-              <div class="section-eyebrow mb-1">SC-100</div>
-              <div class="fw-semibold mb-2">Cybersecurity Architect Expert</div>
-              <span class="badge rounded-pill" style="background-color:#9B59B6;">Security</span>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-4">
-            <div class="cert-card cert-m365 reveal d2">
-              <div class="section-eyebrow mb-1">MS-102</div>
-              <div class="fw-semibold mb-2">Microsoft 365 Administrator Expert</div>
-              <span class="badge rounded-pill" style="background-color:#3498DB;">M365</span>
-            </div>
-          </div>
-        </div>
 
-        <!-- Associate -->
-        <h3 class="h6 text-body-secondary text-uppercase mb-3 mt-4 reveal">Associate</h3>
-        <div class="row g-3 mb-4">
-          <div class="col-sm-6 col-lg-4">
-            <div class="cert-card cert-agentic reveal">
-              <div class="section-eyebrow mb-1">AB-620</div>
-              <div class="fw-semibold mb-2">AI Agent Builder Associate</div>
-              <span class="badge rounded-pill" style="background-color:#F57C00;">Agentic AI</span>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-4">
-            <div class="cert-card cert-agentic reveal d1">
-              <div class="section-eyebrow mb-1">AI-103</div>
-              <div class="fw-semibold mb-2">Azure AI App and Agent Developer Associate</div>
-              <span class="badge rounded-pill" style="background-color:#F57C00;">Agentic AI</span>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-4">
-            <div class="cert-card cert-security reveal d2">
-              <div class="section-eyebrow mb-1">SC-200</div>
-              <div class="fw-semibold mb-2">Security Operations Analyst Associate</div>
-              <span class="badge rounded-pill" style="background-color:#9B59B6;">Security</span>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-4">
-            <div class="cert-card cert-security reveal">
-              <div class="section-eyebrow mb-1">SC-300</div>
-              <div class="fw-semibold mb-2">Identity and Access Administrator Associate</div>
-              <span class="badge rounded-pill" style="background-color:#9B59B6;">Security</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- GitHub -->
-        <h3 class="h6 text-body-secondary text-uppercase mb-3 mt-4 reveal">GitHub</h3>
-        <div class="row g-3 mb-4">
-          <div class="col-sm-6 col-lg-4">
-            <div class="cert-card cert-github reveal">
-              <div class="section-eyebrow mb-1">GH-300</div>
-              <div class="fw-semibold mb-2">Microsoft / GitHub Copilot</div>
-              <span class="badge rounded-pill" style="background-color:#24292F;">GitHub</span>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-4">
-            <div class="cert-card cert-github reveal d1">
-              <div class="section-eyebrow mb-1">GH-100</div>
-              <div class="fw-semibold mb-2">GitHub Administration</div>
-              <span class="badge rounded-pill" style="background-color:#24292F;">GitHub</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Fundamentals / Professional -->
-        <h3 class="h6 text-body-secondary text-uppercase mb-3 mt-4 reveal">Fundamentals / Professional</h3>
-        <div class="row g-3 mb-4">
-          <div class="col-sm-6 col-lg-4">
-            <div class="cert-card cert-ai reveal">
-              <div class="section-eyebrow mb-1">MB-901</div>
-              <div class="fw-semibold mb-2">AI Business Professional</div>
-              <span class="badge rounded-pill" style="background-color:#26A69A;">AI Professional</span>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-4">
-            <div class="cert-card cert-power reveal d1">
-              <div class="section-eyebrow mb-1">PL-900</div>
-              <div class="fw-semibold mb-2">Power Platform Fundamentals</div>
-              <span class="badge rounded-pill" style="background-color:#5C6BC0;">Power Platform</span>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-4">
-            <div class="cert-card cert-azure reveal d2">
-              <div class="section-eyebrow mb-1">AI-900</div>
-              <div class="fw-semibold mb-2">Azure AI Fundamentals</div>
-              <span class="badge rounded-pill" style="background-color:#00BCD4;">Azure</span>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-4">
-            <div class="cert-card cert-m365 reveal">
-              <div class="section-eyebrow mb-1">MS-900</div>
-              <div class="fw-semibold mb-2">Microsoft 365 Fundamentals</div>
-              <span class="badge rounded-pill" style="background-color:#3498DB;">M365</span>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-4">
-            <div class="cert-card cert-security reveal d1">
-              <div class="section-eyebrow mb-1">SC-900</div>
-              <div class="fw-semibold mb-2">Security, Compliance and Identity Fundamentals</div>
-              <span class="badge rounded-pill" style="background-color:#9B59B6;">Security</span>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-4">
-            <div class="cert-card cert-azure reveal d2">
-              <div class="section-eyebrow mb-1">AZ-900</div>
-              <div class="fw-semibold mb-2">Azure Fundamentals</div>
-              <span class="badge rounded-pill" style="background-color:#00BCD4;">Azure</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- In progress -->
-        <h3 class="h6 text-body-secondary text-uppercase mb-3 mt-4 reveal">In progress</h3>
-        <div class="row g-3 mb-4">
-          <div class="col-sm-6 col-lg-4">
-            <div class="cert-card cert-agentic reveal">
-              <div class="section-eyebrow mb-1">Microsoft</div>
-              <div class="fw-semibold mb-2">Frontier Transformation Engineer</div>
-              <span class="badge rounded-pill" style="background-color:#8C8B82;">Validation pending</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="mt-3 reveal">
-          <a href="https://learn.microsoft.com/en-gb/users/stuarttufft/"
-            target="_blank" rel="noopener"
-            class="btn btn-sm btn-outline-secondary rounded-pill">
-            View on Microsoft Learn <i class="bi bi-box-arrow-up-right ms-1"></i>
-          </a>
         </div>
       </div>
+    </section>
 
-    </div>
   </main>
 
   <!-- Footer -->
