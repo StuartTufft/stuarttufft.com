@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none" stroke="#A8E63D" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Barbell held overhead at the bottom of a snatch -->
+  <line x1="10" y1="30" x2="230" y2="30" stroke-width="7"/>
+  <rect x="16" y="2" width="15" height="56" rx="5" fill="#A8E63D" stroke="none"/>
+  <rect x="35" y="9" width="10" height="42" rx="4" fill="#A8E63D" stroke="none"/>
+  <rect x="209" y="2" width="15" height="56" rx="5" fill="#A8E63D" stroke="none"/>
+  <rect x="195" y="9" width="10" height="42" rx="4" fill="#A8E63D" stroke="none"/>
+  <!-- Arms, wide grip, thick -->
+  <path d="M66 32 L98 92 M174 32 L142 92" stroke-width="22"/>
+  <!-- Shoulders and chest: a broad wedge -->
+  <path d="M88 88 L152 88 L140 146 L100 146 Z" fill="#A8E63D" stroke-width="16"/>
+  <!-- Head -->
+  <circle cx="120" cy="62" r="17" fill="#A8E63D" stroke="none"/>
+  <!-- Hips: one solid block so the legs meet cleanly -->
+  <path d="M96 140 L144 140 L150 158 Q120 172 90 158 Z" fill="#A8E63D" stroke-width="10"/>
+  <!-- Legs in a deep squat, big quads -->
+  <path d="M100 152 L58 138 L72 184 M140 152 L182 138 L168 184" stroke-width="27"/>
+  <!-- Feet -->
+  <path d="M74 190 L52 190 M166 190 L188 190" stroke-width="13"/>
+</svg>
