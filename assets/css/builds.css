@@ -1213,3 +1213,8 @@ body.build-page {
 .bench-from { margin-bottom: 0.4rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.8; }
 .bench-title { margin: 0; font-size: 1.35rem; font-weight: 700; line-height: 1.2; color: inherit; }
 .bench-card-teal { background: #1B5A58; }
+
+/* Homepage doors: ink outline and hard shadow, in line with the other tiles */
+.door { border: 2px solid #1A1A17; box-shadow: 4px 4px 0 #1A1A17; }
+.door:hover { box-shadow: 6px 6px 0 #1A1A17; }
+.door-art { border-bottom: 2px solid #1A1A17; }
