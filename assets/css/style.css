@@ -1133,3 +1133,13 @@ h1 em, h2 em, h3 em,
 [data-bs-theme="dark"] .record { border-color: #F0EDE6; box-shadow: 6px 6px 0 #F0EDE6; }
 .value-icon { border: 2px solid #1A1A17; box-shadow: 4px 4px 0 #1A1A17; }
 [data-bs-theme="dark"] .value-icon { border-color: #F0EDE6; box-shadow: 4px 4px 0 #F0EDE6; }
+
+/* ── Nav: a shade darker than the page, red Watch and blue Connect ──── */
+#mainNav,
+[data-bs-theme="dark"] #mainNav { background-color: var(--st-surface-alt); border-bottom-color: var(--st-border); }
+#mainNav .nav-link.btn-nav-watch,
+#mainNav .nav-link.btn-nav-connect { color: #fff; font-weight: 500; border: none; transition: filter 0.15s, transform 0.15s; }
+#mainNav .nav-link.btn-nav-watch { background-color: #FF0000; }
+#mainNav .nav-link.btn-nav-connect { background-color: #0A66C2; }
+#mainNav .nav-link.btn-nav-watch:hover,
+#mainNav .nav-link.btn-nav-connect:hover { filter: brightness(0.9); transform: translateY(-1px); }
