@@ -57,15 +57,16 @@
   --b-on-accent: #FFFFFF;
 }
 
-/* ── Cosy lofi: dusk window light (placeholder until Stuart picks stills) */
+/* ── My Girls Lofi Version: plum shadows, sunrise peach, bobble-hat pink ───────── */
 .build-page[data-build="lofi"] {
-  --b-bg:      #2A2238;
-  --b-surface: #352B47;
-  --b-text:    #F6EBDD;
-  --b-mid:     #BBAFC9;
-  --b-accent:  #F2B880;
-  --b-border:  #4A3D61;
-  --b-on-accent: #2A2238;
+  --b-bg:      #2A1F33;
+  --b-surface: #382A43;
+  --b-text:    #FBEFE2;
+  --b-mid:     #CDB9CC;
+  --b-accent:  #FFB38A;
+  --b-border:  #523F5E;
+  --b-on-accent: #2A1F33;
+  --b-display: 'Fredoka', 'Roboto', sans-serif;
 }
 
 /* ── Teaching Claude how I work: ink and paper ──────────────────────── */
@@ -974,6 +975,110 @@ body.build-page {
   mask-image: linear-gradient(200deg, #000, transparent 60%);
 }
 .door-art-work > img { position: relative; }
+
+/* ── My Girls Lofi Version page ────────────────────────────────────────────────── */
+/* Rounder, softer headings than the other builds */
+[data-build="lofi"] .build-title { text-wrap: balance; word-spacing: 0.08em; line-height: 1; margin-bottom: 1.25rem; font-weight: 600; text-transform: none; letter-spacing: -0.01em; }
+[data-build="lofi"] .build-step h2 { font-size: 1.4rem; font-weight: 600; letter-spacing: 0; text-transform: none; }
+[data-build="lofi"] .build-step h3 { font-weight: 600; }
+
+[data-build="lofi"] .build-lessons h2 { font-weight: 600; text-transform: none; line-height: 1.05; }
+[data-build="lofi"] .build-lessons h3 { font-size: 1.4rem; font-weight: 600; }
+
+/* Hero with the words under the picture, not over it */
+.build-hero-below { display: block; min-height: 0; }
+.build-hero-below > img {
+  position: static;
+  display: block;
+  height: auto;
+  max-height: 74vh;
+  object-position: center bottom;
+}
+.build-hero-below::after { content: none; }
+.build-hero-below .build-hero-text { padding-top: 2rem; }
+
+/* Before and after, side by side with a label on each */
+.build-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+.build-pair > div { position: relative; }
+.build-pair span {
+  display: block;
+  padding: 0.5rem 0.9rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  background-color: var(--b-surface);
+}
+@media (max-width: 575.98px) { .build-pair { grid-template-columns: 1fr; } }
+
+/* Mixtape: a cassette on top, the parts as a track list below */
+.build-tape {
+  margin-top: 1.25rem;
+  padding: 1.5rem;
+  border: 1px solid var(--b-border);
+  border-radius: 18px;
+  background-color: var(--b-surface);
+}
+.build-cassette {
+  max-width: 22rem;
+  margin: 0.25rem auto 2rem;
+  padding: 1rem 1rem 1.5rem;
+  border: 3px solid #17101D;
+  border-radius: 14px;
+  background-color: #E4576B;
+  box-shadow: 6px 6px 0 #17101D;
+  rotate: -2deg;
+}
+.build-step .build-cassette-label {
+  margin: 0 0 0.9rem;
+  padding: 0.35rem 0.75rem;
+  border-bottom: 3px solid var(--b-accent);
+  border-radius: 6px;
+  background-color: #FBEFE2;
+  color: #2A1F33;
+  font-family: var(--b-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: center;
+}
+.build-cassette-window {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem;
+  border-radius: 999px;
+  background-color: #17101D;
+}
+.build-cassette-window > .bi { font-size: 1.75rem; line-height: 1; color: var(--b-accent); }
+.build-reel { position: relative; width: 6.75rem; height: 6.75rem; padding: 0.7rem; }
+.build-reel img { display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+/* The teeth turn, the picture stays the right way up */
+.build-reel::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 7px dashed #FBEFE2;
+  border-radius: 50%;
+  animation: tape-spin 14s linear infinite;
+}
+@keyframes tape-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .build-reel::before { animation: none; } }
+
+.build-tape-sides { display: grid; gap: 1.75rem 2rem; }
+@media (min-width: 768px) { .build-tape-sides { grid-template-columns: 1fr 1fr; } }
+.build-step .build-tape h3 { margin: 0 0 1rem; font-size: 1.2rem; color: var(--b-accent); }
+.build-step .build-tape ol { margin: 0; padding: 0; list-style: none; }
+.build-step .build-tape li { position: relative; margin: 0 0 1.1rem; padding-left: 2.5rem; }
+.build-tape-no {
+  position: absolute;
+  left: 0;
+  top: 0.1rem;
+  font-family: var(--b-display);
+  font-weight: 600;
+  color: var(--b-mid);
+}
+.build-tape h4 { margin: 0 0 0.15rem; font-family: var(--b-display); font-size: 1.15rem; font-weight: 600; }
+.build-step .build-tape li p { margin: 0; font-size: 1rem; line-height: 1.5; }
+.build-step .build-tape li .build-tape-why { color: var(--b-mid); }
+.build-tape a { color: var(--b-accent); }
 
 /* Little wins: countdown ring for the WOD timer, and the story that opens on tap */
 .mini-ring {
