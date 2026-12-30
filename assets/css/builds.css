@@ -795,3 +795,16 @@ body.build-page {
 }
 .mini-build-lime::before { background-image: radial-gradient(rgba(26, 26, 23, 0.22) 1.6px, transparent 1.7px); }
 [data-bs-theme="dark"] .mini-build { border-color: #F0EDE6; box-shadow: 6px 6px 0 #F0EDE6; }
+
+/* Day job door, print look: flat teal with halftone dots instead of a gradient */
+.door-art-work { position: relative; background: #143F4A; }
+.door-art-work::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.18) 1.6px, transparent 1.7px);
+  background-size: 12px 12px;
+  -webkit-mask-image: linear-gradient(200deg, #000, transparent 60%);
+  mask-image: linear-gradient(200deg, #000, transparent 60%);
+}
+.door-art-work > img { position: relative; }
