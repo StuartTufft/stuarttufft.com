@@ -471,10 +471,10 @@ h1 em, h2 em, h3 em,
 }
 
 .hero-banner .hero-title {
-  font-size: clamp(2.5rem, 6.4vw, 5rem);
+  font-size: clamp(2.5rem, 9vw, 7rem);
   font-weight: 300;
-  line-height: 1.08;
-  letter-spacing: -0.02em;
+  line-height: 1.04;
+  letter-spacing: -0.025em;
   /* Large light type sits a touch right of small text: pull it back so the
      headline lines up with the label above it */
   margin-left: -0.02em;
