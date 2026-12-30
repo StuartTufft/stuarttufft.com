@@ -483,7 +483,70 @@ body.build-page {
   border: 1px solid var(--b-border);
 }
 
-.build-figure img { width: 100%; display: block; }
+.build-figure img { width: 100%; height: auto; display: block; }
+
+.build-figure figcaption {
+  padding: 0.65rem 0.9rem;
+  font-size: 0.875rem;
+  color: var(--b-mid);
+  background-color: var(--b-surface);
+}
+
+/* Longer write-ups: sub-headings, lists, a stills grid, a table, credits */
+.build-step h3 {
+  font-family: var(--b-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--b-text);
+  margin: 2.25rem 0 0.75rem;
+}
+
+.build-step h2 + h3 { margin-top: 0; }
+
+.build-step ul,
+.build-step ol {
+  padding-left: 1.25rem;
+  margin-bottom: 1rem;
+  font-size: 1.08rem;
+  line-height: 1.65;
+}
+
+.build-step li { margin-bottom: 0.5rem; }
+.build-step li::marker { color: var(--b-accent); }
+
+.build-places {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+}
+
+.build-table {
+  width: 100%;
+  margin: 1.5rem 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.build-table th,
+.build-table td {
+  padding: 0.75rem 1rem 0.75rem 0;
+  vertical-align: top;
+  border-bottom: 1px solid var(--b-border);
+}
+
+.build-table thead th { font-size: 0.8rem; font-weight: 500; color: var(--b-mid); }
+.build-table tbody th { font-weight: 500; color: var(--b-accent); }
+.build-table td:last-child { color: var(--b-mid); }
+
+.build-credit { font-size: 0.8rem; color: var(--b-mid); }
+.build-credit a { color: inherit; }
+
+@media (max-width: 575.98px) {
+  .build-places { grid-template-columns: repeat(2, 1fr); }
+  .build-table thead { display: none; }
+  .build-table tr { display: block; padding: 0.85rem 0; border-bottom: 1px solid var(--b-border); }
+  .build-table th, .build-table td { display: block; padding: 0.1rem 0; border: 0; }
+}
 
 .build-work {
   background-color: var(--b-surface);
