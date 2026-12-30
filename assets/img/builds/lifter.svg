@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none" stroke="#A8E63D" stroke-linecap="round" stroke-linejoin="round">
   <!-- Barbell held overhead at the bottom of a snatch -->
-  <line x1="14" y1="30" x2="226" y2="30" stroke-width="6"/>
-  <rect x="22" y="6" width="12" height="48" rx="4" fill="#A8E63D" stroke="none"/>
-  <rect x="38" y="12" width="8" height="36" rx="3" fill="#A8E63D" stroke="none"/>
-  <rect x="206" y="6" width="12" height="48" rx="4" fill="#A8E63D" stroke="none"/>
-  <rect x="194" y="12" width="8" height="36" rx="3" fill="#A8E63D" stroke="none"/>
-  <!-- Arms, wide grip -->
-  <path d="M70 30 L108 92 M170 30 L132 92" stroke-width="13"/>
+  <line x1="10" y1="30" x2="230" y2="30" stroke-width="7"/>
+  <rect x="16" y="2" width="15" height="56" rx="5" fill="#A8E63D" stroke="none"/>
+  <rect x="35" y="9" width="10" height="42" rx="4" fill="#A8E63D" stroke="none"/>
+  <rect x="209" y="2" width="15" height="56" rx="5" fill="#A8E63D" stroke="none"/>
+  <rect x="195" y="9" width="10" height="42" rx="4" fill="#A8E63D" stroke="none"/>
+  <!-- Arms, wide grip, thick -->
+  <path d="M66 32 L98 92 M174 32 L142 92" stroke-width="22"/>
+  <!-- Shoulders and chest: a broad wedge -->
+  <path d="M88 88 L152 88 L140 146 L100 146 Z" fill="#A8E63D" stroke-width="16"/>
   <!-- Head -->
-  <circle cx="120" cy="68" r="15" fill="#A8E63D" stroke="none"/>
-  <!-- Torso -->
-  <path d="M120 92 L120 140" stroke-width="30"/>
-  <!-- Legs in a deep squat -->
-  <path d="M112 146 L66 136 L78 186 M128 146 L174 136 L162 186" stroke-width="16"/>
+  <circle cx="120" cy="62" r="17" fill="#A8E63D" stroke="none"/>
+  <!-- Legs in a deep squat, big quads -->
+  <path d="M106 150 L58 134 L72 184 M134 150 L182 134 L168 184" stroke-width="27"/>
   <!-- Feet -->
-  <path d="M78 190 L60 190 M162 190 L180 190" stroke-width="10"/>
+  <path d="M74 190 L52 190 M166 190 L188 190" stroke-width="13"/>
 </svg>
