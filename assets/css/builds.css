@@ -757,3 +757,22 @@ body.build-page {
 .case-text { color: var(--st-text-mid); margin-bottom: 1rem; }
 .case-outcome { display: flex; gap: 0.6rem; margin: 0; font-weight: 500; color: var(--st-text); }
 .case-outcome i { color: var(--st-accent-dark); }
+
+/* Work cards, print look: flat colour, halftone dots, ink outline, hard shadow. No gradients */
+.case-card { border: 2px solid #1A1A17; border-radius: 14px; box-shadow: 6px 6px 0 #1A1A17; }
+.case-top-teal   { background: #1B5A58; }
+.case-top-ink    { background: #1A1A17; }
+.case-top-violet { background: #7C5CD6; }
+.case-top-lime   { background: #A8E63D; }
+.case-top::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.22) 1.6px, transparent 1.7px);
+  background-size: 12px 12px;
+  -webkit-mask-image: linear-gradient(100deg, transparent 35%, #000);
+  mask-image: linear-gradient(100deg, transparent 35%, #000);
+}
+.case-top-lime::before { background-image: radial-gradient(rgba(26, 26, 23, 0.25) 1.6px, transparent 1.7px); }
+.case-icon, .case-top-ink .case-icon { opacity: 1; font-size: 4.2rem; top: 1.2rem; right: 1.4rem; rotate: -8deg; }
+[data-bs-theme="dark"] .case-card { border-color: #F0EDE6; box-shadow: 6px 6px 0 #F0EDE6; }
