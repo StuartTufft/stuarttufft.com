@@ -133,25 +133,26 @@
     var(--st-surface-alt);
 }
 
-.door-art-work { gap: 1rem; }
+.door-art-work { gap: 0; }
 
 .door-art-work > img { width: auto; height: 84px; object-fit: contain; }
 
-.door-art-work > img.door-badge { height: 104px; }
-
-.door-art-work > img.door-badge-lg { height: 136px; }
-
-.door-art-work > img.door-badge-sm { height: 72px; }
-
-.door:hover .door-art-work > img { transform: none; }
+/* Three marks scattered like stickers: different sizes, small tilts, slight overlap */
+.door-art-work > img.door-badge { filter: drop-shadow(0 6px 10px rgba(26, 26, 23, 0.18)); }
+.door-art-work > img.door-badge-1,
+.door:hover .door-art-work > img.door-badge-1 { height: 92px; transform: rotate(-9deg) translateY(14px); z-index: 1; }
+.door-art-work > img.door-badge-2,
+.door:hover .door-art-work > img.door-badge-2 { height: 124px; transform: rotate(5deg) translateY(-10px); margin: 0 -0.25rem 0 0.5rem; z-index: 2; }
+.door-art-work > img.door-badge-3,
+.door:hover .door-art-work > img.door-badge-3 { height: 150px; transform: rotate(-4deg) translateY(8px); z-index: 3; }
 
 .door-body { padding: 1.5rem; }
 
 @media (max-width: 575.98px) {
   .door-art { height: 150px; }
-  .door-art-work > img.door-badge { height: 88px; }
-  .door-art-work > img.door-badge-lg { height: 112px; }
-  .door-art-work > img.door-badge-sm { height: 60px; }
+  .door-art-work > img.door-badge-1, .door:hover .door-art-work > img.door-badge-1 { height: 66px; }
+  .door-art-work > img.door-badge-2, .door:hover .door-art-work > img.door-badge-2 { height: 90px; }
+  .door-art-work > img.door-badge-3, .door:hover .door-art-work > img.door-badge-3 { height: 108px; }
 }
 
 /* ── Home mosaic ────────────────────────────────────────────────────── */
