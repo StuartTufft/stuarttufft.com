@@ -3,34 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" type="image/svg+xml" href="assets/img/badges/Copilot-Studio.svg" />
-  <title>Stuart Tufft: No Nonsense AI.</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <title>Stuart Tufft: small experiments, big ambitions</title>
+  <meta name="description" content="Stuart Tufft makes things with AI and shows how: what worked, what broke and what he would do differently." />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Stuart Tufft: No Nonsense AI." />
-  <meta property="og:description" content="Copilot Studio and agentic AI consultant. Learning in public." />
+  <meta property="og:title" content="Stuart Tufft: small experiments, big ambitions" />
+  <meta property="og:description" content="I make things with AI and show how: what worked, what broke and what I would do differently." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://stuarttufft.com/" />
-  <meta property="og:image" content="https://stuarttufft.com/assets/img/og-default.jpg" />
+  <meta property="og:image" content="https://stuarttufft.com/assets/img/builds/antiphaser-og.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <!-- TODO: replace og-default.jpg with a real 1200x630 OG image -->
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Inter:wght@300;400;500&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet" />
 
   <!-- Bootstrap 5.3.8 CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
 
-  <!-- Bootstrap Icons 1.11.3 -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- Bootstrap Icons 1.13.2 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" />
 
   <!-- Site styles -->
   <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/builds.css" />
 
-  <!-- beehiiv embed -->
-  <script async src="https://subscribe-forms.beehiiv.com/embed.js"></script>
 </head>
 <body>
 
@@ -50,8 +49,8 @@
           <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link" href="writing.html">Writing</a></li>
-          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="now.html">Now</a></li>
+          <li class="nav-item"><a class="nav-link" href="builds.html">Builds</a></li>
+          <li class="nav-item"><a class="nav-link" href="work.html">Work</a></li>
           <li class="nav-item">
             <a class="nav-link" href="https://www.youtube.com/@StuartTufft"
               target="_blank" rel="noopener">
@@ -60,7 +59,7 @@
           </li>
           <li class="nav-item ms-lg-2">
             <a class="nav-link btn btn-accent px-3 py-1 rounded-pill"
-              href="writing.html#newsletter">Follow</a>
+              href="https://www.linkedin.com/in/stuart-tufft/" target="_blank" rel="noopener">Follow</a>
           </li>
           <li class="nav-item ms-1">
             <button class="btn btn-sm border rounded" id="themeToggle"
@@ -74,156 +73,133 @@
     </div>
   </nav>
 
-  <!-- ── Hero ─────────────────────────────────────────────────────── -->
-  <section class="py-5 py-lg-6 min-vh-100 d-flex align-items-center position-relative">
-    <div class="container">
-      <div class="row align-items-center g-5">
+  <!-- ── Hero: headline banner, full width, with room to breathe ──── -->
+  <section class="hero-banner" id="hero">
+    <div class="container position-relative">
+      <!-- Test: a little prompt box that types out the one-line asks behind each build (desktop only) -->
+      <div class="hero-prompt d-none d-xl-block" aria-hidden="true">
+        <div class="hero-prompt-bar"><span></span><span></span><span></span></div>
+        <p class="hero-prompt-label">Every build starts as one sentence</p>
+        <p class="hero-prompt-line"><span id="hero-prompt-text">Make a street that feels lonely at night</span><span class="hero-prompt-caret"></span></p>
+        <span class="hero-prompt-send"><i class="bi bi-arrow-up"></i></span>
+      </div>
+      <p class="section-eyebrow hero-eyebrow reveal">
+        AI consultant &nbsp;·&nbsp; Vibe coder &nbsp;·&nbsp; United Kingdom
+      </p>
+      <h1 class="hero-title reveal d1">
+        <span class="d-block">Small experiments.</span>
+        <em class="d-block">Big ambitions.</em>
+      </h1>
+      <div class="hero-intro reveal d2">
+        <img src="assets/img/stuart.jpg" alt="Stuart Tufft" class="hero-me" />
+        <p class="mb-0">
+          I'm Stuart. I follow my curiosity, build at speed and share what I find,
+          <span class="d-block">because that's how I make sense of things.</span>
+        </p>
+      </div>
+    </div>
+  </section>
 
-        <!-- Text -->
+  <!-- ── Three doors ───────────────────────────────────────────────── -->
+  <section class="doors-section">
+    <div class="container">
+      <div class="row g-3 g-lg-4">
+        <div class="col-md-4">
+          <div class="door position-relative reveal">
+            <div class="door-art">
+              <img src="assets/img/builds/antiphaser-canal.jpg" alt="" />
+            </div>
+            <div class="door-body">
+              <p class="section-eyebrow mb-2">For the curious</p>
+              <h2 class="h4 mb-2">
+                <a href="builds.html" class="text-body text-decoration-none stretched-link">The builds <i class="bi bi-arrow-right ms-1"></i></a>
+              </h2>
+              <p class="text-body-secondary mb-0">Art, a puppy's journal and other experiments, with how each one was made.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="door position-relative reveal d1">
+            <div class="door-art door-art-work">
+              <img src="assets/img/badges/Copilot-Studio.svg" alt="Microsoft Copilot Studio" class="door-badge door-badge-1" />
+              <img src="assets/img/badges/microsoft-certified-expert-badge.svg" alt="Microsoft Certified Expert" class="door-badge door-badge-2" />
+              <img src="assets/img/badges/frontier-transformation-engineer-titan.png" alt="Microsoft Frontier Transformation Engineer, Titan" class="door-badge door-badge-3" />
+            </div>
+            <div class="door-body">
+              <p class="section-eyebrow mb-2">For work</p>
+              <h2 class="h4 mb-2">
+                <a href="work.html" class="text-body text-decoration-none stretched-link">The day job <i class="bi bi-arrow-right ms-1"></i></a>
+              </h2>
+              <p class="text-body-secondary mb-0">Copilot Studio, agents and automations on the Power Platform, and the governance that keeps them safe.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="door position-relative reveal d2">
+            <div class="door-art">
+              <img src="assets/img/builds/annie-peak.jpg" alt="" class="door-art-face" />
+            </div>
+            <div class="door-body">
+              <p class="section-eyebrow mb-2">For the nosy</p>
+              <h2 class="h4 mb-2">
+                <a href="about.html" class="text-body text-decoration-none stretched-link">About me <i class="bi bi-arrow-right ms-1"></i></a>
+              </h2>
+              <p class="text-body-secondary mb-0">Who I am, what I care about and how I work.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Connect: LinkedIn first, YouTube second, two equal cards ──── -->
+  <section class="section-watch connect-band" id="connect">
+    <div class="container">
+      <p class="section-eyebrow mb-3 reveal">Get in touch</p>
+      <h2 class="connect-heading reveal d1">Come and say hello.</h2>
+
+      <div class="row g-3 g-lg-4">
+
+        <!-- LinkedIn -->
         <div class="col-lg-6">
-          <p class="section-eyebrow mb-4 reveal">
-            Copilot Studio &nbsp;·&nbsp; Agentic AI &nbsp;·&nbsp;
-            United Kingdom
-          </p>
-          <h1 class="display-4 fw-light lh-sm mb-4 reveal d1">
-            Navigating AI is overwhelming.<br />
-            My findings <em>will help</em>.
-          </h1>
-          <div class="d-flex align-items-center gap-3 flex-wrap mb-4 reveal d1">
-            <img src="assets/img/badges/Copilot-Studio.svg" alt="Microsoft Copilot Studio" height="32" />
-            <img src="assets/img/badges/microsoft-copilot.svg" alt="Microsoft Copilot" height="32" />
-            <img src="assets/img/badges/microsoft-certified-expert-badge.svg" alt="Microsoft Certified Expert" height="40" />
-          </div>
-          <p class="lead fw-light text-body-secondary mb-5 reveal d2">
-            I work with Copilot Studio and agentic AI in real organisations.
-            I post when I find something worth sharing.
-          </p>
-          <div class="d-flex align-items-center gap-3 flex-wrap reveal d3">
-            <a href="writing.html" class="btn btn-accent rounded-pill px-4 py-2">
-              Read the writing <i class="bi bi-arrow-right ms-1"></i>
-            </a>
-            <a href="about.html" class="btn btn-link text-body-secondary px-0">
-              About Stuart <i class="bi bi-arrow-right ms-1"></i>
-            </a>
-          </div>
-          <div class="d-flex align-items-center gap-2 mt-5 reveal d3">
-            <small class="text-body-secondary me-1">Find me on</small>
-            <a href="https://www.linkedin.com/in/stuart-tufft/"
-              target="_blank" rel="noopener"
-              class="btn btn-sm btn-outline-secondary rounded" aria-label="LinkedIn">
-              <i class="bi bi-linkedin"></i>
-            </a>
-            <a href="https://www.youtube.com/@StuartTufft"
-              target="_blank" rel="noopener"
-              class="btn btn-sm btn-outline-secondary rounded" aria-label="YouTube">
-              <i class="bi bi-youtube"></i>
-            </a>
+          <div class="connect-card position-relative reveal d1">
+            <span class="connect-art">
+              <img src="assets/img/stuart.jpg" alt="" />
+              <i class="bi bi-linkedin connect-mark connect-mark-li" aria-hidden="true"></i>
+            </span>
+            <div class="connect-body">
+              <p class="connect-label">LinkedIn</p>
+              <h3 class="connect-name">Stuart Tufft</h3>
+              <p class="connect-role">Lead AI Business Solutions Consultant</p>
+              <p class="connect-text">Copilot Studio Agents, Apps and Automations across the Microsoft stack with specialist governance.</p>
+              <a href="https://www.linkedin.com/in/stuart-tufft/" target="_blank" rel="noopener"
+                class="btn btn-accent rounded-pill px-4 stretched-link">
+                Connect with me <i class="bi bi-arrow-right ms-1"></i>
+              </a>
+            </div>
           </div>
         </div>
 
-        <!-- Headshot -->
-        <div class="col-lg-5 offset-lg-1 d-none d-lg-flex justify-content-center reveal d2">
-          <div class="hero-img-wrap">
-            <img src="assets/img/stuart.jpg" alt="Stuart Tufft" />
-            <div class="hero-img-accent"></div>
+        <!-- YouTube. TODO: swap the play tile for a real video once the first one is public -->
+        <div class="col-lg-6">
+          <div class="connect-card position-relative reveal d2">
+            <span class="connect-art connect-art-yt">
+              <i class="bi bi-play-fill" aria-hidden="true"></i>
+            </span>
+            <div class="connect-body">
+              <p class="connect-label">YouTube</p>
+              <h3 class="connect-name">Watch my experiments</h3>
+              <p class="connect-role">@StuartTufft</p>
+              <p class="connect-text">Follow my curiosity with me: short videos of each build as it happens.</p>
+              <a href="https://www.youtube.com/@StuartTufft" target="_blank" rel="noopener"
+                class="btn btn-connect-ghost rounded-pill px-4 stretched-link">
+                Open the channel <i class="bi bi-arrow-right ms-1"></i>
+              </a>
+            </div>
           </div>
         </div>
 
-      </div>
-    </div>
-
-    <!-- Scroll hint -->
-    <div class="scroll-hint d-none d-md-block" aria-hidden="true">
-      <i class="bi bi-chevron-down fs-5"></i>
-    </div>
-  </section>
-
-  <!-- ── Latest Writing ────────────────────────────────────────────── -->
-  <section class="py-5 py-lg-6 section-alt">
-    <div class="container">
-      <div class="d-flex justify-content-between align-items-end mb-4">
-        <div>
-          <p class="section-eyebrow mb-1 reveal">From the field</p>
-          <h2 class="h3 mb-0 reveal d1">Latest writing</h2>
-        </div>
-        <a href="writing.html" class="text-body-secondary text-decoration-none small reveal d1">
-          See all <i class="bi bi-arrow-right ms-1"></i>
-        </a>
-      </div>
-
-      <div class="row g-3" id="home-post-list">
-        <!-- Injected by JS - static fallback below is shown if JS fails -->
-        <noscript>
-          <div class="col-md-4">
-            <article class="post-card card border-0 h-100">
-              <div class="card-body p-4">
-                <div class="mb-2">
-                  <span class="badge rounded-pill bg-secondary me-1">WorkIQ</span>
-                  <span class="badge rounded-pill bg-secondary me-1">Copilot Studio</span>
-                </div>
-                <h3 class="h6 mb-2">
-                  <a href="writing/workiq-explained.html" class="text-body text-decoration-none stretched-link">
-                    What is WorkIQ?
-                  </a>
-                </h3>
-                <p class="text-body-secondary small mb-0">Microsoft repackaged something you already had and called it WorkIQ. Here is what it actually is, how the governance chain works, and what to check before deploying it.</p>
-              </div>
-            </article>
-          </div>
-        </noscript>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── Watch ─────────────────────────────────────────────────────── -->
-  <section class="py-5 py-lg-6 section-watch">
-    <div class="container">
-      <div class="row align-items-center g-5">
-
-        <!-- Text -->
-        <div class="col-lg-5">
-          <p class="section-eyebrow mb-3 reveal">YouTube</p>
-          <h2 class="h2 fw-light mb-3 reveal d1">Watch the work.</h2>
-          <p class="reveal d2" style="color:var(--st-text-mid);">
-            Copilot Studio walkthroughs, agent build gotchas, and real-world delivery
-            breakdowns.
-          </p>
-          <a href="https://www.youtube.com/@StuartTufft"
-            target="_blank" rel="noopener"
-            class="btn btn-accent rounded-pill px-4 mt-2 reveal d3">
-            Open the channel <i class="bi bi-youtube ms-1"></i>
-          </a>
-        </div>
-
-        <!-- Video embed -->
-        <div class="col-lg-6 offset-lg-1 reveal d2" id="yt-embed-wrap">
-          <!-- Injected by JS depending on FEATURED_VIDEO_ID -->
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ── Newsletter CTA ────────────────────────────────────────────── -->
-  <section class="py-5">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-8 mx-auto">
-          <div class="newsletter-card reveal">
-            <p class="section-eyebrow mb-2">Stay in the loop</p>
-            <h2 class="h4 mb-2">Worth your inbox.</h2>
-            <p class="mb-4">
-              Join my newsletter where I share what's working, what isn't, and what I'm learning as a Consultant.
-            </p>
-            <iframe
-              src="https://subscribe-forms.beehiiv.com/2f583995-5d62-4840-92ea-6232dabb354f"
-              class="beehiiv-embed"
-              data-test-id="beehiiv-embed"
-              frameborder="0"
-              scrolling="no"
-              style="width:100%; height:434px; margin:0; border-radius:10px !important; background-color:transparent; box-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); max-width:100%;"></iframe>
-          </div>
-        </div>
       </div>
     </div>
   </section>
@@ -237,8 +213,8 @@
         <div class="col-md-4">
           <div class="fw-semibold mb-2">Stuart Tufft</div>
           <p class="small text-body-secondary">
-            AI and Copilot consultant.<br />
-            Writing about what actually works.
+            Curious by default.<br />
+            Building at speed, sharing as I go.
           </p>
           <div class="d-flex gap-2 mt-3">
             <a href="https://www.linkedin.com/in/stuart-tufft/"
@@ -259,7 +235,8 @@
           <div class="section-eyebrow mb-3">Content</div>
           <ul class="list-unstyled small">
             <li class="mb-2"><a href="writing.html" class="text-body-secondary text-decoration-none">Writing</a></li>
-            <li class="mb-2"><a href="projects.html" class="text-body-secondary text-decoration-none">Projects</a></li>
+            <li class="mb-2"><a href="builds.html" class="text-body-secondary text-decoration-none">Builds</a></li>
+            <li class="mb-2"><a href="work.html" class="text-body-secondary text-decoration-none">Work</a></li>
             <li class="mb-2">
               <a href="https://www.youtube.com/@StuartTufft"
                 target="_blank" rel="noopener"
@@ -286,19 +263,18 @@
                 target="_blank" rel="noopener"
                 class="text-body-secondary text-decoration-none">LinkedIn</a>
             </li>
-            <li class="mb-2">
-              <a href="writing.html#newsletter"
-                class="text-body-secondary text-decoration-none">Newsletter</a>
-            </li>
           </ul>
         </div>
       </div>
 
       <!-- Tech badge strip -->
       <div class="d-flex flex-wrap gap-3 align-items-center mb-4 pt-2 border-top">
+        <small class="text-body-secondary">Cooked with</small>
         <img src="assets/img/badges/Copilot-Studio.svg" alt="Microsoft Copilot Studio" height="36" />
         <img src="assets/img/badges/microsoft-copilot.svg" alt="Microsoft Copilot" height="36" />
         <img src="assets/img/badges/microsoft-certified-expert-badge.svg" alt="Microsoft Certified Expert" height="48" />
+        <i class="bi bi-claude armed-icon armed-icon-claude" role="img" aria-label="Claude"></i>
+        <i class="bi bi-openai armed-icon" role="img" aria-label="ChatGPT"></i>
       </div>
 
       <div class="d-flex justify-content-between align-items-center
@@ -311,101 +287,31 @@
     </div>
   </footer>
 
+  <script>
+    // Hero prompt box: types out the one-line asks behind the builds
+    (function () {
+      var el = document.getElementById('hero-prompt-text');
+      if (!el || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var lines = [
+        'Make a street that feels lonely at night',
+        'Turn my voice notes into a puppy journal',
+        'Knock a domino over for every week I show up',
+        'Teach an AI how my brain likes to work'
+      ];
+      var i = 0, n = lines[0].length, dir = -1, wait = 28;
+      setInterval(function () {
+        if (wait > 0) { wait--; return; }
+        n += dir;
+        el.textContent = lines[i].slice(0, n);
+        if (n === 0) { i = (i + 1) % lines.length; dir = 1; wait = 6; }
+        else if (n === lines[i].length) { dir = -1; wait = 34; }
+      }, 55);
+    })();
+  </script>
+
   <!-- Bootstrap JS bundle -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
   <!-- Site JS -->
   <script src="assets/js/main.js"></script>
-
-  <script>
-    // ── TODO: Set FEATURED_VIDEO_ID to a real YouTube video ID (11 chars) ──
-    // Example: 'dQw4w9WgXcQ' - find it in the URL: youtube.com/watch?v=XXXXXXXXXXX
-    var FEATURED_VIDEO_ID = null;
-
-    // ── YouTube embed ─────────────────────────────────────────────────
-    var ytWrap = document.getElementById('yt-embed-wrap');
-
-    if (FEATURED_VIDEO_ID) {
-      ytWrap.innerHTML =
-        '<div class="video-wrap">' +
-          '<iframe src="https://www.youtube.com/embed/' + FEATURED_VIDEO_ID +
-            '?rel=0&modestbranding=1" ' +
-            'title="Stuart Tufft: YouTube" ' +
-            'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" ' +
-            'allowfullscreen></iframe>' +
-        '</div>';
-    } else {
-      // Placeholder - links to the channel until a video ID is set
-      ytWrap.innerHTML =
-        '<a href="https://www.youtube.com/@StuartTufft" target="_blank" rel="noopener" ' +
-          'class="yt-placeholder" aria-label="Visit Stuart Tufft on YouTube">' +
-          '<div class="yt-play-btn">' +
-            '<i class="bi bi-play-fill text-white fs-3"></i>' +
-          '</div>' +
-          '<span class="text-white fw-semibold mb-1">@StuartTufft</span>' +
-          '<span class="small" style="color:rgba(255,255,255,0.55);">Watch on YouTube</span>' +
-        '</a>';
-    }
-
-    // ── Latest posts ──────────────────────────────────────────────────
-    function formatDate(d) {
-      if (!d) return '';
-      return new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
-    }
-
-    function renderHomePosts(posts) {
-      var list = document.getElementById('home-post-list');
-      var shown = posts.slice(0, 3);
-      list.innerHTML = shown.map(function (p) {
-        var tags = (p.tags || []).map(function (t) {
-          return '<span class="badge rounded-pill bg-secondary me-1">' + t + '</span>';
-        }).join('');
-        return (
-          '<div class="col-md-4">' +
-            '<article class="post-card card border-0 h-100 reveal">' +
-              '<div class="card-body p-4">' +
-                '<div class="d-flex justify-content-between align-items-start mb-3">' +
-                  '<div class="d-flex gap-1 flex-wrap">' + tags + '</div>' +
-                  '<small class="text-body-secondary text-nowrap ms-2">' + p.readtime + ' min</small>' +
-                '</div>' +
-                '<h3 class="h6 fw-semibold mb-2 lh-sm">' +
-                  '<a href="writing/' + p.slug + '.html" ' +
-                     'class="text-body text-decoration-none stretched-link">' + p.title + '</a>' +
-                '</h3>' +
-                '<p class="text-body-secondary small mb-0">' + p.excerpt + '</p>' +
-              '</div>' +
-              '<div class="card-footer bg-transparent border-top-0 px-4 pb-3 pt-0">' +
-                '<small class="text-body-secondary">' + formatDate(p.date) + '</small>' +
-              '</div>' +
-            '</article>' +
-          '</div>'
-        );
-      }).join('');
-
-      // Trigger reveal for freshly rendered cards
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) {
-          if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
-        });
-      }, { threshold: 0.1 });
-      list.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
-    }
-
-    document.addEventListener('DOMContentLoaded', function () {
-      fetch('writing-index.json')
-        .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
-        .then(renderHomePosts)
-        .catch(function () {
-          // Static fallback - matches writing-index.json. Update when new posts are added.
-          renderHomePosts([{
-            slug: 'workiq-explained',
-            title: 'What is WorkIQ?',
-            date: '2026-03-19',
-            tags: ['WorkIQ', 'Microsoft 365', 'Copilot Studio', 'Governance'],
-            excerpt: 'Microsoft repackaged something you already had and called it WorkIQ. Here is what it actually is, how the governance chain works, and what to check before deploying it.',
-            readtime: 8
-          }]);
-        });
-    });
-  </script>
 </body>
 </html>

@@ -1,0 +1,522 @@
+/* =====================================================================
+   stuarttufft.com — builds.css
+   Per-build themes, the home mosaic, build cards and build pages.
+
+   HOW THEMES WORK
+   The homepage and the Builds page always stay in the main site's fonts
+   and colours. A build only takes on its own branding inside its own page:
+   <body class="build-page" data-build="slug"> switches the --b-* tokens
+   below for the whole page.
+   To add a build: copy one block below and change the six colours.
+   ===================================================================== */
+
+/* ── Default (site colours) ─────────────────────────────────────────── */
+:root,
+[data-build] {
+  --b-bg:      var(--st-surface);
+  --b-surface: var(--st-surface-alt);
+  --b-text:    var(--st-text);
+  --b-mid:     var(--st-text-mid);
+  --b-accent:  var(--st-accent);
+  --b-border:  var(--st-border);
+  --b-on-accent: #1A1A17;
+  --b-display: 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+/* ── Antiphaser: sodium streetlight on wet brick ────────────────────── */
+.build-page[data-build="antiphaser"] {
+  --b-bg:      #120E0A;
+  --b-surface: #1D160F;
+  --b-text:    #F3E7D6;
+  --b-mid:     #B7A187;
+  --b-accent:  #E8912D;
+  --b-border:  #3B2C1C;
+  --b-on-accent: #120E0A;
+  --b-display: 'Barlow Condensed', 'Roboto', sans-serif;
+}
+
+/* ── Annie and Claude: cream paper, moss, her pink bow ──────────────── */
+.build-page[data-build="annie"] {
+  --b-bg:      #F4F3E7;
+  --b-surface: #FBFAF1;
+  --b-text:    #3D4032;
+  --b-mid:     #767A68;
+  --b-accent:  #4C7A50;
+  --b-border:  #DDDCC8;
+  --b-on-accent: #FBFAF1;
+}
+
+/* ── Goal Dominoes: white, black, orange-red ────────────────────────── */
+.build-page[data-build="dominoes"] {
+  --b-bg:      #FFFFFF;
+  --b-surface: #F6F3F1;
+  --b-text:    #151312;
+  --b-mid:     #6B6461;
+  --b-accent:  #D93A10;
+  --b-border:  #E4DFDC;
+  --b-on-accent: #FFFFFF;
+}
+
+/* ── Cosy lofi: dusk window light (placeholder until Stuart picks stills) */
+.build-page[data-build="lofi"] {
+  --b-bg:      #2A2238;
+  --b-surface: #352B47;
+  --b-text:    #F6EBDD;
+  --b-mid:     #BBAFC9;
+  --b-accent:  #F2B880;
+  --b-border:  #4A3D61;
+  --b-on-accent: #2A2238;
+}
+
+/* ── Teaching Claude how I work: ink and paper ──────────────────────── */
+.build-page[data-build="skills"] {
+  --b-bg:      #1A1A17;
+  --b-surface: #26261F;
+  --b-text:    #F0EDE6;
+  --b-mid:     #AEADA4;
+  --b-accent:  #A8E63D;
+  --b-border:  #3A392E;
+  --b-on-accent: #1A1A17;
+}
+
+/* ── Home hero ──────────────────────────────────────────────────────── */
+/* Balance the headline so it never leaves one word alone on a line */
+.hero-title { text-wrap: balance; }
+
+.hero-me {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--st-accent);
+  flex-shrink: 0;
+}
+
+/* ── Home doors: the two ways into the site ─────────────────────── */
+.door {
+  height: 100%;
+  background: var(--st-surface);
+  border: 1px solid var(--st-border);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.door:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.door-art {
+  height: 220px;
+  display: flex;
+  background: var(--st-surface-alt);
+}
+
+.door-art > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.door:hover .door-art > img { transform: scale(1.04); }
+
+/* Keep a face in frame when the picture is cropped short */
+.door-art > img.door-art-face { object-position: center 22%; }
+
+.door-art-work {
+  align-items: center;
+  justify-content: center;
+  /* Deep teal panel (Stuart's pick), echoing the Frontier badge, so the
+     middle door stands apart from the two photo doors either side */
+  background:
+    radial-gradient(circle at 80% 10%, rgba(94, 214, 190, 0.35), transparent 55%),
+    linear-gradient(150deg, #0F2B3A, #143F4A 60%, #1B5A58);
+}
+
+.door-art-work { gap: 0; }
+
+.door-art-work > img { width: auto; height: 84px; object-fit: contain; }
+
+/* Three marks scattered like stickers: different sizes, small tilts, slight overlap */
+.door-art-work > img.door-badge { filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.45)); }
+.door-art-work > img.door-badge-1,
+.door:hover .door-art-work > img.door-badge-1 { height: 92px; transform: rotate(-9deg) translateY(14px); z-index: 1; }
+.door-art-work > img.door-badge-2,
+.door:hover .door-art-work > img.door-badge-2 { height: 124px; transform: rotate(5deg) translateY(-10px); margin: 0 -0.25rem 0 0.5rem; z-index: 2; }
+.door-art-work > img.door-badge-3,
+.door:hover .door-art-work > img.door-badge-3 { height: 150px; transform: rotate(-4deg) translateY(8px); z-index: 3; }
+
+.door-body { padding: 1.5rem; }
+
+@media (max-width: 575.98px) {
+  .door-art { height: 150px; }
+  .door-art-work > img.door-badge-1, .door:hover .door-art-work > img.door-badge-1 { height: 66px; }
+  .door-art-work > img.door-badge-2, .door:hover .door-art-work > img.door-badge-2 { height: 90px; }
+  .door-art-work > img.door-badge-3, .door:hover .door-art-work > img.door-badge-3 { height: 108px; }
+}
+
+/* ── Home mosaic ────────────────────────────────────────────────────── */
+.mosaic {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-auto-rows: 84px;
+  gap: 12px;
+}
+
+.tile {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 14px;
+  background-color: var(--b-bg);
+  color: var(--b-text);
+  border: 1px solid var(--b-border);
+  text-decoration: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.tile:hover,
+.tile:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0 0 0 2px var(--b-accent), 0 14px 32px rgba(0, 0, 0, 0.22);
+  color: var(--b-text);
+}
+
+.tile:hover img { transform: scale(1.05); }
+
+.tile-label {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 1.6rem 0.9rem 0.7rem;
+  font-family: var(--b-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #fff;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0));
+}
+
+.tile-label .tile-dot,
+.build-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--b-accent);
+  margin-right: 0.45rem;
+}
+
+/* Tiles without a photo draw their own picture */
+.tile-plain .tile-label {
+  background: none;
+  color: var(--b-text);
+}
+
+/* Mosaic layout: two tall tiles side by side */
+.tile-a { grid-column: 1 / span 3; grid-row: 1 / span 5; }
+.tile-b { grid-column: 4 / span 3; grid-row: 1 / span 5; }
+
+@media (max-width: 575.98px) {
+  .mosaic { grid-auto-rows: 60px; gap: 8px; }
+}
+
+/* Dominoes drawn in CSS (no screenshot: the real page holds private goals) */
+.domino-art {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 9%;
+  padding: 0 16% 2.6rem;
+}
+
+.domino-art i {
+  flex: 1;
+  max-width: 26px;
+  aspect-ratio: 1 / 2.1;
+  border: 3px solid var(--b-text);
+  border-radius: 5px;
+  position: relative;
+  transform-origin: 100% 100%;
+}
+
+.domino-art i::after {
+  content: '';
+  position: absolute;
+  left: 14%;
+  right: 14%;
+  top: 50%;
+  height: 3px;
+  margin-top: -1.5px;
+  background: currentColor;
+}
+
+/* Fallen dominoes lean on the next one along, like a run mid-topple */
+.domino-art i.down {
+  transform: rotate(24deg);
+  background-color: var(--b-accent);
+  border-color: var(--b-accent);
+  color: var(--b-on-accent);
+}
+
+.domino-art i.down:first-child { transform: rotate(34deg); }
+
+/* Soft glow art for builds with no still yet */
+.glow-art {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 72% 28%, var(--st-accent-tint), transparent 55%),
+    var(--b-surface);
+}
+
+/* ── Build cards ────────────────────────────────────────────────────── */
+.build-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 14px;
+  background-color: var(--b-bg);
+  color: var(--b-text);
+  border: 1px solid var(--b-border);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.build-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 0 2px var(--b-accent), 0 14px 32px rgba(0, 0, 0, 0.18);
+}
+
+.build-card-media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: var(--b-surface);
+}
+
+.build-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.build-card-body { padding: 1.25rem 1.35rem 1.4rem; }
+
+.build-card h2,
+.build-card h3 {
+  font-family: var(--b-display);
+  color: var(--b-text);
+}
+
+.build-card p { color: var(--b-mid); }
+
+.build-card a.stretched-link {
+  color: var(--b-text);
+  text-decoration: none;
+}
+
+.build-kicker {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--b-mid);
+}
+
+.build-soon {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--b-mid);
+  border: 1px solid var(--b-border);
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+}
+
+/* ── Build page (the whole page takes the build's colours) ──────────── */
+body.build-page {
+  background-color: var(--b-bg);
+  color: var(--b-text);
+  --bs-body-bg: var(--b-bg);
+  --bs-body-color: var(--b-text);
+  --bs-border-color: var(--b-border);
+}
+
+.build-bar {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1.25rem;
+  background-color: color-mix(in srgb, var(--b-bg) 88%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--b-border);
+  font-size: 0.9rem;
+}
+
+.build-bar a {
+  color: var(--b-text);
+  text-decoration: none;
+}
+
+.build-bar a:hover { color: var(--b-accent); }
+
+.build-hero {
+  position: relative;
+  min-height: 82vh;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.build-hero > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.build-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, var(--b-bg) 4%, transparent 62%);
+}
+
+.build-hero-text {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: 3rem 0 2.5rem;
+}
+
+.build-title {
+  font-family: var(--b-display);
+  font-weight: 700;
+  font-size: clamp(3rem, 11vw, 7rem);
+  line-height: 0.92;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: var(--b-text);
+  margin: 0 0 0.75rem;
+}
+
+.build-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--b-accent);
+}
+
+.build-page .lead { color: var(--b-mid); }
+
+.build-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.6rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.build-facts li {
+  font-size: 0.8rem;
+  color: var(--b-mid);
+  border: 1px solid var(--b-border);
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+}
+
+.build-step {
+  border-top: 1px solid var(--b-border);
+  padding: 2.25rem 0;
+}
+
+.build-step h2 {
+  font-family: var(--b-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--b-accent);
+  margin-bottom: 1rem;
+}
+
+.build-step p {
+  font-size: 1.08rem;
+  line-height: 1.75;
+  color: var(--b-text);
+  margin-bottom: 1rem;
+}
+
+.build-step p:last-child { margin-bottom: 0; }
+
+.build-step .build-note { color: var(--b-mid); font-size: 0.95rem; }
+
+.build-figure {
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--b-border);
+}
+
+.build-figure img { width: 100%; display: block; }
+
+.build-work {
+  background-color: var(--b-surface);
+  border: 1px solid var(--b-border);
+  border-left: 4px solid var(--b-accent);
+  border-radius: 12px;
+  padding: 1.5rem 1.6rem;
+}
+
+.btn-build {
+  background-color: var(--b-accent);
+  color: var(--b-on-accent);
+  border: none;
+  font-weight: 500;
+  transition: transform 0.15s, filter 0.15s;
+}
+
+.btn-build:hover,
+.btn-build:focus {
+  color: var(--b-on-accent);
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+/* Step back out: the strip at the foot returns to the site's own colours */
+.build-exit {
+  background-color: #F7F5F0;
+  color: #1A1A17;
+  padding: 2.5rem 0;
+}
+
+.build-exit a { color: #1A1A17; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tile, .tile img, .build-card { transition: none; }
+}
