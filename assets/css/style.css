@@ -564,8 +564,8 @@ h1 em, h2 em, h3 em,
   display: flex;
   align-items: center;
   gap: 1rem;
-  max-width: 38rem;
-  font-size: 1.25rem;
+  max-width: 48rem;
+  font-size: 1.2rem;
   font-weight: 300;
   line-height: 1.5;
   color: var(--st-text-mid);
