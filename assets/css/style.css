@@ -1190,3 +1190,12 @@ footer .d-flex > :nth-child(even of img, .armed-icon) { rotate: 3deg; }
   align-items: baseline !important;
 }
 #mainNav .navbar-brand .nav-logo-dot { width: 7px; height: 7px; }
+
+/* Prompt box dots: one per prompt. The one for the prompt on screen lights up in its own colour */
+.hero-prompt-bar span,
+.hero-prompt-bar span:first-child { width: 11px; height: 11px; background: var(--st-border); transition: background-color 0.3s, scale 0.3s, box-shadow 0.3s; }
+.hero-prompt-bar span.on { scale: 1.15; }
+.hero-prompt-bar span:nth-child(1).on { background: #A8E63D; box-shadow: 0 0 0 4px rgba(168, 230, 61, 0.25); }
+.hero-prompt-bar span:nth-child(2).on { background: #2FB5A0; box-shadow: 0 0 0 4px rgba(47, 181, 160, 0.25); }
+.hero-prompt-bar span:nth-child(3).on { background: #7C5CD6; box-shadow: 0 0 0 4px rgba(124, 92, 214, 0.25); }
+.hero-intro-name { font-weight: 600; color: var(--st-text); }
