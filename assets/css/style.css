@@ -306,7 +306,7 @@ h1 em, h2 em, h3 em,
 
 .stat-card .stat-value {
   font-family: 'Roboto', sans-serif;
-  font-size: 2rem;
+  font-size: clamp(1.25rem, 5.6vw, 2rem);
   font-weight: 700;
   color: var(--st-text);
   line-height: 1;
@@ -642,15 +642,7 @@ h1 em, h2 em, h3 em,
 
 .connect-mark-li { background-color: #0A66C2; }
 
-.connect-art-yt {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 24px;
-  background-color: #FF0000;
-  color: #fff;
-  font-size: 3.5rem;
-}
+.connect-mark-yt { background-color: #FF0000; }
 
 .connect-body { min-width: 0; }
 
@@ -702,7 +694,6 @@ h1 em, h2 em, h3 em,
 @media (max-width: 575.98px) {
   .connect-card { flex-direction: column; align-items: flex-start; padding: 1.5rem; }
   .connect-art { width: 88px; height: 88px; }
-  .connect-art-yt { font-size: 2.75rem; border-radius: 20px; }
 }
 
 /* ── Scroll-down indicator ───────────────────────────────────────────── */
@@ -815,3 +806,288 @@ h1 em, h2 em, h3 em,
 }
 
 .armed-icon-claude { color: #D97757; }
+
+/* ── About page ─────────────────────────────────────────────────────── */
+.about-intro { padding: 3.5rem 0 4rem; }
+
+@media (min-width: 992px) {
+  .about-intro { padding: 6rem 0 7rem; }
+}
+
+.about-sub {
+  font-size: 1.35rem;
+  font-weight: 300;
+  color: var(--st-accent-dark);
+  margin-bottom: 1.5rem;
+}
+
+.about-intro p:not(.about-sub) {
+  max-width: 36rem;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--st-text-mid);
+}
+
+/* Photo as a tilted print */
+.about-photo {
+  width: 12rem;
+  margin: 0 0 1rem;
+  padding: 0.6rem 0.6rem 0;
+  background: var(--st-surface);
+  border: 1px solid var(--st-border);
+  border-radius: 14px;
+  /* "rotate", not "transform": the scroll reveal resets transform */
+  rotate: 2.5deg;
+  box-shadow:
+    0 1px 2px rgba(26, 26, 23, 0.06),
+    0 18px 40px -12px rgba(26, 26, 23, 0.22),
+    0 0 0 6px var(--st-accent-tint);
+}
+
+.about-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.about-photo figcaption {
+  padding: 0.55rem 0.25rem 0.65rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--st-text-light);
+}
+
+@media (min-width: 992px) {
+  .about-photo { width: 100%; max-width: 21rem; margin: 0; }
+}
+
+/* What I do: six lines with icons */
+.does-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.1rem;
+}
+
+.does-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.does-list i {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 12px;
+  background: var(--st-accent);
+  color: #1A1A17;
+  font-size: 1.15rem;
+}
+
+.does-list strong {
+  display: block;
+  font-weight: 500;
+  color: var(--st-text);
+}
+
+.does-list span {
+  display: block;
+  font-size: 0.95rem;
+  color: var(--st-text-mid);
+}
+
+/* Stats with a colour each */
+/* Stat tiles: filled gradients, all the same size, big icon bleeding off the corner */
+.stat-card[class*="stat-card-"] {
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  min-height: 11rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.5rem;
+  border: 0;
+  border-radius: 18px;
+  color: #fff;
+  background: var(--stat-bg);
+  box-shadow: 0 14px 30px -16px rgba(26, 26, 23, 0.45);
+}
+.stat-card[class*="stat-card-"] .stat-icon {
+  position: absolute;
+  top: -0.6rem;
+  right: -0.4rem;
+  font-size: 6.5rem;
+  line-height: 1;
+  opacity: 0.22;
+  rotate: -12deg;
+  color: inherit;
+}
+.stat-card[class*="stat-card-"] .stat-value {
+  position: relative;
+  font-size: clamp(1.9rem, 6.5vw, 3rem);
+  color: inherit;
+}
+.stat-card[class*="stat-card-"] .stat-label {
+  position: relative;
+  color: inherit;
+  opacity: 0.9;
+  font-weight: 500;
+}
+.stat-card-lime   { --stat-bg: linear-gradient(140deg, #C6F56B, #A8E63D 55%, #7CB82C); color: #1A1A17 !important; }
+.stat-card-teal   { --stat-bg: radial-gradient(circle at 85% 10%, rgba(94,214,190,.45), transparent 55%), linear-gradient(150deg, #0F2B3A, #1B5A58); }
+.stat-card-red    { --stat-bg: linear-gradient(140deg, #FF8A5B, #E0322B 60%, #B81F3C); }
+.stat-card-violet { --stat-bg: linear-gradient(140deg, #A891F0, #7C5CD6 55%, #4B35A8); }
+
+@media (min-width: 992px) {
+  /* sit the photo up against the text, not out at the page edge */
+  .about-intro .about-photo { margin-left: auto; margin-right: 0.5rem; }
+}
+
+.about-section { padding: 0 0 4rem; }
+
+@media (min-width: 992px) {
+  .about-section { padding-bottom: 7rem; }
+}
+
+.about-heading {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 300;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  margin-left: -0.045em;
+  margin-bottom: 1.5rem;
+}
+
+.value-card {
+  height: 100%;
+  padding: 1.75rem;
+  background: var(--st-surface);
+  border: 1px solid var(--st-border);
+  border-radius: 14px;
+}
+
+/* Value stickers: solid, chunky and a bit wonky, like the day job door stickers */
+.value-card { position: relative; }
+.value-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4.25rem;
+  height: 4.25rem;
+  margin: -3.9rem 0 1.1rem -0.35rem;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  font-size: 1.9rem;
+  color: #fff;
+  box-shadow: 0 8px 18px rgba(26,26,23,0.18);
+  transform: rotate(-8deg);
+}
+.value-icon-lime   { background: #A8E63D; color: #1A1A17; }
+.value-icon-teal   { background: #1B5A58; }
+.value-icon-red    { background: #E05242; }
+.value-icon-violet { background: #7C5CD6; }
+.value-icon-amber  { background: #F5B731; color: #1A1A17; }
+.value-icon-ink    { background: #1A1A17; color: #A8E63D; }
+.value-icon-s2 { border-radius: 1.15rem; transform: rotate(7deg) scale(0.94); }
+.value-icon-s3 { border-radius: 58% 42% 50% 50% / 48% 55% 45% 52%; transform: rotate(-4deg) scale(1.08); }
+.value-icon-s4 { border-radius: 1.15rem; transform: rotate(-11deg); }
+.value-icon-s5 { transform: rotate(9deg) scale(1.06); }
+.value-icon-s6 { border-radius: 45% 55% 52% 48% / 55% 45% 55% 45%; transform: rotate(12deg); }
+[data-bs-theme="dark"] .value-icon { border-color: var(--st-surface); }
+.about-values-row { --bs-gutter-y: 3.25rem; padding-top: 1.75rem; }
+
+/* Record: the same deep teal as the day job door on the homepage */
+.record {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem 1.5rem;
+  border-radius: 20px;
+  color: #F7F5F0;
+  background:
+    radial-gradient(circle at 85% 0%, rgba(94, 214, 190, 0.35), transparent 50%),
+    linear-gradient(150deg, #0F2B3A, #143F4A 60%, #1B5A58);
+}
+
+.record-stickers {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+
+.record-sticker { filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.45)); }
+.record-sticker-1 { height: 120px; transform: rotate(-7deg) translateY(-8px); }
+.record-sticker-2 { height: 168px; margin-left: -0.5rem; transform: rotate(5deg) translateY(10px); }
+
+.record-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #8FE3D0;
+  margin-bottom: 0.75rem;
+}
+
+.record-heading {
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  font-weight: 300;
+  line-height: 1.1;
+  color: #F7F5F0;
+  margin-bottom: 1.75rem;
+}
+
+.record-list { margin-bottom: 1.75rem; }
+
+.record-list > div {
+  padding: 0.9rem 0;
+  border-top: 1px solid rgba(247, 245, 240, 0.16);
+}
+
+.record-list dt {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(247, 245, 240, 0.6);
+  margin-bottom: 0.35rem;
+}
+
+.record-list dd {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0;
+  padding: 0.15rem 0;
+}
+
+.record-list dd span {
+  flex: 0 0 auto;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  color: rgba(247, 245, 240, 0.6);
+}
+
+@media (min-width: 992px) {
+  .record {
+    flex-direction: row;
+    align-items: center;
+    gap: 4rem;
+    padding: 4rem;
+  }
+  .record-stickers { width: 34%; }
+  .record-sticker-1 { height: 170px; }
+  .record-sticker-2 { height: 240px; }
+  .record-body { flex: 1 1 auto; }
+}
