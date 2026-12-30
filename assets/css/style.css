@@ -957,26 +957,35 @@ h1 em, h2 em, h3 em,
   border-radius: 14px;
 }
 
+/* Value stickers: solid, chunky and a bit wonky, like the day job door stickers */
+.value-card { position: relative; }
 .value-icon {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 2.75rem;
-  height: 2.75rem;
-  margin-bottom: 1.25rem;
-  border-radius: 0.85rem;
-  font-size: 1.3rem;
-  transform: rotate(-4deg);
+  width: 4.25rem;
+  height: 4.25rem;
+  margin: -3.9rem 0 1.1rem -0.35rem;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  font-size: 1.9rem;
+  color: #fff;
+  box-shadow: 0 8px 18px rgba(26,26,23,0.18);
+  transform: rotate(-8deg);
 }
-.value-icon-lime   { background: rgba(168,230,61,0.22); color: #4F7A12; }
-.value-icon-teal   { background: rgba(27,90,88,0.14);  color: #1B5A58; }
-.value-icon-red    { background: rgba(224,82,66,0.14);  color: #C2412F; }
-.value-icon-violet { background: rgba(124,92,214,0.14); color: #6A4BC4; }
-[data-bs-theme="dark"] .value-icon-lime   { color: #C2EF6A; }
-[data-bs-theme="dark"] .value-icon-teal   { background: rgba(94,214,190,0.16); color: #5ED6BE; }
-[data-bs-theme="dark"] .value-icon-red    { color: #F08A7C; }
-[data-bs-theme="dark"] .value-icon-violet { color: #A994F0; }
-.col-md-6:nth-child(even) .value-icon { transform: rotate(5deg); }
+.value-icon-lime   { background: #A8E63D; color: #1A1A17; }
+.value-icon-teal   { background: #1B5A58; }
+.value-icon-red    { background: #E05242; }
+.value-icon-violet { background: #7C5CD6; }
+.value-icon-amber  { background: #F5B731; color: #1A1A17; }
+.value-icon-ink    { background: #1A1A17; color: #A8E63D; }
+.value-icon-s2 { border-radius: 1.15rem; transform: rotate(7deg) scale(0.94); }
+.value-icon-s3 { border-radius: 58% 42% 50% 50% / 48% 55% 45% 52%; transform: rotate(-4deg) scale(1.08); }
+.value-icon-s4 { border-radius: 1.15rem; transform: rotate(-11deg); }
+.value-icon-s5 { transform: rotate(9deg) scale(1.06); }
+.value-icon-s6 { border-radius: 45% 55% 52% 48% / 55% 45% 55% 45%; transform: rotate(12deg); }
+[data-bs-theme="dark"] .value-icon { border-color: var(--st-surface); }
+.about-values-row { --bs-gutter-y: 3.25rem; padding-top: 1.75rem; }
 
 /* Record: the same deep teal as the day job door on the homepage */
 .record {
