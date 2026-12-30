@@ -76,59 +76,79 @@
 
   <main>
 
-    <!-- ── Hero: who I am, big and first ─────────────────────────────── -->
-    <section class="hero-banner about-hero">
-      <div class="container position-relative">
-        <!-- Photo as a tilted print (sits right on desktop, above the text on phones) -->
-        <figure class="about-photo reveal d2">
-          <img src="assets/img/stuart.jpg" alt="Stuart Tufft" />
-          <figcaption>Stuart, United Kingdom</figcaption>
-        </figure>
-        <p class="section-eyebrow hero-eyebrow reveal">About me</p>
-        <h1 class="hero-title reveal d1">
-          <span class="d-block">I pull threads.</span>
-          <em class="d-block">Until things make sense.</em>
-        </h1>
-        <!-- TODO: Stuart is drafting this in his own words. This is his existing bio, person first -->
-        <div class="about-lede reveal d2">
-          <p>
-            I'm Stuart. I'm curious by nature, which in practice means I keep pulling threads until I
-            understand how something actually works.
-          </p>
-          <p class="mb-0">
-            I train CrossFit, read a lot about psychology (how people make decisions, how they change),
-            and pick up new things that interest me. That curiosity is probably why I like talking to
-            people. Everyone has a story.
-          </p>
+    <!-- ── Intro: photo left, a quiet heading and plain text right ──── -->
+    <section class="about-intro">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-lg-4">
+            <figure class="about-photo reveal">
+              <img src="assets/img/stuart.jpg" alt="Stuart Tufft" />
+              <figcaption>Stuart, United Kingdom</figcaption>
+            </figure>
+          </div>
+          <div class="col-lg-7 offset-lg-1">
+            <h1 class="about-heading mb-2 reveal d1">About me</h1>
+            <p class="about-sub reveal d1">Driven by curiosity.</p>
+            <!-- TODO: Stuart may rewrite this in his own words. It is his existing bio, person first -->
+            <p class="reveal d2">
+              I'm Stuart. I'm curious by nature, which in practice means I keep pulling threads until I
+              understand how something actually works.
+            </p>
+            <p class="mb-0 reveal d2">
+              I train CrossFit, read a lot about psychology (how people make decisions, how they change),
+              and pick up new things that interest me. That curiosity is probably why I like talking to
+              people. Everyone has a story.
+            </p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ── What matters to me ─────────────────────────────────────────── -->
+    <!-- ── What matters to me: six values, in Stuart's own words ──────── -->
     <section class="about-section">
       <div class="container">
-        <p class="section-eyebrow mb-3 reveal">What matters to me</p>
-        <!-- TODO: placeholders built from Stuart's existing bio. He is writing these in his own words -->
+        <h2 class="section-eyebrow mb-3 reveal">What matters to me</h2>
         <div class="row g-3 g-lg-4">
-          <div class="col-md-4">
+          <div class="col-md-6 col-lg-4">
             <div class="value-card reveal">
               <span class="value-num">01</span>
-              <h2 class="h4 mb-2">Curiosity</h2>
-              <p class="text-body-secondary mb-0">Follow the interesting thing, even when it has nothing to do with the day job. It usually ends up mattering.</p>
+              <h3 class="h4 mb-2">Integrity</h3>
+              <p class="text-body-secondary mb-0">Do things for the right reason or don't do them at all.</p>
             </div>
           </div>
-          <div class="col-md-4">
+          <div class="col-md-6 col-lg-4">
             <div class="value-card reveal d1">
               <span class="value-num">02</span>
-              <h2 class="h4 mb-2">People</h2>
-              <p class="text-body-secondary mb-0">Everyone has a story. The best tech in the world doesn't matter if people don't trust it or use it.</p>
+              <h3 class="h4 mb-2">Competence</h3>
+              <p class="text-body-secondary mb-0">Understand it properly. Half-measures are a form of dishonesty.</p>
             </div>
           </div>
-          <div class="col-md-4">
+          <div class="col-md-6 col-lg-4">
             <div class="value-card reveal d2">
               <span class="value-num">03</span>
-              <h2 class="h4 mb-2">Enoughness</h2>
-              <p class="text-body-secondary mb-0">Self-improvement, balanced with knowing when what you have is already enough.</p>
+              <h3 class="h4 mb-2">Connection</h3>
+              <p class="text-body-secondary mb-0">The best moments of my life have other people in them.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="value-card reveal">
+              <span class="value-num">04</span>
+              <h3 class="h4 mb-2">Authenticity</h3>
+              <p class="text-body-secondary mb-0">Heart on my sleeve. I'd rather be real than polished.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="value-card reveal d1">
+              <span class="value-num">05</span>
+              <h3 class="h4 mb-2">Freedom</h3>
+              <p class="text-body-secondary mb-0">My time, my terms, my way. Every good decision buys a bit more of it.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="value-card reveal d2">
+              <span class="value-num">06</span>
+              <h3 class="h4 mb-2">Playfulness</h3>
+              <p class="text-body-secondary mb-0">Life should be enjoyed, not just optimised.</p>
             </div>
           </div>
         </div>
@@ -138,48 +158,75 @@
     <!-- ── The day job ────────────────────────────────────────────────── -->
     <section class="about-section">
       <div class="container">
-        <div class="row g-4 g-lg-5 align-items-center">
-          <div class="col-lg-6">
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-5">
             <p class="section-eyebrow mb-3 reveal">And for a living</p>
             <h2 class="about-heading reveal d1">Lead AI Business Solutions Consultant.</h2>
             <p class="text-body-secondary reveal d2">
               My work is Copilot Studio and agentic AI: designing agents that actually get used, not
-              ones that sit in a demo and gather dust.
-            </p>
-            <p class="text-body-secondary reveal d2">
-              I've spent 10+ years in the Microsoft ecosystem, the last few focused entirely on
-              practical AI delivery. I care as much about adoption as architecture.
+              ones that sit in a demo and gather dust. I care as much about adoption as architecture.
             </p>
             <a href="work.html" class="btn btn-link text-body px-0 reveal d3">
               See the work <i class="bi bi-arrow-right ms-1"></i>
             </a>
           </div>
-          <div class="col-lg-6">
-            <div class="row g-3">
-              <div class="col-6">
-                <div class="stat-card reveal">
-                  <div class="stat-value">10+</div>
-                  <div class="stat-label">Years in the Microsoft ecosystem</div>
-                </div>
-              </div>
-              <div class="col-6">
-                <div class="stat-card reveal d1">
-                  <div class="stat-value">3,200+</div>
-                  <div class="stat-label">Users helped successfully adopt AI</div>
-                </div>
-              </div>
-              <div class="col-6">
-                <div class="stat-card reveal d2">
-                  <div class="stat-value">1.25m+</div>
-                  <div class="stat-label">Lifetime YouTube views</div>
-                </div>
-              </div>
-              <div class="col-6">
-                <div class="stat-card reveal d3">
-                  <div class="stat-value">999,999,999</div>
-                  <div class="stat-label">Vibes, laughs and good times</div>
-                </div>
-              </div>
+          <div class="col-lg-6 offset-lg-1">
+            <ul class="does-list reveal d2">
+              <li>
+                <i class="bi bi-shield-check" aria-hidden="true"></i>
+                <div><strong>Governance</strong><span>Built into the platform from day one, not bolted on after.</span></div>
+              </li>
+              <li>
+                <i class="bi bi-robot" aria-hidden="true"></i>
+                <div><strong>Agentic AI</strong><span>Agents, apps and automations that get used.</span></div>
+              </li>
+              <li>
+                <i class="bi bi-people" aria-hidden="true"></i>
+                <div><strong>Leading a team</strong><span>Growing the people who deliver the work.</span></div>
+              </li>
+              <li>
+                <i class="bi bi-lightbulb" aria-hidden="true"></i>
+                <div><strong>Creating new services</strong><span>Turning what we learn into things clients can buy.</span></div>
+              </li>
+              <li>
+                <i class="bi bi-patch-check" aria-hidden="true"></i>
+                <div><strong>Safe adoption</strong><span>Helping people take up AI without taking silly risks.</span></div>
+              </li>
+              <li>
+                <i class="bi bi-heart" aria-hidden="true"></i>
+                <div><strong>The people side of change</strong><span>Connecting with people, and remembering they come first.</span></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="row g-3 g-lg-4 mt-4">
+          <div class="col-6 col-lg-3">
+            <div class="stat-card stat-card-lime reveal">
+              <i class="bi bi-windows stat-icon" aria-hidden="true"></i>
+              <div class="stat-value">10+</div>
+              <div class="stat-label">Years in the Microsoft ecosystem</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-card stat-card-teal reveal d1">
+              <i class="bi bi-people-fill stat-icon" aria-hidden="true"></i>
+              <div class="stat-value">3,200+</div>
+              <div class="stat-label">Users helped to adopt AI</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-card stat-card-red reveal d2">
+              <i class="bi bi-youtube stat-icon" aria-hidden="true"></i>
+              <div class="stat-value">1.25m+</div>
+              <div class="stat-label">Lifetime YouTube views</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-card stat-card-violet reveal d3">
+              <i class="bi bi-award-fill stat-icon" aria-hidden="true"></i>
+              <div class="stat-value">15</div>
+              <div class="stat-label">Microsoft certifications</div>
             </div>
           </div>
         </div>
@@ -196,7 +243,7 @@
           </div>
           <div class="record-body">
             <p class="record-eyebrow">On the record</p>
-            <h2 class="record-heading">The paperwork, for those who ask.</h2>
+            <h2 class="record-heading">Certified where it counts.</h2>
             <dl class="record-list">
               <div>
                 <dt>Microsoft programme</dt>
