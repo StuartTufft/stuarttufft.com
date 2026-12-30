@@ -128,11 +128,11 @@
 .door-art-work {
   align-items: center;
   justify-content: center;
-  /* Lime panel with a soft highlight, so the middle door stands apart from
-     the two photo doors either side */
+  /* Deep teal panel (Stuart's pick), echoing the Frontier badge, so the
+     middle door stands apart from the two photo doors either side */
   background:
-    radial-gradient(circle at 20% 0%, rgba(255, 255, 255, 0.45), transparent 50%),
-    linear-gradient(160deg, #C2F25E, var(--st-accent) 55%, #8FCF28);
+    radial-gradient(circle at 80% 10%, rgba(94, 214, 190, 0.35), transparent 55%),
+    linear-gradient(150deg, #0F2B3A, #143F4A 60%, #1B5A58);
 }
 
 .door-art-work { gap: 0; }
@@ -140,7 +140,7 @@
 .door-art-work > img { width: auto; height: 84px; object-fit: contain; }
 
 /* Three marks scattered like stickers: different sizes, small tilts, slight overlap */
-.door-art-work > img.door-badge { filter: drop-shadow(0 6px 10px rgba(26, 26, 23, 0.18)); }
+.door-art-work > img.door-badge { filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.45)); }
 .door-art-work > img.door-badge-1,
 .door:hover .door-art-work > img.door-badge-1 { height: 92px; transform: rotate(-9deg) translateY(14px); z-index: 1; }
 .door-art-work > img.door-badge-2,
