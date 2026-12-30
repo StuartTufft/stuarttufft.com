@@ -81,6 +81,9 @@
 }
 
 /* ── Home hero ──────────────────────────────────────────────────────── */
+/* Balance the headline so it never leaves one word alone on a line */
+.hero-title { text-wrap: balance; }
+
 .hero-me {
   width: 56px;
   height: 56px;
