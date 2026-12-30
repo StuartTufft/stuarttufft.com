@@ -28,6 +28,7 @@
 
   <!-- Site styles -->
   <link rel="stylesheet" href="assets/css/style.css?v=20261230e" />
+  <link rel="stylesheet" href="assets/css/builds.css?v=20261230e" />
 
   <style>
     /* Manifesto-specific styles */
@@ -189,6 +190,27 @@
     [data-bs-theme="dark"] .manifesto-closing-sign {
       color: var(--st-text-light);
     }
+  
+    /* On-brand restyle: print look, same as the rest of the site. Words unchanged */
+    .manifesto-col { max-width: 62rem; margin: 0 auto; }
+    .manifesto-intro { padding-bottom: 1rem; }
+    .manifesto-title { font-size: clamp(2.75rem, 8vw, 5.5rem); }
+    .manifesto-section-label { font-family: 'Roboto', sans-serif; font-size: 0.8rem; color: var(--st-text); }
+    .manifesto-value { padding: 1.75rem; }
+    .manifesto-value .value-name { font-size: 1.35rem; }
+    .manifesto-value .value-text { font-size: 0.95rem; line-height: 1.65; }
+    .manifesto-tile { position: relative; overflow: hidden; height: 100%; padding: 1.75rem; border: 2px solid #1A1A17; border-radius: 14px; box-shadow: 6px 6px 0 #1A1A17; }
+    .manifesto-tile::before { content: ""; position: absolute; inset: 0; pointer-events: none; background-image: radial-gradient(rgba(255,255,255,.2) 1.6px, transparent 1.7px); background-size: 12px 12px; -webkit-mask-image: linear-gradient(200deg,#000,transparent 45%); mask-image: linear-gradient(200deg,#000,transparent 45%); }
+    .manifesto-tile > * { position: relative; }
+    .manifesto-tile-lime { background: #A8E63D; color: #1A1A17; }
+    .manifesto-tile-lime::before { background-image: radial-gradient(rgba(26,26,23,.2) 1.6px, transparent 1.7px); }
+    .manifesto-tile-ink { background: #1A1A17; color: #F7F5F0; }
+    .manifesto-tile-title { font-family: 'Roboto', sans-serif; font-size: 1.6rem; font-weight: 700; margin-bottom: 0.75rem; }
+    .manifesto-tile .list-rule li { font-size: 0.98rem; color: inherit; border-bottom-color: rgba(26,26,23,.18); }
+    .manifesto-tile-ink .list-rule li { border-bottom-color: rgba(247,245,240,.16); }
+    .manifesto-tile-lime .list-protect li::before { color: #1A1A17; font-weight: 700; }
+    .manifesto-tile-ink .list-watch li::before { color: #A8E63D; font-weight: 700; }
+    .manifesto-closing { border: 2px solid #1A1A17; border-radius: 14px; box-shadow: 6px 6px 0 #A8E63D; }
   </style>
 </head>
 <body>
@@ -231,17 +253,17 @@
     </div>
   </nav>
 
-  <main class="py-5 py-lg-6">
+  <main class="pb-5">
     <div class="container">
-      <div class="reading-col">
+      <div class="manifesto-col">
 
         <!-- Header -->
-        <div class="mb-5 reveal">
-          <p class="section-eyebrow mb-2">Personal Manifesto</p>
-          <h1 class="display-5 fw-light mb-3">
+        <div class="builds-intro manifesto-intro reveal">
+          <p class="section-eyebrow mb-3">Personal Manifesto</p>
+          <h1 class="builds-title manifesto-title mb-4">
             Enjoy the life<br />you're <em>building.</em>
           </h1>
-          <p class="lead fw-light text-body-secondary">
+          <p class="builds-lede builds-lede-wide">
             You chose this. The work, the people, the path. You didn't stumble into it. You're surrounded by
             people you love, doing work that matters to you, getting better every day. That's not nothing.
             That's everything. Now go and live it properly.
@@ -251,35 +273,49 @@
         <!-- Values -->
         <section class="mb-5 reveal d1">
           <p class="manifesto-section-label">What you stand for</p>
-
-          <div class="value-item">
-            <p class="value-name">Integrity</p>
-            <p class="value-text">Do things for the right reason or don't do them at all. The motive matters as much as the action. When you help someone, teach something, or build something, make sure it's because it's genuinely worth doing. Not for the optics. Not for the money. Because it's right.</p>
-          </div>
-
-          <div class="value-item">
-            <p class="value-name">Competence</p>
-            <p class="value-text">Half-measures are a form of dishonesty. If you're going to do something, understand it properly. Not to impress anyone, but because mastery is how you respect your own time and the people you're serving. You know the difference between knowing something and knowing about something. Always aim for the former.</p>
-          </div>
-
-          <div class="value-item">
-            <p class="value-name">Connection</p>
-            <p class="value-text">The best moments of your life have other people in them. The gym floor with your mates, all in on a hard 15 minutes together. Coming home to Alisha. A client who trusts you. Show up fully for those people. That's what you'll remember. That's what they'll remember too.</p>
-          </div>
-
-          <div class="value-item">
-            <p class="value-name">Authenticity</p>
-            <p class="value-text">You wear your heart on your sleeve and that's a strength, not a liability. The highs are high and the lows are low and you've accepted that. Don't perform. Don't mask. The people worth keeping around will respect you more for being real than for being polished.</p>
-          </div>
-
-          <div class="value-item">
-            <p class="value-name">Freedom</p>
-            <p class="value-text">Your time, your terms, your way. Every good decision you make is quietly buying more of this. The personal brand, the skills, the financial foundation. It all points toward a life lived on your own terms. Keep building it. Don't mistake comfort now for freedom later.</p>
-          </div>
-
-          <div class="value-item">
-            <p class="value-name">Playfulness</p>
-            <p class="value-text">Life should be enjoyed, not just optimised. You lift people up. You make people laugh. You don't take yourself too seriously even when things are serious. That lightness is a gift. Protect it. The world has enough people grinding joylessly toward goals they can't even explain.</p>
+          <div class="row g-3 g-lg-4 about-values-row">
+            <div class="col-md-6">
+              <div class="value-card manifesto-value">
+                <span class="value-icon value-icon-lime " aria-hidden="true"><i class="bi bi-compass-fill"></i></span>
+                <p class="value-name">Integrity</p>
+                <p class="value-text">Do things for the right reason or don't do them at all. The motive matters as much as the action. When you help someone, teach something, or build something, make sure it's because it's genuinely worth doing. Not for the optics. Not for the money. Because it's right.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="value-card manifesto-value">
+                <span class="value-icon value-icon-ink value-icon-s2" aria-hidden="true"><i class="bi bi-fire"></i></span>
+                <p class="value-name">Competence</p>
+                <p class="value-text">Half-measures are a form of dishonesty. If you're going to do something, understand it properly. Not to impress anyone, but because mastery is how you respect your own time and the people you're serving. You know the difference between knowing something and knowing about something. Always aim for the former.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="value-card manifesto-value">
+                <span class="value-icon value-icon-red value-icon-s3" aria-hidden="true"><i class="bi bi-chat-heart-fill"></i></span>
+                <p class="value-name">Connection</p>
+                <p class="value-text">The best moments of your life have other people in them. The gym floor with your mates, all in on a hard 15 minutes together. Coming home to Alisha. A client who trusts you. Show up fully for those people. That's what you'll remember. That's what they'll remember too.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="value-card manifesto-value">
+                <span class="value-icon value-icon-violet value-icon-s4" aria-hidden="true"><i class="bi bi-suit-heart-fill"></i></span>
+                <p class="value-name">Authenticity</p>
+                <p class="value-text">You wear your heart on your sleeve and that's a strength, not a liability. The highs are high and the lows are low and you've accepted that. Don't perform. Don't mask. The people worth keeping around will respect you more for being real than for being polished.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="value-card manifesto-value">
+                <span class="value-icon value-icon-teal value-icon-s5" aria-hidden="true"><i class="bi bi-joystick"></i></span>
+                <p class="value-name">Freedom</p>
+                <p class="value-text">Your time, your terms, your way. Every good decision you make is quietly buying more of this. The personal brand, the skills, the financial foundation. It all points toward a life lived on your own terms. Keep building it. Don't mistake comfort now for freedom later.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="value-card manifesto-value">
+                <span class="value-icon value-icon-amber value-icon-s6" aria-hidden="true"><i class="bi bi-emoji-laughing-fill"></i></span>
+                <p class="value-name">Playfulness</p>
+                <p class="value-text">Life should be enjoyed, not just optimised. You lift people up. You make people laugh. You don't take yourself too seriously even when things are serious. That lightness is a gift. Protect it. The world has enough people grinding joylessly toward goals they can't even explain.</p>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -287,7 +323,8 @@
         <section class="mb-5 reveal d2">
           <div class="row g-4 g-lg-5">
             <div class="col-md-6">
-              <p class="manifesto-section-label">What to protect</p>
+              <div class="manifesto-tile manifesto-tile-lime">
+              <p class="manifesto-tile-title">What to protect</p>
               <ul class="list-rule list-protect">
                 <li>Training hard, consistently, with people you trust</li>
                 <li>Deep work to produce high-quality and meaningful outputs</li>
@@ -297,9 +334,11 @@
                 <li>Doing the rehab. Your body is the foundation of everything else</li>
                 <li>Finishing what you said you'd finish</li>
               </ul>
+              </div>
             </div>
             <div class="col-md-6">
-              <p class="manifesto-section-label">What to watch for</p>
+              <div class="manifesto-tile manifesto-tile-ink">
+              <p class="manifesto-tile-title">What to watch for</p>
               <ul class="list-rule list-watch">
                 <li>The phone. It is a thief. It will take the hour and leave nothing behind</li>
                 <li>Planning the work instead of doing it</li>
@@ -308,6 +347,7 @@
                 <li>Holding yourself to a standard no human could meet</li>
                 <li>Forgetting to enjoy what you already have</li>
               </ul>
+              </div>
             </div>
           </div>
         </section>
