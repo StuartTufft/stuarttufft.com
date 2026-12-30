@@ -29,9 +29,7 @@ stuarttufft.com/
 ├── about.html
 ├── writing.html
 ├── projects.html
-├── cv/                       # CV documents
-│   ├── index.html            # stuarttufft.com/cv/
-│   └── variant-blue.html
+├── cv/                       # Local only, .gitignored. Never publish CVs on the site
 ├── writing/
 │   └── .gitkeep
 ├── posts/
