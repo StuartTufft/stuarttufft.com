@@ -957,15 +957,26 @@ h1 em, h2 em, h3 em,
   border-radius: 14px;
 }
 
-.value-num {
-  display: inline-block;
+.value-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
   margin-bottom: 1.25rem;
-  font-family: var(--bs-font-sans-serif);
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  color: var(--st-accent-dark);
+  border-radius: 0.85rem;
+  font-size: 1.3rem;
+  transform: rotate(-4deg);
 }
+.value-icon-lime   { background: rgba(168,230,61,0.22); color: #4F7A12; }
+.value-icon-teal   { background: rgba(27,90,88,0.14);  color: #1B5A58; }
+.value-icon-red    { background: rgba(224,82,66,0.14);  color: #C2412F; }
+.value-icon-violet { background: rgba(124,92,214,0.14); color: #6A4BC4; }
+[data-bs-theme="dark"] .value-icon-lime   { color: #C2EF6A; }
+[data-bs-theme="dark"] .value-icon-teal   { background: rgba(94,214,190,0.16); color: #5ED6BE; }
+[data-bs-theme="dark"] .value-icon-red    { color: #F08A7C; }
+[data-bs-theme="dark"] .value-icon-violet { color: #A994F0; }
+.col-md-6:nth-child(even) .value-icon { transform: rotate(5deg); }
 
 /* Record: the same deep teal as the day job door on the homepage */
 .record {
