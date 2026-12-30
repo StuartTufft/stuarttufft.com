@@ -210,9 +210,16 @@ h1 em, h2 em, h3 em,
   background-color: var(--st-accent);
   color: var(--st-text);
   border-radius: 16px;
-  padding: 2.5rem;
+  padding: 2rem;
   position: relative;
   overflow: hidden;
+}
+
+/* Newsletter form height, set here once for every page (overrides the inline
+   height on the iframe). TODO: drop to about 60px once the beehiiv form is
+   switched to the slim email-only version. */
+.newsletter-card .beehiiv-embed {
+  height: 300px !important;
 }
 
 /* Force dark text on lime background regardless of theme */
