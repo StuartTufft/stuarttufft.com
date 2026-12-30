@@ -73,110 +73,99 @@
     </div>
   </nav>
 
-  <main class="py-5 py-lg-6">
-    <div class="container">
+  <main>
 
-      <!-- Page header -->
-      <div class="row mb-5">
-        <div class="col-lg-8">
-          <p class="section-eyebrow mb-2 reveal">Work</p>
-          <h1 class="h2 mb-3 reveal d1">What I build for a living.</h1>
-          <p class="text-body-secondary reveal d2">
-            Copilot Studio agents and the governance around them, across public and private sector.
-            Anonymised, because the clients are not mine to name.
-          </p>
-          <div class="d-flex align-items-center gap-3 flex-wrap mt-4 reveal d3">
-            <a href="https://www.linkedin.com/in/stuart-tufft/" target="_blank" rel="noopener"
-              class="btn btn-accent rounded-pill px-4 py-2">
-              Talk to me on LinkedIn <i class="bi bi-linkedin ms-1"></i>
-            </a>
-            <a href="about.html#certs" class="btn btn-link text-body-secondary px-0">
-              Certifications <i class="bi bi-arrow-right ms-1"></i>
-            </a>
+    <!-- ── Intro ─────────────────────────────────────────────────────── -->
+    <section class="builds-intro">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8">
+            <h1 class="builds-title reveal">Work<em>.</em></h1>
+            <!-- TODO: Stuart to confirm this wording. He asked for the old heading to be renamed -->
+            <p class="builds-lede reveal d1">
+              The day job: Copilot Studio Agents, Apps and Automations across the Microsoft stack,
+              with governance built in from day one.
+            </p>
+            <div class="d-flex align-items-center gap-3 flex-wrap mt-4 reveal d2">
+              <a href="https://www.linkedin.com/in/stuart-tufft/" target="_blank" rel="noopener"
+                class="btn btn-accent rounded-pill px-4 py-2">
+                Talk to me on LinkedIn <i class="bi bi-linkedin ms-1"></i>
+              </a>
+              <a href="about.html#certs" class="btn btn-link text-body-secondary px-0">
+                Certifications <i class="bi bi-arrow-right ms-1"></i>
+              </a>
+            </div>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- Project cards grid -->
-      <div class="row g-4">
-
-        <!-- Project 1: Energy / Near Miss Reporting -->
-        <div class="col-md-6">
-          <div class="project-card reveal">
-            <!-- TODO: replace with real client details when client approves -->
-            <div class="d-flex justify-content-between align-items-start mb-3">
-              <span class="badge rounded-pill bg-secondary">Energy sector</span>
-              <span class="badge rounded-pill" style="background-color:var(--st-accent-tint);color:var(--st-text);">Anonymised</span>
-            </div>
-            <h2 class="h5 fw-semibold mb-2">Near Miss Reporting Agent</h2>
-            <p class="small text-body-secondary mb-3">
-              <strong>Built:</strong> Copilot Studio agent with SharePoint knowledge sources and Power Automate
-              Word document generation.
-            </p>
-            <p class="small text-body-secondary mb-0">
-              <strong>Outcome:</strong> Replaced a manual paper-based process across field teams.
-            </p>
+    <!-- ── Client work. No client names, ever ────────────────────────── -->
+    <section class="about-section">
+      <div class="container">
+        <h2 class="builds-title builds-title-sm mb-2 reveal">Real problems<em>.</em></h2>
+        <p class="builds-lede mb-4 reveal d1">Four jobs, names left out. The clients aren't mine to name.</p>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <article class="case-card reveal">
+              <div class="case-top case-top-teal">
+                <i class="bi bi-lightning-charge-fill case-icon" aria-hidden="true"></i>
+                <span class="case-sector">Energy</span>
+              </div>
+              <div class="case-body">
+                <h2 class="case-title">Near miss reporting agent</h2>
+                <p class="case-text">A Copilot Studio agent that takes a report in plain words, pulls from SharePoint and writes the Word document for you.</p>
+                <p class="case-outcome"><i class="bi bi-arrow-return-right" aria-hidden="true"></i>Replaced a paper process across field teams.</p>
+              </div>
+            </article>
           </div>
-        </div>
 
-        <!-- Project 2: Construction / Governance -->
-        <div class="col-md-6">
-          <div class="project-card reveal d1">
-            <!-- TODO: replace with real client details when client approves -->
-            <div class="d-flex justify-content-between align-items-start mb-3">
-              <span class="badge rounded-pill bg-secondary">Construction</span>
-              <span class="badge rounded-pill" style="background-color:var(--st-accent-tint);color:var(--st-text);">Anonymised</span>
-            </div>
-            <h2 class="h5 fw-semibold mb-2">Governance and ALM Framework</h2>
-            <p class="small text-body-secondary mb-3">
-              <strong>Built:</strong> Four-phase delivery plan covering DLP hardening, Copilot Studio pilot,
-              and production readiness.
-            </p>
-            <p class="small text-body-secondary mb-0">
-              <strong>Outcome:</strong> Client moved from ungoverned experimentation to structured delivery.
-            </p>
+          <div class="col-md-6">
+            <article class="case-card reveal d1">
+              <div class="case-top case-top-ink">
+                <i class="bi bi-shield-lock-fill case-icon" aria-hidden="true"></i>
+                <span class="case-sector">Construction</span>
+              </div>
+              <div class="case-body">
+                <h2 class="case-title">Governance and ALM framework</h2>
+                <p class="case-text">A four-phase plan: lock down data policies, pilot Copilot Studio safely, then get ready for production.</p>
+                <p class="case-outcome"><i class="bi bi-arrow-return-right" aria-hidden="true"></i>From ungoverned experiments to structured delivery.</p>
+              </div>
+            </article>
           </div>
-        </div>
 
-        <!-- Project 3: Legal / Governance assessment -->
-        <div class="col-md-6">
-          <div class="project-card reveal d2">
-            <!-- TODO: replace with real client details when client approves -->
-            <div class="d-flex justify-content-between align-items-start mb-3">
-              <span class="badge rounded-pill bg-secondary">Legal</span>
-              <span class="badge rounded-pill" style="background-color:var(--st-accent-tint);color:var(--st-text);">Anonymised</span>
-            </div>
-            <h2 class="h5 fw-semibold mb-2">Power Platform Governance Assessment</h2>
-            <p class="small text-body-secondary mb-3">
-              <strong>Built:</strong> Framework gap analysis across Power Platform and Copilot Studio
-              for a mid-size law firm.
-            </p>
-            <p class="small text-body-secondary mb-0">
-              <strong>Outcome:</strong> Clear remediation roadmap with prioritised actions.
-            </p>
+          <div class="col-md-6">
+            <article class="case-card reveal d2">
+              <div class="case-top case-top-violet">
+                <i class="bi bi-bank2 case-icon" aria-hidden="true"></i>
+                <span class="case-sector">Legal</span>
+              </div>
+              <div class="case-body">
+                <h2 class="case-title">Power Platform governance assessment</h2>
+                <p class="case-text">A gap analysis across Power Platform and Copilot Studio for a mid-size law firm.</p>
+                <p class="case-outcome"><i class="bi bi-arrow-return-right" aria-hidden="true"></i>A clear fix list, in priority order.</p>
+              </div>
+            </article>
           </div>
-        </div>
 
-        <!-- Project 4: Housing / Land acquisition -->
-        <div class="col-md-6">
-          <div class="project-card reveal d3">
-            <!-- TODO: replace with real client details when client approves -->
-            <div class="d-flex justify-content-between align-items-start mb-3">
-              <span class="badge rounded-pill bg-secondary">Housing</span>
-              <span class="badge rounded-pill" style="background-color:var(--st-accent-tint);color:var(--st-text);">Anonymised</span>
-            </div>
-            <h2 class="h5 fw-semibold mb-2">Land Acquisition Due Diligence Agent</h2>
-            <p class="small text-body-secondary mb-3">
-              <strong>Built:</strong> Copilot Studio agent integrating UK Land Registry API with
-              structured data inputs.
-            </p>
-            <p class="small text-body-secondary mb-0">
-              <strong>Outcome:</strong> Reduced manual research time per site from hours to minutes.
-            </p>
+          <div class="col-md-6">
+            <article class="case-card reveal d3">
+              <div class="case-top case-top-lime">
+                <i class="bi bi-houses-fill case-icon" aria-hidden="true"></i>
+                <span class="case-sector">Housing</span>
+              </div>
+              <div class="case-body">
+                <h2 class="case-title">Land acquisition due diligence agent</h2>
+                <p class="case-text">A Copilot Studio agent wired to the UK Land Registry, fed with structured site data.</p>
+                <p class="case-outcome"><i class="bi bi-arrow-return-right" aria-hidden="true"></i>Research per site cut from hours to minutes.</p>
+              </div>
+            </article>
           </div>
-        </div>
 
-    </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <!-- Footer -->
