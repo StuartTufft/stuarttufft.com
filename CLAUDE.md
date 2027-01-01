@@ -285,6 +285,9 @@ youtube_id: OPTIONAL_11_CHAR_ID
 ---
 ```
 
+Two more optional fields for markdown posts: `image` (share picture, path from the site root)
+and `linkedin` (link to the LinkedIn version, which the strip at the end of the post then points to).
+
 HTML post frontmatter (comment block at the very top of the file, before `<!DOCTYPE html>`):
 ```html
 <!--
@@ -308,6 +311,7 @@ and `writing-index.json` is the source of truth. The `staticPlaceholders` fallba
 Outputs:
 - writing/[slug].html per post
 - writing-index.json (array of post metadata, sorted by date descending)
+- sitemap.xml (page list is set by hand in build.js)
 
 ---
 

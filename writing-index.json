@@ -1,5 +1,17 @@
 [
   {
+    "slug": "website-in-one-afternoon",
+    "title": "I rebuilt my website in one afternoon",
+    "date": "2027-01-01",
+    "tags": [
+      "Claude",
+      "This website"
+    ],
+    "excerpt": "I put off updating my website for months. Then I rebuilt the whole thing in one afternoon.",
+    "readtime": 3,
+    "youtube_id": null
+  },
+  {
     "slug": "workiq-explained",
     "title": "What is WorkIQ?",
     "date": "2026-03-19",
