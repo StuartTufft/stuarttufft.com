@@ -1209,3 +1209,39 @@ footer .d-flex > :nth-child(even of img, .armed-icon) { rotate: 3deg; }
   footer .d-flex.mb-4 > .armed-icon { width: 2.6rem; height: 2.6rem; padding: 0.3rem; border-radius: 10px; }
   footer .d-flex.mb-4 > .armed-icon { font-size: 1.35rem; }
 }
+
+/* Prompt box below desktop width: sits under the intro instead of floating beside the headline */
+@media (max-width: 1199.98px) {
+  .hero-stack { display: flex; flex-direction: column; align-items: flex-start; }
+  .hero-stack .hero-prompt { position: relative; order: 1; right: auto; top: auto; width: 100%; max-width: 24rem; margin-top: 2rem; transform: rotate(1.5deg); }
+}
+
+/* Say hello strip: closes the pages that had no way to get in touch */
+.hello-strip { padding: 2.5rem 0; margin-top: 3rem; }
+.hello-strip + footer { margin-top: 0; }
+.hello-strip .container { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 1.5rem; }
+.hello-strip .connect-art { width: 84px; height: 84px; }
+.hello-body { flex: 1 1 12rem; }
+.hello-title { font-size: clamp(1.6rem, 3.5vw, 2.25rem); font-weight: 300; line-height: 1.15; margin-bottom: 0.35rem; }
+@media (min-width: 992px) { .hello-strip { padding: 3.5rem 0; } }
+@media (max-width: 575.98px) { .hello-strip .btn { width: 100%; } }
+
+/* Posts built from templates/post.html: the same print look as the WorkIQ post */
+.post-title { font-weight: 700; font-size: clamp(2.6rem, 7vw, 4.5rem); line-height: 1; letter-spacing: -0.03em; }
+.post-title em { color: var(--st-accent); }
+.post-tag {
+  display: inline-block;
+  padding: 0.25rem 0.7rem;
+  border: 2px solid #1A1A17;
+  border-radius: 100px;
+  background: var(--st-surface);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.post-tag:nth-child(odd) { rotate: -1.5deg; }
+.post-tag:nth-child(even) { rotate: 1.5deg; }
+.post-body { font-size: 1.1rem; }
+.post-figure { margin: 2.25rem 0; }
+.post-img { display: block; width: 100%; height: auto; border: 2px solid #1A1A17; border-radius: 14px; box-shadow: 6px 6px 0 #1A1A17; }

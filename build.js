@@ -56,7 +56,7 @@ function renderTags(tags) {
   if (!tags || tags.length === 0) return '';
   return tags
     .map(function (tag) {
-      return '<span class="badge rounded-pill bg-secondary me-1">' + tag + '</span>';
+      return '<span class="post-tag">' + tag + '</span>';
     })
     .join('');
 }
@@ -108,6 +108,11 @@ for (const file of files) {
     .replace(/{{youtube}}/g, renderYoutube(meta.youtube_id))
     .replace(/{{content}}/g, content)
     .replace(/{{slug}}/g, slug)
+    // Share picture, and the closing strip: straight to the LinkedIn version when there is one
+    .replace(/{{image}}/g, meta.image || 'assets/img/og-site.jpg')
+    .replace(/{{hello_text}}/g, meta.linkedin ? 'This one is on LinkedIn too.' : 'Drop me a message on LinkedIn.')
+    .replace(/{{hello_link}}/g, meta.linkedin || 'https://www.linkedin.com/in/stuart-tufft/')
+    .replace(/{{hello_button}}/g, meta.linkedin ? 'Join in there' : 'Connect with me')
     .replace(/{{excerpt}}/g, meta.excerpt || '');
 
   fs.writeFileSync(path.join(OUTPUT_DIR, slug + '.html'), html);
@@ -201,5 +206,17 @@ function syncPlaceholders(index) {
 }
 
 syncPlaceholders(index);
+
+// ── Sitemap, so search engines can find each page ─────────────────────
+// List public pages by hand: a page left out here stays out of the sitemap
+const SITE = 'https://www.stuarttufft.com/';
+const PAGES = ['', 'builds.html', 'builds/antiphaser.html', 'builds/lofi.html',
+  'writing.html', 'about.html', 'work.html'];
+const urls = PAGES.concat(index.map(function (p) { return 'writing/' + p.slug + '.html'; }));
+fs.writeFileSync(path.join(__dirname, 'sitemap.xml'),
+  '<?xml version="1.0" encoding="UTF-8"?>\n' +
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+  urls.map(function (u) { return '  <url><loc>' + SITE + u + '</loc></url>'; }).join('\n') +
+  '\n</urlset>\n');
 
 console.log('Done. Built ' + index.length + ' post(s).');
